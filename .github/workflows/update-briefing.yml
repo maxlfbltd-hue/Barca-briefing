@@ -1,0 +1,42 @@
+name: 自动更新巴塞罗那全场简报
+
+on:
+  schedule:
+    # 每小时自动检查一次巴萨是否有新结束的比赛（UTC 时间）
+    - cron: "0 * * * *"
+  # 支持在 GitHub 网页上手动点按钮立刻运行一次
+  workflow_dispatch:
+
+concurrency:
+  group: barca-briefing-update
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  update-briefing:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 拉取仓库代码
+        uses: actions/checkout@v4
+
+      - name: 配置 Python 环境
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 抓取最新比赛并重新生成网页
+        run: python update.py
+
+      - name: 如果有新战报则自动提交并发布
+        run: |
+          git config user.name "barca-briefing-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/matches.json data/players.json docs/index.html
+          if git diff --cached --quiet; then
+            echo "暂无新的比赛更新，跳过提交。"
+          else
+            git commit -m "chore: 自动更新巴塞罗那赛后全场简报"
+            git push
+          fi
