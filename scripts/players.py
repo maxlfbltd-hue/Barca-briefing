@@ -93,12 +93,15 @@ def _parse_weight_kg(display: str | None) -> int | None:
 
 
 def _parse_dob(display: str | None) -> str:
-    # ESPN 格式 "7/13/2007"（月/日/年）
+    # ESPN 足球接口格式为 "13/7/2007"（日/月/年）
     if not display:
         return ""
     m = re.match(r"(\d{1,2})/(\d{1,2})/(\d{4})", display)
     if m:
-        return f"{m.group(3)}-{int(m.group(1)):02d}-{int(m.group(2)):02d}"
+        d, mo, y = int(m.group(1)), int(m.group(2)), int(m.group(3))
+        if mo > 12 >= d:
+            d, mo = mo, d
+        return f"{y}-{mo:02d}-{d:02d}"
     return ""
 
 

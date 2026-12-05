@@ -26,7 +26,7 @@ ROOT_DIR = Path(__file__).resolve().parent.parent
 DATA_FILE = ROOT_DIR / "data" / "matches.json"
 MAX_STORED_MATCHES = 50
 INITIAL_FETCH_LIMIT = 15
-SCHEMA_VERSION = 3
+SCHEMA_VERSION = 4
 
 BEIJING_TZ = timezone(timedelta(hours=8))
 
@@ -73,7 +73,7 @@ STAT_GROUPS = [
 def http_get_json(url: str, timeout: int = 15) -> dict[str, Any]:
     req = urllib.request.Request(
         url,
-        headers={"User-Agent": "BarcaBriefingBot/3.0 (+https://github.com)"},
+        headers={"User-Agent": "BarcaBriefingBot/4.0 (+https://github.com)"},
     )
     with urllib.request.urlopen(req, timeout=timeout) as resp:
         return json.loads(resp.read().decode("utf-8"))
@@ -240,7 +240,22 @@ def extract_stats(summary: dict[str, Any], home_name: str, away_name: str) -> di
             except ValueError:
                 continue
 
-            if unit == "%_ratio":
+            if key == "shotPct":
+                try:
+                    h_sot = float(home_stats.get("shotsOnTarget", 0))
+                    h_sh = float(home_stats.get("totalShots", 0))
+                    a_sot = float(away_stats.get("shotsOnTarget", 0))
+                    a_sh = float(away_stats.get("totalShots", 0))
+                    if h_sh > 0:
+                        h_num = (h_sot / h_sh) * 100
+                    if a_sh > 0:
+                        a_num = (a_sot / a_sh) * 100
+                    h_disp = f"{h_num:.0f}%"
+                    a_disp = f"{a_num:.0f}%"
+                except Exception:
+                    h_disp = f"{h_num:.0f}%"
+                    a_disp = f"{a_num:.0f}%"
+            elif unit == "%_ratio":
                 if h_num <= 1.0 and a_num <= 1.0:
                     h_num *= 100
                     a_num *= 100
@@ -276,17 +291,60 @@ def extract_stats(summary: dict[str, Any], home_name: str, away_name: str) -> di
     return {"groups": groups_out, "flat": flat_map}
 
 
-def extract_rosters(summary: dict[str, Any], home_name: str, away_name: str) -> dict[str, Any]:
+def compute_player_rating(
+    p: dict[str, Any],
+    team_result: str,
+    team_conceded: int,
+    is_starter: bool,
+) -> float:
+    """基于官方个人数据计算透明评分（0.0-10.0）。"""
+    score = 6.4 if is_starter else 6.1
+    score += p["goals"] * 1.15
+    score += p["assists"] * 0.70
+    score += p["shots_on_target"] * 0.20
+    score += max(0, p["shots"] - p["shots_on_target"]) * 0.05
+    if p["pos"] in ("G", "GK"):
+        score += p["saves"] * 0.25
+    if team_conceded == 0 and is_starter:
+        if p["pos"] in ("G", "GK", "CD-L", "CD-R", "CD", "CB", "LB", "RB", "LWB", "RWB", "D", "SW"):
+            score += 0.45
+        else:
+            score += 0.15
+    elif team_conceded >= 3 and p["pos"] in ("G", "GK", "CD-L", "CD-R", "CD", "CB", "LB", "RB"):
+        score -= 0.30
+    score -= p["yellow"] * 0.30
+    score -= p["red"] * 1.50
+    if team_result == "win":
+        score += 0.20
+    elif team_result == "loss":
+        score -= 0.15
+    return round(max(4.5, min(9.9, score)), 1)
+
+
+def extract_rosters(
+    summary: dict[str, Any],
+    home_info: dict[str, Any],
+    away_info: dict[str, Any],
+) -> tuple[dict[str, Any], dict[str, Any] | None]:
     rosters_out: dict[str, Any] = {
         "home": {"formation": "", "starters": [], "subs_used": [], "bench": []},
         "away": {"formation": "", "starters": [], "subs_used": [], "bench": []},
     }
+    h_score = home_info["score"]
+    a_score = away_info["score"]
+    home_res = "win" if h_score > a_score else ("loss" if h_score < a_score else "draw")
+    away_res = "win" if a_score > h_score else ("loss" if a_score < h_score else "draw")
+
+    all_active: list[dict[str, Any]] = []
+
     for r in summary.get("rosters", []):
         t_name = (r.get("team") or {}).get("displayName", "")
-        side = "home" if t_name == home_name else ("away" if t_name == away_name else None)
+        side = "home" if t_name == home_info["name"] else ("away" if t_name == away_info["name"] else None)
         if not side:
             continue
 
+        team_res = home_res if side == "home" else away_res
+        team_conceded = a_score if side == "home" else h_score
         formation = r.get("formation") or ""
         starters: list[dict[str, Any]] = []
         subs_used: list[dict[str, Any]] = []
@@ -296,7 +354,9 @@ def extract_rosters(summary: dict[str, Any], home_name: str, away_name: str) -> 
             ath = p.get("athlete") or {}
             stats = {s.get("name", ""): s.get("displayValue", "0") for s in p.get("stats", [])}
             pos_abbr = (p.get("position") or {}).get("abbreviation", "")
-            player_obj = {
+            is_starter = bool(p.get("starter"))
+            is_sub_in = bool(p.get("subbedIn"))
+            player_obj: dict[str, Any] = {
                 "id": str(ath.get("id", "")),
                 "name": ath.get("displayName", ""),
                 "jersey": str(p.get("jersey", "")),
@@ -304,6 +364,7 @@ def extract_rosters(summary: dict[str, Any], home_name: str, away_name: str) -> 
                 "pos_cn": to_cn_pos(pos_abbr),
                 "formation_place": int(p.get("formationPlace")) if str(p.get("formationPlace", "")).isdigit() else 99,
                 "club": to_cn_team(t_name),
+                "side": side,
                 "goals": int(float(stats.get("totalGoals", "0") or 0)),
                 "assists": int(float(stats.get("goalAssists", "0") or 0)),
                 "shots": int(float(stats.get("totalShots", "0") or 0)),
@@ -312,9 +373,15 @@ def extract_rosters(summary: dict[str, Any], home_name: str, away_name: str) -> 
                 "yellow": int(float(stats.get("yellowCards", "0") or 0)),
                 "red": int(float(stats.get("redCards", "0") or 0)),
             }
-            if p.get("starter"):
+            if is_starter or is_sub_in:
+                player_obj["rating"] = compute_player_rating(player_obj, team_res, team_conceded, is_starter)
+                all_active.append(player_obj)
+            else:
+                player_obj["rating"] = None
+
+            if is_starter:
                 starters.append(player_obj)
-            elif p.get("subbedIn"):
+            elif is_sub_in:
                 subs_used.append(player_obj)
             else:
                 bench.append(player_obj)
@@ -326,10 +393,119 @@ def extract_rosters(summary: dict[str, Any], home_name: str, away_name: str) -> 
             "subs_used": subs_used,
             "bench": bench,
         }
-    return rosters_out
+
+    mvp: dict[str, Any] | None = None
+    if all_active:
+        best = max(
+            all_active,
+            key=lambda x: (
+                x.get("rating") or 0,
+                x["goals"],
+                x["assists"],
+                1 if x["club"] == "巴塞罗那" else 0,
+            ),
+        )
+        best["is_mvp"] = True
+        mvp = {
+            "id": best["id"],
+            "name": best["name"],
+            "jersey": best["jersey"],
+            "pos_cn": best["pos_cn"],
+            "club": best["club"],
+            "rating": best["rating"],
+            "goals": best["goals"],
+            "assists": best["assists"],
+            "shots": best["shots"],
+            "shots_on_target": best["shots_on_target"],
+            "saves": best["saves"],
+        }
+
+    return rosters_out, mvp
+
+
+def extract_last_five(summary: dict[str, Any], home_name: str, away_name: str) -> dict[str, list[dict[str, str]]]:
+    out: dict[str, list[dict[str, str]]] = {"home": [], "away": []}
+    for item in summary.get("lastFiveGames", []):
+        t_name = (item.get("team") or {}).get("displayName", "")
+        side = "home" if t_name == home_name else ("away" if t_name == away_name else None)
+        if not side:
+            continue
+        forms: list[dict[str, str]] = []
+        for ev in item.get("events", [])[:5]:
+            opp_name = (ev.get("opponent") or {}).get("displayName", "")
+            forms.append(
+                {
+                    "result": (ev.get("gameResult") or "").upper(),
+                    "score": ev.get("score") or "",
+                    "opponent_cn": to_cn_team(opp_name),
+                    "date": (ev.get("gameDate") or "")[:10],
+                }
+            )
+        out[side] = forms
+    return out
+
+
+def extract_standings(summary: dict[str, Any], league_name: str) -> dict[str, Any] | None:
+    st = summary.get("standings")
+    if not isinstance(st, dict):
+        return None
+    groups = st.get("groups") or []
+    if not groups:
+        return None
+    g = groups[0]
+    entries = (g.get("standings") or {}).get("entries") or []
+    if not entries:
+        return None
+
+    is_ucl = "champions" in (league_name or "").lower()
+    rows: list[dict[str, Any]] = []
+    for idx, e in enumerate(entries, 1):
+        stat_map = {s.get("name", ""): s.get("displayValue", "") for s in e.get("stats", [])}
+        rank_raw = stat_map.get("rank", str(idx))
+        rank = int(rank_raw) if str(rank_raw).isdigit() else idx
+        team_en = e.get("team") if isinstance(e.get("team"), str) else (e.get("team") or {}).get("displayName", "")
+        tid = str(e.get("id", ""))
+
+        zone = ""
+        if is_ucl:
+            if rank <= 8:
+                zone = "ucl"
+            elif rank <= 24:
+                zone = "playoff"
+        else:
+            if rank <= 4:
+                zone = "ucl"
+            elif rank <= 6:
+                zone = "uel"
+            elif rank >= 18:
+                zone = "relegation"
+
+        rows.append(
+            {
+                "rank": rank,
+                "id": tid,
+                "team_en": team_en,
+                "team_cn": to_cn_team(team_en),
+                "gp": stat_map.get("gamesPlayed", "0"),
+                "w": stat_map.get("wins", "0"),
+                "d": stat_map.get("ties", "0"),
+                "l": stat_map.get("losses", "0"),
+                "gd": stat_map.get("pointDifferential", "0"),
+                "pts": stat_map.get("points", "0"),
+                "zone": zone,
+            }
+        )
+
+    rows.sort(key=lambda r: r["rank"])
+    return {
+        "title": f"{to_cn_league(league_name)}积分榜",
+        "is_ucl": is_ucl,
+        "rows": rows,
+    }
 
 
 def generate_editorial_report(match: dict[str, Any]) -> dict[str, Any]:
+    """基于真实比分、逐分钟事件、换人、阵型、技术统计、近况与积分榜，生成多段落深度中文战报。"""
     home = match["home"]
     away = match["away"]
     barca_is_home = home["is_barca"]
@@ -337,7 +513,8 @@ def generate_editorial_report(match: dict[str, Any]) -> dict[str, Any]:
     opp = away if barca_is_home else home
     venue_role = "主场" if barca_is_home else "客场"
     comp = match["competition_cn"]
-    events = match["key_events"]
+    events = match.get("key_events", [])
+    commentary = match.get("commentary", [])
     goals = [e for e in events if e["kind"] == "goal"]
     subs = [e for e in events if e["kind"] == "sub"]
     cards = [e for e in events if e["kind"] in ("yellow", "red")]
@@ -350,11 +527,16 @@ def generate_editorial_report(match: dict[str, Any]) -> dict[str, Any]:
     res = match["barca_result"]
 
     barca_side = "home" if barca_is_home else "away"
+    opp_side = "away" if barca_is_home else "home"
     barca_players = match["rosters"][barca_side]["starters"] + match["rosters"][barca_side]["subs_used"]
+    opp_players = match["rosters"][opp_side]["starters"] + match["rosters"][opp_side]["subs_used"]
     scorers = sorted([p for p in barca_players if p["goals"] > 0], key=lambda x: x["goals"], reverse=True)
+    opp_scorers = sorted([p for p in opp_players if p["goals"] > 0], key=lambda x: x["goals"], reverse=True)
     assisters = sorted([p for p in barca_players if p["assists"] > 0], key=lambda x: x["assists"], reverse=True)
     keepers = [p for p in barca_players if p["pos"] in ("G", "GK") and p["saves"] > 0]
+    opp_keepers = [p for p in opp_players if p["pos"] in ("G", "GK") and p["saves"] > 0]
 
+    # 1. 标题
     if res == "win":
         tag_phrase = "大胜" if barca["score"] - opp["score"] >= 3 else "力克"
         if scorers and scorers[0]["goals"] >= 3:
@@ -368,85 +550,375 @@ def generate_editorial_report(match: dict[str, Any]) -> dict[str, Any]:
     else:
         headline = f"巴塞罗那{venue_role} {barca_score_str} 不敌{opp['cn_name']}"
 
-    lead = (
-        f"北京时间 {match['date_beijing']}，{comp}展开较量，巴塞罗那{venue_role}"
-        f"（{match['venue']}）对阵{opp['cn_name']}。双方上半场战成 {ht_score_str}，经过全场争夺，"
-        f"最终比分定格在 {home['score']}-{away['score']}。"
+    # 2. 比赛导语（结合走势判断：逆转 / 绝杀 / 零封 / 对攻）
+    late_barca_goals = [g for g in goals if g["is_barca"] and g["base_min"] >= 80]
+    barca_ht = ht_home if barca_is_home else ht_away
+    opp_ht = ht_away if barca_is_home else ht_home
+    narrative_angle = ""
+    if res == "win" and barca_ht < opp_ht:
+        narrative_angle = "巴萨在半场落后的情况下完成逆转，"
+    elif res == "win" and opp["score"] == 0:
+        narrative_angle = "巴萨在攻防两端展现出极强统治力，以零封方式拿下胜利，"
+    elif res == "win" and late_barca_goals and (barca["score"] - opp["score"] == 1):
+        narrative_angle = f"凭借 {late_barca_goals[-1]['minute']} 的关键绝杀，"
+    elif len(goals) >= 4:
+        narrative_angle = "双方联手献上一场高节奏进球大战，"
+
+    lead_p1 = (
+        f"北京时间 {match['date_beijing']}，{comp}迎来焦点交锋，巴塞罗那{venue_role}坐镇"
+        f" {match['venue']} 迎战{opp['cn_name']}。{narrative_angle}双方半场战成 {ht_score_str}，"
+        f"全场比赛结束后比分定格在 {home['cn_name']} {home['score']}-{away['score']} {away['cn_name']}。"
     )
     if home.get("shootout_score") is not None and away.get("shootout_score") is not None:
-        lead += f"点球大战中双方战成 {home['shootout_score']}-{away['shootout_score']}。"
+        lead_p1 += f"点球大战中双方战成 {home['shootout_score']}-{away['shootout_score']}。"
+
+    lead_parts = [lead_p1]
+    scorer_bits: list[str] = []
     if scorers:
-        scorer_txt = "、".join(f"{p['name']}（{p['goals']}球）" if p["goals"] > 1 else p["name"] for p in scorers)
-        lead += f"巴萨方面的破门来自 {scorer_txt}。"
+        b_txt = "、".join(f"{p['name']}（{p['goals']}球）" if p["goals"] > 1 else p["name"] for p in scorers)
+        scorer_bits.append(f"巴塞罗那方面由 {b_txt} 建功")
+    if opp_scorers:
+        o_txt = "、".join(f"{p['name']}（{p['goals']}球）" if p["goals"] > 1 else p["name"] for p in opp_scorers)
+        scorer_bits.append(f"{opp['cn_name']} 则由 {o_txt} 破门")
+    if scorer_bits:
+        lead_parts.append("本场进球分布方面，" + "，".join(scorer_bits) + "。")
 
-    first_half_goals = [g for g in goals if g["half"] == 1]
-    if first_half_goals:
-        fh_lines = "；".join(f"{g['minute']} {g['desc']}" for g in first_half_goals)
-        first_half_text = (
-            f"上半场节奏紧凑，双方共打入 {len(first_half_goals)} 球：{fh_lines}。"
-            f"半场结束时，场上比分为 {home['cn_name']} {ht_home}-{ht_away} {away['cn_name']}。"
-        )
+    # 3. 赛前背景与阵型对位
+    barca_form = match["rosters"][barca_side].get("formation", "")
+    opp_form = match["rosters"][opp_side].get("formation", "")
+    form_data = match.get("form") or {}
+    b_form_list = form_data.get(barca_side, [])
+    o_form_list = form_data.get(opp_side, [])
+
+    def _form_str(items: list[dict[str, str]]) -> str:
+        if not items:
+            return ""
+        w = sum(1 for x in items if x.get("result") == "W")
+        d = sum(1 for x in items if x.get("result") == "D")
+        l = sum(1 for x in items if x.get("result") == "L")
+        return f"近 {len(items)} 场取得 {w} 胜 {d} 平 {l} 负"
+
+    prematch_parts: list[str] = []
+    att = match.get("attendance")
+    att_txt = f"现场共有 {int(att):,} 名观众入场观战。" if att else ""
+    st = match.get("standings") or {}
+    st_rows = st.get("rows") or []
+    b_rank = next((r for r in st_rows if r.get("id") == "83" or r.get("team_en") == "Barcelona"), None)
+    o_rank = next((r for r in st_rows if r.get("id") == opp.get("id") or r.get("team_en") == opp.get("name")), None)
+
+    ctx_bits: list[str] = []
+    if b_rank:
+        ctx_bits.append(f"巴塞罗那在{comp}积 {b_rank['pts']} 分位列第 {b_rank['rank']} 名")
+    if o_rank:
+        ctx_bits.append(f"{opp['cn_name']} 积 {o_rank['pts']} 分排在第 {o_rank['rank']} 名")
+    if ctx_bits:
+        prematch_parts.append("积分形势上，" + "，".join(ctx_bits) + "。" + att_txt)
+    elif att_txt:
+        prematch_parts.append(att_txt)
+
+    f_bits: list[str] = []
+    if b_form_list:
+        f_bits.append(f"巴萨{_form_str(b_form_list)}")
+    if o_form_list:
+        f_bits.append(f"{opp['cn_name']}{_form_str(o_form_list)}")
+    lineup_note = ""
+    if barca_form or opp_form:
+        lineup_note = f"排兵布阵上，巴萨以 {barca_form or '常规阵型'} 首发应战，{opp['cn_name']} 则摆出 {opp_form or '常规阵型'} 迎敌。"
+    if f_bits or lineup_note:
+        prematch_parts.append(("赛前状态方面，" + "，".join(f_bits) + "。" if f_bits else "") + lineup_note)
+
+    # 4. 上半场深度复盘（借助逐分钟文字直播挖掘险情：门框、扑救、射正、黄牌、进球）
+    fh_goals = [g for g in goals if g["half"] == 1]
+    fh_cards = [c for c in cards if c["half"] == 1]
+    fh_woodwork = [c for c in commentary if c.get("period") == 1 and c.get("kind") == "woodwork" and c.get("cn")]
+    fh_saves = [c for c in commentary if c.get("period") == 1 and c.get("kind") == "shot_on" and c.get("cn")]
+    fh_shots_barca = sum(1 for c in commentary if c.get("period") == 1 and c.get("side") == barca_side and c.get("kind") in ("goal", "shot_on", "shot_off", "shot_blocked", "woodwork"))
+    fh_shots_opp = sum(1 for c in commentary if c.get("period") == 1 and c.get("side") == opp_side and c.get("kind") in ("goal", "shot_on", "shot_off", "shot_blocked", "woodwork"))
+
+    fh_paras: list[str] = []
+    if fh_goals:
+        first_g = fh_goals[0]
+        intro = f"开场后双方很快进入比赛节奏。第 {first_g['minute']} 分钟，场上僵局被打破：{first_g['desc']}。"
+        if len(fh_goals) > 1:
+            rest = "；".join(f"{g['minute']} {g['desc']}" for g in fh_goals[1:])
+            intro += f"随后上半场攻势此起彼伏，双方又相继改写比分：{rest}。"
+        fh_paras.append(intro)
     else:
-        first_half_text = "上半场两队在防守端保持了较高纪律性，前 45 分钟均未破门，以 0-0 进入中场休息。"
+        fh_paras.append("上半场两队在防守端保持了较高专注度，中场争夺激烈但均未能攻破对方城池。")
 
-    second_half_goals = [g for g in goals if g["half"] == 2]
+    fh_detail_bits: list[str] = []
+    if fh_shots_barca or fh_shots_opp:
+        fh_detail_bits.append(f"据逐分钟进攻统计，前 45 分钟巴萨制造了 {fh_shots_barca} 次攻门尝试，{opp['cn_name']} 则有 {fh_shots_opp} 次射门回应")
+    if fh_woodwork:
+        fh_detail_bits.append(f"其中第 {fh_woodwork[0]['minute']} 分钟出现门框惊魂（{fh_woodwork[0]['cn'].rstrip('。')}）")
+    elif fh_saves:
+        fh_detail_bits.append(f"门将表现同样抢眼，例如第 {fh_saves[0]['minute']} 分钟的扑救（{fh_saves[0]['cn'].rstrip('。')}）")
+    if fh_cards:
+        c_txt = "、".join(f"{c['minute']} {c['desc']}" for c in fh_cards[:3])
+        fh_detail_bits.append(f"身体对抗方面，上半场出现牌面判罚：{c_txt}")
+    if fh_detail_bits:
+        fh_paras.append("；".join(fh_detail_bits) + f"。半场哨响时，场上比分为 {home['cn_name']} {ht_home}-{ht_away} {away['cn_name']}。")
+    else:
+        fh_paras.append(f"半场结束时，场上比分为 {home['cn_name']} {ht_home}-{ht_away} {away['cn_name']}。")
+
+    # 5. 下半场与临场调整
+    sh_goals = [g for g in goals if g["half"] == 2]
+    sh_woodwork = [c for c in commentary if c.get("period") == 2 and c.get("kind") == "woodwork" and c.get("cn")]
+    sh_saves = [c for c in commentary if c.get("period") == 2 and c.get("kind") == "shot_on" and c.get("cn")]
     barca_subs = [s for s in subs if s["is_barca"]]
-    sh_parts: list[str] = []
-    if second_half_goals:
-        sh_lines = "；".join(f"{g['minute']} {g['desc']}" for g in second_half_goals)
-        sh_parts.append(f"易边再战，比分在下半场再度改写：{sh_lines}。")
-    else:
-        sh_parts.append("下半场双方持续拉锯，但均未能再次打破场上平衡。")
-    if barca_subs:
-        sub_summary = "、".join(f"{s['minute']} {s['desc']}" for s in barca_subs[:4])
-        sh_parts.append(f"换人方面，巴萨先后作出调整：{sub_summary}。")
+    opp_subs = [s for s in subs if not s["is_barca"]]
+    sh_cards = [c for c in cards if c["half"] == 2]
 
+    sh_paras: list[str] = []
+    if sh_goals:
+        sh_lines = "；".join(f"{g['minute']} {g['desc']}" for g in sh_goals)
+        sh_paras.append(f"易边再战，比赛悬念与节奏在下半场进一步升级：{sh_lines}。")
+    else:
+        sh_paras.append("下半场双方在攻防两端继续高压拉锯，防线与门将都顶住了对手的轮番冲击，未能再度改写比分。")
+
+    adj_bits: list[str] = []
+    if barca_subs:
+        sub_txt = "；".join(f"{s['minute']} {s['desc']}" for s in barca_subs)
+        adj_bits.append(f"巴萨教练组先后完成 {len(barca_subs)} 次换人调整，具体为：{sub_txt}")
+    if opp_subs:
+        opp_sub_txt = "；".join(f"{s['minute']} {s['desc']}" for s in opp_subs[:3])
+        adj_bits.append(f"对手{opp['cn_name']}也派出 {len(opp_subs)} 名替补寻找变招（包括 {opp_sub_txt}）")
+    if sh_woodwork:
+        adj_bits.append(f"下半场第 {sh_woodwork[0]['minute']} 分钟皮球击中门框（{sh_woodwork[0]['cn'].rstrip('。')}）")
+    elif sh_saves:
+        adj_bits.append(f"末段门前仍有惊险扑救（{sh_saves[-1]['minute']} {sh_saves[-1]['cn'].rstrip('。')}）")
+    if sh_cards:
+        adj_bits.append(f"下半场共产生 {len(sh_cards)} 次牌面判罚")
+    if adj_bits:
+        sh_paras.append("；".join(adj_bits) + "。")
+
+    # 6. 关键球员与战术数据观察（区分标准/详尽/全景）
     flat = match["stats_flat"]
     tactical_points: list[str] = []
-    barca_form = match["rosters"][barca_side]["formation"]
-    opp_side = "away" if barca_is_home else "home"
-    opp_form = match["rosters"][opp_side]["formation"]
-    if barca_form or opp_form:
+
+    mvp = match.get("mvp")
+    if mvp:
+        mvp_bits = []
+        if mvp["goals"] > 0:
+            mvp_bits.append(f"{mvp['goals']} 粒进球")
+        if mvp["assists"] > 0:
+            mvp_bits.append(f"{mvp['assists']} 次助攻")
+        if mvp["shots_on_target"] > 0:
+            mvp_bits.append(f"{mvp['shots_on_target']} 次射正")
+        if mvp["saves"] > 0:
+            mvp_bits.append(f"{mvp['saves']} 次扑救")
+        detail_str = "、".join(mvp_bits) if mvp_bits else "全场稳定输出"
         tactical_points.append(
-            f"阵型对位：巴塞罗那排出 {barca_form or '常规阵型'}，{opp['cn_name']} 采用 {opp_form or '常规阵型'} 应对。"
+            f"全场焦点球员：{mvp['name']}（{mvp['club']}，评分 {mvp['rating']:.1f}）获评本场最佳，贡献 {detail_str}。"
         )
+
     if "possessionPct" in flat and "passPct" in flat:
         poss = flat["possessionPct"]
         pass_pct = flat["passPct"]
+        acc_pass = flat.get("accuratePasses")
+        tot_pass = flat.get("totalPasses")
         b_poss = poss["home_display"] if barca_is_home else poss["away_display"]
+        o_poss = poss["away_display"] if barca_is_home else poss["home_display"]
         b_pass = pass_pct["home_display"] if barca_is_home else pass_pct["away_display"]
-        tactical_points.append(f"中场控制：巴萨全场控球率 {b_poss}，传球成功率 {b_pass}。")
+        pass_vol = ""
+        if acc_pass and tot_pass:
+            b_acc = acc_pass["home_display"] if barca_is_home else acc_pass["away_display"]
+            b_tot = tot_pass["home_display"] if barca_is_home else tot_pass["away_display"]
+            pass_vol = f"，全场完成 {b_acc}/{b_tot} 次传球"
+        tactical_points.append(
+            f"传控主导：巴萨控球率 {b_poss}（对手 {o_poss}）{pass_vol}，传球成功率保持在 {b_pass}。"
+        )
+
     if "totalShots" in flat and "shotsOnTarget" in flat:
         sh = flat["totalShots"]
         sot = flat["shotsOnTarget"]
+        cor = flat.get("wonCorners")
         b_sh = sh["home_display"] if barca_is_home else sh["away_display"]
         b_sot = sot["home_display"] if barca_is_home else sot["away_display"]
         o_sh = sh["away_display"] if barca_is_home else sh["home_display"]
         o_sot = sot["away_display"] if barca_is_home else sot["home_display"]
+        cor_txt = ""
+        if cor:
+            b_cor_num = cor["home_num"] if barca_is_home else cor["away_num"]
+            o_cor_num = cor["away_num"] if barca_is_home else cor["home_num"]
+            b_cor = cor["home_display"] if barca_is_home else cor["away_display"]
+            o_cor = cor["away_display"] if barca_is_home else cor["home_display"]
+            if b_cor_num > o_cor_num:
+                cor_txt = f"；角球数方面，巴萨以 {b_cor} 比 {o_cor} 占据定位球主动"
+            elif b_cor_num < o_cor_num:
+                cor_txt = f"；角球数方面，巴萨 {b_cor} 比 {o_cor} 略少于对手"
+            else:
+                cor_txt = f"；角球数方面，双方各获 {b_cor} 次机会"
         tactical_points.append(
-            f"射门效率：巴萨完成 {b_sh} 次射门（{b_sot} 次射正），对手共有 {o_sh} 次射门（{o_sot} 次射正）。"
+            f"射门与威胁：巴萨全场 {b_sh} 脚射门（{b_sot} 次射正），对手 {opp['cn_name']} 则有 {o_sh} 脚射门（{o_sot} 次射正）{cor_txt}。"
         )
-    if assisters or keepers:
+
+    tck = flat.get("effectiveTackles")
+    itc = flat.get("interceptions")
+    clr = flat.get("effectiveClearance")
+    if tck or itc or clr:
+        def_bits: list[str] = []
+        if tck:
+            def_bits.append(f"成功抢断 {tck['home_display'] if barca_is_home else tck['away_display']} 次")
+        if itc:
+            def_bits.append(f"拦截 {itc['home_display'] if barca_is_home else itc['away_display']} 次")
+        if clr:
+            def_bits.append(f"解围 {clr['home_display'] if barca_is_home else clr['away_display']} 次")
+        tactical_points.append("防守强度：巴萨防线全场累计" + "、".join(def_bits) + "。")
+
+    if assisters or keepers or opp_keepers:
         perf_bits: list[str] = []
         if assisters:
             perf_bits.append("、".join(f"{a['name']} 贡献 {a['assists']} 次助攻" for a in assisters[:3]))
         if keepers:
-            perf_bits.append(f"门将 {keepers[0]['name']} 完成 {keepers[0]['saves']} 次扑救")
-        tactical_points.append("关键球员：" + "；".join(perf_bits) + "。")
+            perf_bits.append(f"巴萨门将 {keepers[0]['name']} 完成 {keepers[0]['saves']} 次扑救")
+        if opp_keepers:
+            perf_bits.append(f"对手门将 {opp_keepers[0]['name']} 做出 {opp_keepers[0]['saves']} 次扑救")
+        tactical_points.append("关键细节：" + "；".join(perf_bits) + "。")
+
     if cards:
         reds = [c for c in cards if c["kind"] == "red"]
         if reds:
-            tactical_points.append(f"比赛尺度：全场共出示 {len(cards)} 张牌，含 {len(reds)} 张红牌。")
+            tactical_points.append(f"纪律尺度：全场共出示 {len(cards)} 张牌，包含 {len(reds)} 张红牌，对阵型平衡造成直接影响。")
         else:
-            tactical_points.append(f"比赛尺度：全场共出现 {len(cards)} 张黄牌。")
+            tactical_points.append(f"纪律尺度：主裁判全场共出示 {len(cards)} 张黄牌，中场对抗强度不低。")
+
+    # 7. 全景专属：比赛攻势波峰拆解 + 球员个人表现深度盘点
+    momentum_paras: list[str] = []
+    mom = (match.get("replay") or {}).get("momentum") or []
+    if len(mom) > 15:
+        peak_b_val = max(mom)
+        peak_b_min = mom.index(peak_b_val)
+        peak_o_val = min(mom)
+        peak_o_min = mom.index(peak_o_val)
+        b_win_events = [
+            f"{c['minute']} {c['cn'].rstrip('。')}"
+            for c in commentary
+            if abs(c.get("pos", -99) - peak_b_min) <= 4
+            and c.get("side") == barca_side
+            and c.get("kind") in ("goal", "shot_on", "woodwork", "corner")
+            and c.get("cn")
+        ][:3]
+        o_win_events = [
+            f"{c['minute']} {c['cn'].rstrip('。')}"
+            for c in commentary
+            if abs(c.get("pos", -99) - peak_o_min) <= 4
+            and c.get("side") == opp_side
+            and c.get("kind") in ("goal", "shot_on", "woodwork", "corner")
+            and c.get("cn")
+        ][:2]
+
+        if peak_b_val >= 1.5:
+            b_ev_txt = "，期间连续打出威胁攻势（" + "；".join(b_win_events) + "）" if b_win_events else ""
+            momentum_paras.append(
+                f"从全场的攻势推进波形来看，巴塞罗那最具压迫感的进攻波峰出现在第 {max(1, peak_b_min - 4)} 至 {peak_b_min + 2} 分钟区间"
+                f"（攻势指数峰值 +{peak_b_val:.1f}）{b_ev_txt}，这一阶段的持续前场压迫直接左右了比赛节奏。"
+            )
+        if peak_o_val <= -1.5:
+            o_ev_txt = "，先后制造了 " + "；".join(o_win_events) if o_win_events else ""
+            momentum_paras.append(
+                f"对手的反扑高峰则集中在第 {max(1, peak_o_min - 4)} 至 {peak_o_min + 2} 分钟"
+                f"（反扑峰值 {peak_o_val:.1f}）{o_ev_txt}，考验了巴萨中后场的回防站位与禁区保护能力。"
+            )
+
+    # 球权分配与边路/长传调度
+    crs = flat.get("accurateCrosses")
+    lng = flat.get("accurateLongBalls")
+    fls = flat.get("foulsCommitted")
+    ofs = flat.get("offsides")
+    dist_bits: list[str] = []
+    if crs:
+        dist_bits.append(f"巴萨完成 {crs['home_display'] if barca_is_home else crs['away_display']} 次成功传中（对手 {crs['away_display'] if barca_is_home else crs['home_display']} 次）")
+    if lng:
+        dist_bits.append(f"成功长传转移 {lng['home_display'] if barca_is_home else lng['away_display']} 次（对手 {lng['away_display'] if barca_is_home else lng['home_display']} 次）")
+    if fls:
+        dist_bits.append(f"双方犯规比 {fls['home_display']} 比 {fls['away_display']}")
+    if ofs:
+        dist_bits.append(f"越位次数 {ofs['home_display']} 比 {ofs['away_display']}")
+    if dist_bits:
+        momentum_paras.append("在进攻方式与球权分配维度，" + "，".join(dist_bits) + "，体现出两队在边路推进与防线前提上的不同策略。")
+
+    # 球员个人表现深度盘点（巴萨队内进攻活跃点 + 替补贡献 + 对手核心）
+    player_deep_paras: list[str] = []
+    barca_attackers = sorted(
+        [p for p in barca_players if p["goals"] > 0 or p["assists"] > 0 or p["shots"] >= 2],
+        key=lambda x: (x["goals"] * 3 + x["assists"] * 2 + x["shots_on_target"], x["shots"]),
+        reverse=True,
+    )
+    if barca_attackers:
+        att_descs: list[str] = []
+        for p in barca_attackers[:5]:
+            seg = [f"{p['shots']} 脚射门" if p["shots"] > 0 else ""]
+            if p["shots_on_target"] > 0:
+                seg.append(f"{p['shots_on_target']} 次射正")
+            if p["goals"] > 0:
+                seg.append(f"攻入 {p['goals']} 球")
+            if p["assists"] > 0:
+                seg.append(f"送出 {p['assists']} 次助攻")
+            seg_clean = "、".join(s for s in seg if s)
+            rating_tag = f"（评分 {p['rating']:.1f}）" if p.get("rating") else ""
+            att_descs.append(f"{p['name']}{rating_tag}全场贡献 {seg_clean}")
+        player_deep_paras.append("巴塞罗那前场重点球员表现方面：" + "；".join(att_descs) + "。")
+
+    barca_used_subs = match["rosters"][barca_side].get("subs_used", [])
+    if barca_used_subs:
+        sub_names = "、".join(
+            f"{p['name']}（{p['pos_cn']}，{p['rating']:.1f}分）" if p.get("rating") else p["name"]
+            for p in barca_used_subs
+        )
+        sub_ga = [
+            f"{p['name']}（{p['goals']}球{p['assists']}助）" if (p["goals"] and p["assists"])
+            else (f"{p['name']}（{p['goals']}球）" if p["goals"] else f"{p['name']}（{p['assists']}助）")
+            for p in barca_used_subs if p["goals"] > 0 or p["assists"] > 0
+        ]
+        sub_note = f"其中 {'、'.join(sub_ga)} 直接参与了进球。" if sub_ga else "替补席在下半场较好地维持了球队体能与控球强度。"
+        player_deep_paras.append(f"轮换阵容方面，巴萨共启用 {len(barca_used_subs)} 名替补：{sub_names}。{sub_note}")
+
+    opp_top = sorted(
+        [p for p in opp_players if p["goals"] > 0 or p["assists"] > 0 or p["saves"] >= 3 or p["shots_on_target"] >= 2],
+        key=lambda x: (x["goals"] * 3 + x["assists"] * 2 + x["saves"], x["shots_on_target"]),
+        reverse=True,
+    )
+    if opp_top:
+        o_descs: list[str] = []
+        for p in opp_top[:3]:
+            bits = []
+            if p["goals"] > 0:
+                bits.append(f"打入 {p['goals']} 球")
+            if p["assists"] > 0:
+                bits.append(f"{p['assists']} 次助攻")
+            if p["shots_on_target"] > 0 and p["goals"] == 0:
+                bits.append(f"{p['shots_on_target']} 次射正")
+            if p["saves"] > 0:
+                bits.append(f"做出 {p['saves']} 次扑救")
+            o_descs.append(f"{p['name']}（{p['pos_cn']}，{'、'.join(bits)}）")
+        player_deep_paras.append(f"对手{opp['cn_name']}阵中最具存在感的球员包括：" + "、".join(o_descs) + "。")
+
+    # 8. 赛后总结与展望
+    postmatch = ""
+    if b_rank:
+        if res == "win":
+            postmatch = f"全取三分后，巴塞罗那在{comp}积 {b_rank['pts']} 分（净胜球 {b_rank['gd']}），继续稳居第 {b_rank['rank']} 位，延续了良好的抢分势头。"
+        elif res == "draw":
+            postmatch = f"战平各取一分后，巴塞罗那在{comp}积 {b_rank['pts']} 分暂列第 {b_rank['rank']} 位，球队需在后续赛程进一步提升机会转化率。"
+        else:
+            postmatch = f"此役失利后，巴塞罗那在{comp}积 {b_rank['pts']} 分排名第 {b_rank['rank']} 位，球队需要尽快总结防线问题并在下一轮重整旗鼓。"
 
     return {
         "headline": headline,
         "halftime_score": ht_score_str,
-        "lead": lead,
-        "first_half": first_half_text,
-        "second_half": "".join(sh_parts),
+        "lead_paragraphs": lead_parts,
+        "prematch_paragraphs": prematch_parts,
+        "first_half_paragraphs": fh_paras,
+        "second_half_paragraphs": sh_paras,
         "tactical_points": tactical_points,
+        "momentum_paragraphs": momentum_paras,
+        "player_deep_paragraphs": player_deep_paras,
+        "postmatch": postmatch,
+        # 兼容旧字段
+        "lead": " ".join(lead_parts),
+        "first_half": " ".join(fh_paras),
+        "second_half": " ".join(sh_paras),
     }
 
 
@@ -487,10 +959,12 @@ def build_match_record(event: dict[str, Any], summary: dict[str, Any]) -> dict[s
             barca_result = "draw"
 
     league_name = (event.get("league") or {}).get("name", "")
-    venue_obj = comp.get("venue") or {}
+    game_info = summary.get("gameInfo") or {}
+    venue_obj = game_info.get("venue") or comp.get("venue") or {}
     venue_name = venue_obj.get("fullName", "")
     city = (venue_obj.get("address") or {}).get("city", "")
     venue_str = f"{venue_name} · {city}" if venue_name and city else (venue_name or "官方球场")
+    attendance = game_info.get("attendance")
 
     clock = build_clock(summary)
     key_events = extract_key_events(summary, clock, home["name"], away["name"])
@@ -498,7 +972,9 @@ def build_match_record(event: dict[str, Any], summary: dict[str, Any]) -> dict[s
     barca_side = "home" if home["is_barca"] else "away"
     commentary_list, replay = build_commentary(summary, clock, home["name"], away["name"], barca_side)
     stats_bundle = extract_stats(summary, home["name"], away["name"])
-    rosters = extract_rosters(summary, home["name"], away["name"])
+    rosters, mvp = extract_rosters(summary, home, away)
+    form = extract_last_five(summary, home["name"], away["name"])
+    standings = extract_standings(summary, league_name)
 
     record: dict[str, Any] = {
         "id": str(event["id"]),
@@ -508,6 +984,7 @@ def build_match_record(event: dict[str, Any], summary: dict[str, Any]) -> dict[s
         "competition": league_name,
         "competition_cn": to_cn_league(league_name),
         "venue": venue_str,
+        "attendance": int(attendance) if attendance else None,
         "status": "终场",
         "home": home,
         "away": away,
@@ -519,6 +996,9 @@ def build_match_record(event: dict[str, Any], summary: dict[str, Any]) -> dict[s
         "stats_groups": stats_bundle["groups"],
         "stats_flat": stats_bundle["flat"],
         "rosters": rosters,
+        "mvp": mvp,
+        "form": form,
+        "standings": standings,
     }
     record["briefing"] = generate_editorial_report(record)
     return record
@@ -614,7 +1094,6 @@ def fetch_and_update() -> dict[str, Any]:
     merged.sort(key=lambda m: m.get("date_utc", ""), reverse=True)
     merged = merged[:MAX_STORED_MATCHES]
 
-    # 补充出场球员基础资料（仅对豪门俱乐部联网抓取头像）
     ensure_profiles(_collect_player_requests(merged))
 
     now_bj = datetime.now(BEIJING_TZ).strftime("%Y-%m-%d %H:%M")
