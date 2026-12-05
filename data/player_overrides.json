@@ -1,0 +1,38 @@
+{
+  "_comment": "免费体育接口不提供转会身价；如需在球员详情弹窗中展示身价或自定义头像，可按球员名字或 ESPN ID 在下方补充。",
+  "players": {
+    "Lamine Yamal": {
+      "market_value": "约 1.8 亿欧元（参考）"
+    },
+    "Pedri": {
+      "market_value": "约 1.2 亿欧元（参考）"
+    },
+    "Raphinha": {
+      "market_value": "约 8,000 万欧元（参考）"
+    },
+    "Pau Cubarsí": {
+      "market_value": "约 7,000 万欧元（参考）"
+    },
+    "Dani Olmo": {
+      "market_value": "约 6,000 万欧元（参考）"
+    },
+    "Gavi": {
+      "market_value": "约 7,000 万欧元（参考）"
+    },
+    "Frenkie de Jong": {
+      "market_value": "约 4,500 万欧元（参考）"
+    },
+    "Jules Koundé": {
+      "market_value": "约 6,000 万欧元（参考）"
+    },
+    "Alejandro Balde": {
+      "market_value": "约 6,000 万欧元（参考）"
+    },
+    "Joan García": {
+      "market_value": "约 2,500 万欧元（参考）"
+    },
+    "Eric García": {
+      "market_value": "约 2,000 万欧元（参考）"
+    }
+  }
+}
