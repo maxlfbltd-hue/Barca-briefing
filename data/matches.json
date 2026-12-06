@@ -1,7 +1,3950 @@
 {
-  "updated_at": "2026-12-06 05:47",
+  "updated_at": "2026-12-06 11:04",
   "upcoming": [],
   "matches": [
+    {
+      "id": "401882783",
+      "schema_version": 4,
+      "date_utc": "2026-12-05T20:00Z",
+      "date_beijing": "2026-12-06 04:00",
+      "competition": "Spanish LALIGA",
+      "competition_cn": "西班牙足球甲级联赛",
+      "venue": "Spotify Camp Nou · Barcelona",
+      "attendance": 54176,
+      "status": "终场",
+      "home": {
+        "id": "83",
+        "name": "Barcelona",
+        "cn_name": "巴塞罗那",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+        "score": 4,
+        "shootout_score": null,
+        "is_barca": true
+      },
+      "away": {
+        "id": "85",
+        "name": "Celta Vigo",
+        "cn_name": "塞尔塔",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
+        "score": 1,
+        "shootout_score": null,
+        "is_barca": false
+      },
+      "barca_result": "win",
+      "key_events": [
+        {
+          "minute": "42'",
+          "base_min": 42,
+          "added_min": 0,
+          "pos": 42,
+          "half": 1,
+          "kind": "goal",
+          "label": "破门得分",
+          "team": "巴塞罗那",
+          "is_home": true,
+          "is_away": false,
+          "is_barca": true,
+          "players": [
+            "Gavi"
+          ],
+          "desc": "Gavi 破门得分",
+          "video_id": "50695081"
+        },
+        {
+          "minute": "45'+4'",
+          "base_min": 45,
+          "added_min": 4,
+          "pos": 49,
+          "half": 1,
+          "kind": "yellow",
+          "label": "黄牌",
+          "team": "塞尔塔",
+          "is_home": false,
+          "is_away": true,
+          "is_barca": false,
+          "players": [
+            "Marcos Alonso"
+          ],
+          "desc": "Marcos Alonso 领到黄牌",
+          "video_id": ""
+        },
+        {
+          "minute": "45'",
+          "base_min": 45,
+          "added_min": 0,
+          "pos": 49,
+          "half": 2,
+          "kind": "sub",
+          "label": "换人",
+          "team": "塞尔塔",
+          "is_home": false,
+          "is_away": true,
+          "is_barca": false,
+          "players": [
+            "Javi Galán",
+            "Marcos Alonso"
+          ],
+          "desc": "Javi Galán 替补登场，换下 Marcos Alonso",
+          "video_id": ""
+        },
+        {
+          "minute": "45'",
+          "base_min": 45,
+          "added_min": 0,
+          "pos": 49,
+          "half": 2,
+          "kind": "sub",
+          "label": "换人",
+          "team": "塞尔塔",
+          "is_home": false,
+          "is_away": true,
+          "is_barca": false,
+          "players": [
+            "Hugo Álvarez",
+            "Couhaib Driouech"
+          ],
+          "desc": "Hugo Álvarez 替补登场，换下 Couhaib Driouech",
+          "video_id": ""
+        },
+        {
+          "minute": "45'",
+          "base_min": 45,
+          "added_min": 0,
+          "pos": 49,
+          "half": 2,
+          "kind": "sub",
+          "label": "换人",
+          "team": "塞尔塔",
+          "is_home": false,
+          "is_away": true,
+          "is_barca": false,
+          "players": [
+            "Williot Swedberg",
+            "Álvaro Núñez"
+          ],
+          "desc": "Williot Swedberg 替补登场，换下 Álvaro Núñez",
+          "video_id": ""
+        },
+        {
+          "minute": "56'",
+          "base_min": 56,
+          "added_min": 0,
+          "pos": 60,
+          "half": 2,
+          "kind": "sub",
+          "label": "换人",
+          "team": "巴塞罗那",
+          "is_home": true,
+          "is_away": false,
+          "is_barca": true,
+          "players": [
+            "Raphinha",
+            "Gabriel Jesus"
+          ],
+          "desc": "Raphinha 替补登场，换下 Gabriel Jesus",
+          "video_id": ""
+        },
+        {
+          "minute": "56'",
+          "base_min": 56,
+          "added_min": 0,
+          "pos": 60,
+          "half": 2,
+          "kind": "sub",
+          "label": "换人",
+          "team": "巴塞罗那",
+          "is_home": true,
+          "is_away": false,
+          "is_barca": true,
+          "players": [
+            "Pedri",
+            "Gavi"
+          ],
+          "desc": "Pedri 替补登场，换下 Gavi",
+          "video_id": ""
+        },
+        {
+          "minute": "57'",
+          "base_min": 57,
+          "added_min": 0,
+          "pos": 61,
+          "half": 2,
+          "kind": "goal",
+          "label": "破门得分",
+          "team": "巴塞罗那",
+          "is_home": true,
+          "is_away": false,
+          "is_barca": true,
+          "players": [
+            "Anthony Gordon",
+            "João Cancelo"
+          ],
+          "desc": "Anthony Gordon 破门得分（João Cancelo 助攻）",
+          "video_id": "50695473"
+        },
+        {
+          "minute": "58'",
+          "base_min": 58,
+          "added_min": 0,
+          "pos": 62,
+          "half": 2,
+          "kind": "sub",
+          "label": "换人",
+          "team": "塞尔塔",
+          "is_home": false,
+          "is_away": true,
+          "is_barca": false,
+          "players": [
+            "Hugo Burcio",
+            "Andrés Antañón"
+          ],
+          "desc": "Hugo Burcio 替补登场，换下 Andrés Antañón",
+          "video_id": ""
+        },
+        {
+          "minute": "65'",
+          "base_min": 65,
+          "added_min": 0,
+          "pos": 69,
+          "half": 2,
+          "kind": "yellow",
+          "label": "黄牌",
+          "team": "塞尔塔",
+          "is_home": false,
+          "is_away": true,
+          "is_barca": false,
+          "players": [
+            "Javi Galán"
+          ],
+          "desc": "Javi Galán 领到黄牌",
+          "video_id": ""
+        },
+        {
+          "minute": "67'",
+          "base_min": 67,
+          "added_min": 0,
+          "pos": 71,
+          "half": 2,
+          "kind": "yellow",
+          "label": "黄牌",
+          "team": "塞尔塔",
+          "is_home": false,
+          "is_away": true,
+          "is_barca": false,
+          "players": [
+            "Hugo Burcio"
+          ],
+          "desc": "Hugo Burcio 领到黄牌",
+          "video_id": ""
+        },
+        {
+          "minute": "68'",
+          "base_min": 68,
+          "added_min": 0,
+          "pos": 72,
+          "half": 2,
+          "kind": "goal",
+          "label": "破门得分",
+          "team": "巴塞罗那",
+          "is_home": true,
+          "is_away": false,
+          "is_barca": true,
+          "players": [
+            "Raphinha",
+            "Fermín López"
+          ],
+          "desc": "Raphinha 破门得分（Fermín López 助攻）",
+          "video_id": "50695580"
+        },
+        {
+          "minute": "72'",
+          "base_min": 72,
+          "added_min": 0,
+          "pos": 76,
+          "half": 2,
+          "kind": "sub",
+          "label": "换人",
+          "team": "巴塞罗那",
+          "is_home": true,
+          "is_away": false,
+          "is_barca": true,
+          "players": [
+            "Gerard Martín",
+            "Rodri"
+          ],
+          "desc": "Gerard Martín 替补登场，换下 Rodri",
+          "video_id": ""
+        },
+        {
+          "minute": "72'",
+          "base_min": 72,
+          "added_min": 0,
+          "pos": 76,
+          "half": 2,
+          "kind": "sub",
+          "label": "换人",
+          "team": "巴塞罗那",
+          "is_home": true,
+          "is_away": false,
+          "is_barca": true,
+          "players": [
+            "Dani Olmo",
+            "Anthony Gordon"
+          ],
+          "desc": "Dani Olmo 替补登场，换下 Anthony Gordon",
+          "video_id": ""
+        },
+        {
+          "minute": "73'",
+          "base_min": 73,
+          "added_min": 0,
+          "pos": 77,
+          "half": 2,
+          "kind": "sub",
+          "label": "换人",
+          "team": "塞尔塔",
+          "is_home": false,
+          "is_away": true,
+          "is_barca": false,
+          "players": [
+            "Iago Aspas",
+            "Pablo Durán"
+          ],
+          "desc": "Iago Aspas 替补登场，换下 Pablo Durán",
+          "video_id": ""
+        },
+        {
+          "minute": "76'",
+          "base_min": 76,
+          "added_min": 0,
+          "pos": 80,
+          "half": 2,
+          "kind": "yellow",
+          "label": "黄牌",
+          "team": "塞尔塔",
+          "is_home": false,
+          "is_away": true,
+          "is_barca": false,
+          "players": [
+            "Javi Rueda"
+          ],
+          "desc": "Javi Rueda 领到黄牌",
+          "video_id": ""
+        },
+        {
+          "minute": "80'",
+          "base_min": 80,
+          "added_min": 0,
+          "pos": 84,
+          "half": 2,
+          "kind": "sub",
+          "label": "换人",
+          "team": "巴塞罗那",
+          "is_home": true,
+          "is_away": false,
+          "is_barca": true,
+          "players": [
+            "Brian Fariñas",
+            "Eric García"
+          ],
+          "desc": "Brian Fariñas 替补登场，换下 Eric García",
+          "video_id": ""
+        },
+        {
+          "minute": "81'",
+          "base_min": 81,
+          "added_min": 0,
+          "pos": 85,
+          "half": 2,
+          "kind": "goal",
+          "label": "破门得分",
+          "team": "巴塞罗那",
+          "is_home": true,
+          "is_away": false,
+          "is_barca": true,
+          "players": [
+            "Raphinha",
+            "Karim Adeyemi"
+          ],
+          "desc": "Raphinha 破门得分（Karim Adeyemi 助攻）",
+          "video_id": "50695747"
+        },
+        {
+          "minute": "83'",
+          "base_min": 83,
+          "added_min": 0,
+          "pos": 87,
+          "half": 2,
+          "kind": "yellow",
+          "label": "黄牌",
+          "team": "巴塞罗那",
+          "is_home": true,
+          "is_away": false,
+          "is_barca": true,
+          "players": [
+            "Fermín López"
+          ],
+          "desc": "Fermín López 领到黄牌",
+          "video_id": ""
+        },
+        {
+          "minute": "84'",
+          "base_min": 84,
+          "added_min": 0,
+          "pos": 88,
+          "half": 2,
+          "kind": "yellow",
+          "label": "黄牌",
+          "team": "塞尔塔",
+          "is_home": false,
+          "is_away": true,
+          "is_barca": false,
+          "players": [
+            "Ilaix Moriba"
+          ],
+          "desc": "Ilaix Moriba 领到黄牌",
+          "video_id": ""
+        },
+        {
+          "minute": "89'",
+          "base_min": 89,
+          "added_min": 0,
+          "pos": 93,
+          "half": 2,
+          "kind": "goal",
+          "label": "破门得分",
+          "team": "塞尔塔",
+          "is_home": false,
+          "is_away": true,
+          "is_barca": false,
+          "players": [
+            "Williot Swedberg"
+          ],
+          "desc": "Williot Swedberg 破门得分",
+          "video_id": "50695836"
+        }
+      ],
+      "videos": [
+        {
+          "id": "50695903",
+          "title": "Barcelona vs. Celta Vigo - Game Highlights",
+          "duration": 72,
+          "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1205/450f4fa8-1aa2-476d-a05f-97d124148be7/450f4fa8-1aa2-476d-a05f-97d124148be7.jpg",
+          "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1205/450f4fa8-1aa2-476d-a05f-97d124148be7/450f4fa8-1aa2-476d-a05f-97d124148be7.mp4",
+          "web": "https://www.espn.com/video/clip/_/id/50695903/barcelona-vs-celta-vigo-game-highlights",
+          "kind": "highlights",
+          "pos": null,
+          "minute": "",
+          "label": "全场集锦"
+        },
+        {
+          "id": "50695081",
+          "title": "Gavi’s rasping finish makes it 1-0 Barcelona",
+          "duration": 67,
+          "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/e977c523a072421ab31a051ed5c5a58c989/e977c523a072421ab31a051ed5c5a58c989.jpg",
+          "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1205/e977c523-a072-421a-b31a-051ed5c5a58c/e977c523-a072-421a-b31a-051ed5c5a58c.mp4",
+          "web": "https://www.espn.com/video/clip/_/id/50695081/gavis-rasping-finish-makes-1-0-barcelona",
+          "kind": "goal",
+          "pos": 42,
+          "minute": "42'",
+          "label": "42' Gavi 进球"
+        },
+        {
+          "id": "50695473",
+          "title": "Anthony Gordon scores excellent second goal for Barcelona",
+          "duration": 64,
+          "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/a78a76e23e9b4fa7b7daa74e8e44d967993/a78a76e23e9b4fa7b7daa74e8e44d967993.jpg",
+          "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1205/a78a76e2-3e9b-4fa7-b7da-a74e8e44d967/a78a76e2-3e9b-4fa7-b7da-a74e8e44d967.mp4",
+          "web": "https://www.espn.com/video/clip/_/id/50695473/anthony-gordon-scores-excellent-second-goal-barcelona",
+          "kind": "goal",
+          "pos": 61,
+          "minute": "57'",
+          "label": "57' Anthony Gordon 进球"
+        },
+        {
+          "id": "50695580",
+          "title": "Raphinha drills home third goal for Barcelona",
+          "duration": 56,
+          "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/ebefb1252f1e4964b968ab2cf32145531004/ebefb1252f1e4964b968ab2cf32145531004.jpg",
+          "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1205/ebefb125-2f1e-4964-b968-ab2cf3214553/ebefb125-2f1e-4964-b968-ab2cf3214553.mp4",
+          "web": "https://www.espn.com/video/clip/_/id/50695580/raphinha-drills-home-third-goal-barcelona",
+          "kind": "goal",
+          "pos": 72,
+          "minute": "68'",
+          "label": "68' Raphinha 进球"
+        },
+        {
+          "id": "50695747",
+          "title": "Raphinha finds the back of the net for Barcelona",
+          "duration": 61,
+          "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1205/d8c2c364-e451-403c-996a-ca3671c28bde/d8c2c364-e451-403c-996a-ca3671c28bde.jpg",
+          "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1205/d8c2c364-e451-403c-996a-ca3671c28bde/d8c2c364-e451-403c-996a-ca3671c28bde.mp4",
+          "web": "https://www.espn.com/video/clip/_/id/50695747/raphinha-finds-back-net-barcelona",
+          "kind": "goal",
+          "pos": 85,
+          "minute": "81'",
+          "label": "81' Raphinha 进球"
+        },
+        {
+          "id": "50695836",
+          "title": "Williot Swedberg finds the back of the net for Celta Vigo",
+          "duration": 49,
+          "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1205/874fba5b-e230-44a9-9590-62cba0432430/874fba5b-e230-44a9-9590-62cba0432430.jpg",
+          "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1205/874fba5b-e230-44a9-9590-62cba0432430/874fba5b-e230-44a9-9590-62cba0432430.mp4",
+          "web": "https://www.espn.com/video/clip/_/id/50695836/williot-swedberg-finds-back-net-celta-vigo",
+          "kind": "goal",
+          "pos": 93,
+          "minute": "89'",
+          "label": "89' Williot Swedberg 进球"
+        },
+        {
+          "id": "50696213",
+          "title": "Gordon stunner and Raphinha double as Barcelona hit four vs. Celta Vigo",
+          "duration": 104,
+          "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_Gordon_stunner_and_Raphinha_double_as_Barcelona_hit_four_vs_Celta_Vigo/dm_261205_Gordon_stunner_and_Raphinha_double_as_Barcelona_hit_four_vs_Celta_Vigo.jpg",
+          "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1205/dm_261205_Gordon_stunner_and_Raphinha_double_as_Barcelona_hit_four_vs_Celta_Vigo/dm_261205_Gordon_stunner_and_Raphinha_double_as_Barcelona_hit_four_vs_Celta_Vigo.mp4",
+          "web": "https://www.espn.com/video/clip/_/id/50696213/gordon-stunner-raphinha-double-barcelona-hit-four-vs-celta-vigo",
+          "kind": "other",
+          "pos": null,
+          "minute": "",
+          "label": "赛后视频"
+        }
+      ],
+      "commentary": [
+        {
+          "pos": 0,
+          "minute": "",
+          "period": 1,
+          "side": "",
+          "kind": "info",
+          "play_id": "",
+          "players": [],
+          "cn": "双方首发名单公布，球员正在热身。",
+          "en": "Lineups are announced and players are warming up."
+        },
+        {
+          "pos": 0,
+          "minute": "",
+          "period": 1,
+          "side": "",
+          "kind": "info",
+          "play_id": "56105151",
+          "players": [],
+          "cn": "上半场比赛开始。",
+          "en": "First Half begins."
+        },
+        {
+          "pos": 4,
+          "minute": "4'",
+          "period": 1,
+          "side": "home",
+          "kind": "info",
+          "play_id": "56106090",
+          "players": [
+            "Karim Adeyemi"
+          ],
+          "cn": "VAR 判罚：No Penalty Barcelona。",
+          "en": "VAR Decision: No Penalty Barcelona."
+        },
+        {
+          "pos": 7,
+          "minute": "7'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56106416",
+          "players": [
+            "Gavi"
+          ],
+          "cn": "Gavi（巴塞罗那）手球犯规。",
+          "en": "Handball by Gavi (Barcelona)."
+        },
+        {
+          "pos": 9,
+          "minute": "9'",
+          "period": 1,
+          "side": "away",
+          "kind": "offside",
+          "play_id": "56106705",
+          "players": [
+            "Javi Rodríguez"
+          ],
+          "cn": "塞尔塔的 Javi Rueda 越位。",
+          "en": "Offside, Celta Vigo. Javi Rueda is caught offside."
+        },
+        {
+          "pos": 13,
+          "minute": "13'",
+          "period": 1,
+          "side": "home",
+          "kind": "shot_off",
+          "play_id": "56107346",
+          "players": [
+            "Rodri",
+            "Karim Adeyemi"
+          ],
+          "cn": "Rodri（巴塞罗那）在禁区外右脚射门，擦着右上角偏出，Karim Adeyemi助攻。",
+          "en": "Attempt missed. Rodri (Barcelona) right footed shot from outside the box is close, but misses the top right corner. Assisted by Karim Adeyemi."
+        },
+        {
+          "pos": 18,
+          "minute": "18'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56108412",
+          "players": [
+            "Anthony Gordon",
+            "Álvaro Núñez"
+          ],
+          "cn": "Álvaro Núñez（塞尔塔）在后场制造任意球。",
+          "en": "Álvaro Núñez (Celta Vigo) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 18,
+          "minute": "18'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56108412",
+          "players": [
+            "Anthony Gordon",
+            "Álvaro Núñez"
+          ],
+          "cn": "Anthony Gordon（巴塞罗那）犯规。",
+          "en": "Foul by Anthony Gordon (Barcelona)."
+        },
+        {
+          "pos": 19,
+          "minute": "19'",
+          "period": 1,
+          "side": "away",
+          "kind": "shot_blocked",
+          "play_id": "56108667",
+          "players": [
+            "Andrés Antañón",
+            "Couhaib Driouech"
+          ],
+          "cn": "Andrés Antañón（塞尔塔）在禁区外右脚射门，被防守球员封堵，Couhaib Driouech助攻。",
+          "en": "Attempt blocked. Andrés Antañón (Celta Vigo) right footed shot from outside the box is blocked. Assisted by Couhaib Driouech."
+        },
+        {
+          "pos": 20,
+          "minute": "20'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56108680",
+          "players": [
+            "Rodri",
+            "Ilaix Moriba"
+          ],
+          "cn": "Ilaix Moriba（塞尔塔）在前场制造任意球。",
+          "en": "Ilaix Moriba (Celta Vigo) wins a free kick in the attacking half."
+        },
+        {
+          "pos": 20,
+          "minute": "20'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56108680",
+          "players": [
+            "Rodri",
+            "Ilaix Moriba"
+          ],
+          "cn": "Rodri（巴塞罗那）犯规。",
+          "en": "Foul by Rodri (Barcelona)."
+        },
+        {
+          "pos": 21,
+          "minute": "21'",
+          "period": 1,
+          "side": "away",
+          "kind": "offside",
+          "play_id": "56108796",
+          "players": [
+            "Álvaro Núñez"
+          ],
+          "cn": "塞尔塔的 Marcos Alonso 越位。",
+          "en": "Offside, Celta Vigo. Marcos Alonso is caught offside."
+        },
+        {
+          "pos": 21,
+          "minute": "21'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56108802",
+          "players": [
+            "Andrés Antañón",
+            "Gavi"
+          ],
+          "cn": "Andrés Antañón（塞尔塔）犯规。",
+          "en": "Foul by Andrés Antañón (Celta Vigo)."
+        },
+        {
+          "pos": 21,
+          "minute": "21'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56108802",
+          "players": [
+            "Andrés Antañón",
+            "Gavi"
+          ],
+          "cn": "Gavi（巴塞罗那）在前场制造任意球。",
+          "en": "Gavi (Barcelona) wins a free kick in the attacking half."
+        },
+        {
+          "pos": 22,
+          "minute": "22'",
+          "period": 1,
+          "side": "home",
+          "kind": "shot_blocked",
+          "play_id": "56109179",
+          "players": [
+            "Fermín López",
+            "Gabriel Jesus"
+          ],
+          "cn": "Fermín López（巴塞罗那）在禁区外左脚射门，被防守球员封堵，Gabriel Jesus助攻。",
+          "en": "Attempt blocked. Fermín López (Barcelona) left footed shot from outside the box is blocked. Assisted by Gabriel Jesus."
+        },
+        {
+          "pos": 24,
+          "minute": "24'",
+          "period": 1,
+          "side": "away",
+          "kind": "shot_on",
+          "play_id": "56109363",
+          "players": [
+            "Javi Rueda",
+            "Álvaro Núñez"
+          ],
+          "cn": "Javi Rueda（塞尔塔）在禁区右侧右脚射门，被 Joan García 在右上角扑出，Álvaro Núñez助攻。",
+          "en": "Attempt saved. Javi Rueda (Celta Vigo) right footed shot from the right side of the box is saved in the top right corner by Joan García (Barcelona). Assisted by Álvaro Núñez."
+        },
+        {
+          "pos": 24,
+          "minute": "24'",
+          "period": 1,
+          "side": "away",
+          "kind": "corner",
+          "play_id": "56109365",
+          "players": [],
+          "cn": "塞尔塔获得角球，Joan García 将球碰出底线。",
+          "en": "Corner, Celta Vigo. Conceded by Joan García."
+        },
+        {
+          "pos": 27,
+          "minute": "27'",
+          "period": 1,
+          "side": "home",
+          "kind": "shot_off",
+          "play_id": "56109826",
+          "players": [
+            "Anthony Gordon",
+            "Karim Adeyemi"
+          ],
+          "cn": "Anthony Gordon（巴塞罗那）在禁区左侧右脚射门，稍稍偏右，Karim Adeyemi助攻。",
+          "en": "Attempt missed. Anthony Gordon (Barcelona) right footed shot from the left side of the box is close, but misses to the right. Assisted by Karim Adeyemi."
+        },
+        {
+          "pos": 28,
+          "minute": "28'",
+          "period": 1,
+          "side": "home",
+          "kind": "shot_off",
+          "play_id": "56110127",
+          "players": [
+            "Anthony Gordon",
+            "Karim Adeyemi"
+          ],
+          "cn": "Anthony Gordon（巴塞罗那）在小禁区左侧左脚射门，稍稍偏左，Karim Adeyemi助攻。",
+          "en": "Attempt missed. Anthony Gordon (Barcelona) left footed shot from the left side of the six yard box is close, but misses to the left. Assisted by Karim Adeyemi."
+        },
+        {
+          "pos": 30,
+          "minute": "30'",
+          "period": 1,
+          "side": "home",
+          "kind": "shot_off",
+          "play_id": "56110246",
+          "players": [
+            "Anthony Gordon"
+          ],
+          "cn": "Anthony Gordon（巴塞罗那）在禁区左侧右脚射门，稍稍偏右。",
+          "en": "Attempt missed. Anthony Gordon (Barcelona) right footed shot from the left side of the box is close, but misses to the right."
+        },
+        {
+          "pos": 31,
+          "minute": "31'",
+          "period": 1,
+          "side": "home",
+          "kind": "shot_on",
+          "play_id": "56110445",
+          "players": [
+            "Gavi",
+            "Rodri"
+          ],
+          "cn": "Gavi（巴塞罗那）在禁区中路左脚射门，被 Ionut Radu 在球门中路扑出，Rodri助攻。",
+          "en": "Attempt saved. Gavi (Barcelona) left footed shot from the centre of the box is saved in the centre of the goal by Ionut Radu (Celta Vigo). Assisted by Rodri."
+        },
+        {
+          "pos": 33,
+          "minute": "33'",
+          "period": 1,
+          "side": "home",
+          "kind": "shot_off",
+          "play_id": "56110656",
+          "players": [
+            "Gabriel Jesus",
+            "Anthony Gordon"
+          ],
+          "cn": "Gabriel Jesus（巴塞罗那）在禁区左侧左脚射门，稍稍偏左，Anthony Gordon直塞助攻。",
+          "en": "Attempt missed. Gabriel Jesus (Barcelona) left footed shot from the left side of the box is close, but misses to the left. Assisted by Anthony Gordon with a through ball."
+        },
+        {
+          "pos": 34,
+          "minute": "34'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56110738",
+          "players": [
+            "Eric García",
+            "Javi Rueda"
+          ],
+          "cn": "Javi Rueda（塞尔塔）在右路制造任意球。",
+          "en": "Javi Rueda (Celta Vigo) wins a free kick on the right wing."
+        },
+        {
+          "pos": 34,
+          "minute": "34'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56110738",
+          "players": [
+            "Eric García",
+            "Javi Rueda"
+          ],
+          "cn": "Eric García（巴塞罗那）犯规。",
+          "en": "Foul by Eric García (Barcelona)."
+        },
+        {
+          "pos": 35,
+          "minute": "35'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56110751",
+          "players": [
+            "João Cancelo",
+            "Álvaro Núñez"
+          ],
+          "cn": "Álvaro Núñez（塞尔塔）在前场制造任意球。",
+          "en": "Álvaro Núñez (Celta Vigo) wins a free kick in the attacking half."
+        },
+        {
+          "pos": 35,
+          "minute": "35'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56110751",
+          "players": [
+            "João Cancelo",
+            "Álvaro Núñez"
+          ],
+          "cn": "João Cancelo（巴塞罗那）犯规。",
+          "en": "Foul by João Cancelo (Barcelona)."
+        },
+        {
+          "pos": 37,
+          "minute": "37'",
+          "period": 1,
+          "side": "away",
+          "kind": "shot_off",
+          "play_id": "56110979",
+          "players": [
+            "Ilaix Moriba",
+            "Sergio Carreira"
+          ],
+          "cn": "Ilaix Moriba（塞尔塔）在禁区左侧左脚射门，擦着左上角偏出，Sergio Carreira直塞助攻。",
+          "en": "Attempt missed. Ilaix Moriba (Celta Vigo) left footed shot from the left side of the box is close, but misses the top left corner. Assisted by Sergio Carreira with a through ball."
+        },
+        {
+          "pos": 39,
+          "minute": "39'",
+          "period": 1,
+          "side": "home",
+          "kind": "shot_off",
+          "play_id": "56111266",
+          "players": [
+            "Karim Adeyemi",
+            "Fermín López"
+          ],
+          "cn": "Karim Adeyemi（巴塞罗那）在小禁区右侧左脚射门，高出横梁，Fermín López传中助攻。",
+          "en": "Attempt missed. Karim Adeyemi (Barcelona) left footed shot from the right side of the six yard box is too high. Assisted by Fermín López with a cross."
+        },
+        {
+          "pos": 41,
+          "minute": "41'",
+          "period": 1,
+          "side": "away",
+          "kind": "offside",
+          "play_id": "56111633",
+          "players": [
+            "Andrei Radu"
+          ],
+          "cn": "塞尔塔的 Pablo Durán 越位。",
+          "en": "Offside, Celta Vigo. Pablo Durán is caught offside."
+        },
+        {
+          "pos": 42,
+          "minute": "42'",
+          "period": 1,
+          "side": "home",
+          "kind": "goal",
+          "play_id": "56111727",
+          "players": [
+            "Gavi"
+          ],
+          "cn": "进球！Gavi（巴塞罗那）在禁区外右脚射门破门，皮球钻入球门右下角。比分变为 巴塞罗那 1-0 塞尔塔。",
+          "en": "Goal! Barcelona 1, Celta Vigo 0. Gavi (Barcelona) right footed shot from outside the box to the bottom right corner."
+        },
+        {
+          "pos": 44,
+          "minute": "44'",
+          "period": 1,
+          "side": "home",
+          "kind": "shot_off",
+          "play_id": "56111910",
+          "players": [
+            "João Cancelo",
+            "Fermín López"
+          ],
+          "cn": "João Cancelo（巴塞罗那）在禁区外右脚射门，稍稍偏左，Fermín López助攻。",
+          "en": "Attempt missed. João Cancelo (Barcelona) right footed shot from outside the box is close, but misses to the left. Assisted by Fermín López."
+        },
+        {
+          "pos": 45,
+          "minute": "45'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56112032",
+          "players": [
+            "Fermín López",
+            "Pablo Durán"
+          ],
+          "cn": "Pablo Durán（塞尔塔）在右路制造任意球。",
+          "en": "Pablo Durán (Celta Vigo) wins a free kick on the right wing."
+        },
+        {
+          "pos": 45,
+          "minute": "45'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56112032",
+          "players": [
+            "Fermín López",
+            "Pablo Durán"
+          ],
+          "cn": "Fermín López（巴塞罗那）犯规。",
+          "en": "Foul by Fermín López (Barcelona)."
+        },
+        {
+          "pos": 45,
+          "minute": "45'",
+          "period": 1,
+          "side": "",
+          "kind": "info",
+          "play_id": "",
+          "players": [],
+          "cn": "第四官员示意补时 3 分钟。",
+          "en": "Fourth official has announced 3 minutes of added time."
+        },
+        {
+          "pos": 47,
+          "minute": "45'+2'",
+          "period": 1,
+          "side": "home",
+          "kind": "corner",
+          "play_id": "56112326",
+          "players": [],
+          "cn": "巴塞罗那获得角球，Sebastián Cáceres 将球碰出底线。",
+          "en": "Corner, Barcelona. Conceded by Sebastián Cáceres."
+        },
+        {
+          "pos": 47,
+          "minute": "45'+2'",
+          "period": 1,
+          "side": "home",
+          "kind": "corner",
+          "play_id": "56112331",
+          "players": [],
+          "cn": "巴塞罗那获得角球，Javi Rueda 将球碰出底线。",
+          "en": "Corner, Barcelona. Conceded by Javi Rueda."
+        },
+        {
+          "pos": 48,
+          "minute": "45'+3'",
+          "period": 1,
+          "side": "home",
+          "kind": "shot_off",
+          "play_id": "56112335",
+          "players": [
+            "Fermín López"
+          ],
+          "cn": "Fermín López（巴塞罗那）在禁区外右脚射门，偏出左侧门柱（角球机会）。",
+          "en": "Attempt missed. Fermín López (Barcelona) right footed shot from outside the box misses to the left following a corner."
+        },
+        {
+          "pos": 48,
+          "minute": "45'+3'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56112441",
+          "players": [
+            "João Cancelo",
+            "Álvaro Núñez"
+          ],
+          "cn": "Álvaro Núñez（塞尔塔）在右路制造任意球。",
+          "en": "Álvaro Núñez (Celta Vigo) wins a free kick on the right wing."
+        },
+        {
+          "pos": 48,
+          "minute": "45'+3'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56112441",
+          "players": [
+            "João Cancelo",
+            "Álvaro Núñez"
+          ],
+          "cn": "João Cancelo（巴塞罗那）犯规。",
+          "en": "Foul by João Cancelo (Barcelona)."
+        },
+        {
+          "pos": 49,
+          "minute": "45'+4'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56112447",
+          "players": [
+            "Marcos Alonso",
+            "Karim Adeyemi"
+          ],
+          "cn": "Marcos Alonso（塞尔塔）犯规。",
+          "en": "Foul by Marcos Alonso (Celta Vigo)."
+        },
+        {
+          "pos": 49,
+          "minute": "45'+4'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56112447",
+          "players": [
+            "Marcos Alonso",
+            "Karim Adeyemi"
+          ],
+          "cn": "Karim Adeyemi（巴塞罗那）在后场制造任意球。",
+          "en": "Karim Adeyemi (Barcelona) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 49,
+          "minute": "45'+4'",
+          "period": 1,
+          "side": "away",
+          "kind": "yellow",
+          "play_id": "56112448",
+          "players": [
+            "Marcos Alonso"
+          ],
+          "cn": "Marcos Alonso（塞尔塔）吃到黄牌（恶意犯规）。",
+          "en": "Marcos Alonso (Celta Vigo) is shown the yellow card for a bad foul."
+        },
+        {
+          "pos": 49,
+          "minute": "45'+4'",
+          "period": 1,
+          "side": "",
+          "kind": "info",
+          "play_id": "",
+          "players": [],
+          "cn": "上半场结束，比分 巴塞罗那 1-0 塞尔塔。",
+          "en": "First Half ends, Barcelona 1, Celta Vigo 0."
+        },
+        {
+          "pos": 49,
+          "minute": "45'",
+          "period": 2,
+          "side": "away",
+          "kind": "sub",
+          "play_id": "56115558",
+          "players": [
+            "Javi Galán",
+            "Marcos Alonso"
+          ],
+          "cn": "塞尔塔换人：Javi Galán 替换 Marcos Alonso。",
+          "en": "Substitution, Celta Vigo. Javi Galán replaces Marcos Alonso."
+        },
+        {
+          "pos": 49,
+          "minute": "45'",
+          "period": 2,
+          "side": "away",
+          "kind": "sub",
+          "play_id": "56115617",
+          "players": [
+            "Hugo Álvarez",
+            "Couhaib Driouech"
+          ],
+          "cn": "塞尔塔换人：Hugo Álvarez 替换 Couhaib Driouech。",
+          "en": "Substitution, Celta Vigo. Hugo Álvarez replaces Couhaib Driouech."
+        },
+        {
+          "pos": 49,
+          "minute": "45'",
+          "period": 2,
+          "side": "",
+          "kind": "info",
+          "play_id": "56115618",
+          "players": [],
+          "cn": "下半场比赛开始，当前比分 巴塞罗那 1-0 塞尔塔。",
+          "en": "Second Half begins Barcelona 1, Celta Vigo 0."
+        },
+        {
+          "pos": 49,
+          "minute": "45'",
+          "period": 2,
+          "side": "away",
+          "kind": "sub",
+          "play_id": "56116019",
+          "players": [
+            "Williot Swedberg",
+            "Álvaro Núñez"
+          ],
+          "cn": "塞尔塔换人：Williot Swedberg 替换 Álvaro Núñez。",
+          "en": "Substitution, Celta Vigo. Williot Swedberg replaces Álvaro Núñez."
+        },
+        {
+          "pos": 51,
+          "minute": "47'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56116168",
+          "players": [
+            "Javi Rueda",
+            "João Cancelo"
+          ],
+          "cn": "Javi Rueda（塞尔塔）犯规。",
+          "en": "Foul by Javi Rueda (Celta Vigo)."
+        },
+        {
+          "pos": 51,
+          "minute": "47'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56116168",
+          "players": [
+            "Javi Rueda",
+            "João Cancelo"
+          ],
+          "cn": "João Cancelo（巴塞罗那）在后场制造任意球。",
+          "en": "João Cancelo (Barcelona) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 51,
+          "minute": "47'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56116178",
+          "players": [
+            "Javi Galán",
+            "Karim Adeyemi"
+          ],
+          "cn": "Javi Galán（塞尔塔）犯规。",
+          "en": "Foul by Javi Galán (Celta Vigo)."
+        },
+        {
+          "pos": 51,
+          "minute": "47'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56116178",
+          "players": [
+            "Javi Galán",
+            "Karim Adeyemi"
+          ],
+          "cn": "Karim Adeyemi（巴塞罗那）在后场制造任意球。",
+          "en": "Karim Adeyemi (Barcelona) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 52,
+          "minute": "48'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56116407",
+          "players": [
+            "Jules Koundé",
+            "Williot Swedberg"
+          ],
+          "cn": "Williot Swedberg（塞尔塔）在后场制造任意球。",
+          "en": "Williot Swedberg (Celta Vigo) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 52,
+          "minute": "48'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56116407",
+          "players": [
+            "Jules Koundé",
+            "Williot Swedberg"
+          ],
+          "cn": "Jules Koundé（巴塞罗那）犯规。",
+          "en": "Foul by Jules Koundé (Barcelona)."
+        },
+        {
+          "pos": 52,
+          "minute": "48'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56116409",
+          "players": [
+            "Pablo Durán",
+            "Pau Cubarsí"
+          ],
+          "cn": "Pablo Durán（塞尔塔）犯规。",
+          "en": "Foul by Pablo Durán (Celta Vigo)."
+        },
+        {
+          "pos": 52,
+          "minute": "48'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56116409",
+          "players": [
+            "Pablo Durán",
+            "Pau Cubarsí"
+          ],
+          "cn": "Pau Cubarsí（巴塞罗那）在后场制造任意球。",
+          "en": "Pau Cubarsí (Barcelona) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 56,
+          "minute": "52'",
+          "period": 2,
+          "side": "home",
+          "kind": "shot_off",
+          "play_id": "56116909",
+          "players": [
+            "Rodri",
+            "Karim Adeyemi"
+          ],
+          "cn": "Rodri（巴塞罗那）在禁区中路右脚射门，偏出左侧门柱，Karim Adeyemi助攻。",
+          "en": "Attempt missed. Rodri (Barcelona) right footed shot from the centre of the box misses to the left. Assisted by Karim Adeyemi."
+        },
+        {
+          "pos": 56,
+          "minute": "52'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56117126",
+          "players": [
+            "Ilaix Moriba",
+            "Fermín López"
+          ],
+          "cn": "Ilaix Moriba（塞尔塔）犯规。",
+          "en": "Foul by Ilaix Moriba (Celta Vigo)."
+        },
+        {
+          "pos": 56,
+          "minute": "52'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56117126",
+          "players": [
+            "Ilaix Moriba",
+            "Fermín López"
+          ],
+          "cn": "Fermín López（巴塞罗那）在后场制造任意球。",
+          "en": "Fermín López (Barcelona) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 57,
+          "minute": "53'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56117131",
+          "players": [
+            "Sebastián Cáceres",
+            "Gabriel Jesus"
+          ],
+          "cn": "Sebastián Cáceres（塞尔塔）犯规。",
+          "en": "Foul by Sebastián Cáceres (Celta Vigo)."
+        },
+        {
+          "pos": 57,
+          "minute": "53'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56117131",
+          "players": [
+            "Sebastián Cáceres",
+            "Gabriel Jesus"
+          ],
+          "cn": "Gabriel Jesus（巴塞罗那）在后场制造任意球。",
+          "en": "Gabriel Jesus (Barcelona) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 58,
+          "minute": "54'",
+          "period": 2,
+          "side": "home",
+          "kind": "shot_off",
+          "play_id": "56117434",
+          "players": [
+            "Karim Adeyemi",
+            "Jules Koundé"
+          ],
+          "cn": "Karim Adeyemi（巴塞罗那）在禁区右侧右脚射门，高出并偏右，Jules Koundé助攻。",
+          "en": "Attempt missed. Karim Adeyemi (Barcelona) right footed shot from the right side of the box is high and wide to the right. Assisted by Jules Koundé."
+        },
+        {
+          "pos": 59,
+          "minute": "55'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56117711",
+          "players": [
+            "João Cancelo",
+            "Hugo Álvarez"
+          ],
+          "cn": "Hugo Álvarez（塞尔塔）在后场制造任意球。",
+          "en": "Hugo Álvarez (Celta Vigo) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 59,
+          "minute": "55'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56117711",
+          "players": [
+            "João Cancelo",
+            "Hugo Álvarez"
+          ],
+          "cn": "João Cancelo（巴塞罗那）犯规。",
+          "en": "Foul by João Cancelo (Barcelona)."
+        },
+        {
+          "pos": 60,
+          "minute": "56'",
+          "period": 2,
+          "side": "home",
+          "kind": "sub",
+          "play_id": "56117729",
+          "players": [
+            "Raphinha",
+            "Gabriel Jesus"
+          ],
+          "cn": "巴塞罗那换人：Raphinha 替换 Gabriel Jesus。",
+          "en": "Substitution, Barcelona. Raphinha replaces Gabriel Jesus."
+        },
+        {
+          "pos": 60,
+          "minute": "56'",
+          "period": 2,
+          "side": "home",
+          "kind": "sub",
+          "play_id": "56117927",
+          "players": [
+            "Pedri",
+            "Gavi"
+          ],
+          "cn": "巴塞罗那换人：Pedri 替换 Gavi。",
+          "en": "Substitution, Barcelona. Pedri replaces Gavi."
+        },
+        {
+          "pos": 60,
+          "minute": "56'",
+          "period": 2,
+          "side": "home",
+          "kind": "shot_on",
+          "play_id": "56117922",
+          "players": [
+            "Fermín López",
+            "Anthony Gordon"
+          ],
+          "cn": "Fermín López（巴塞罗那）在禁区外右脚射门，被 Ionut Radu 在球门中路扑出，Anthony Gordon助攻。",
+          "en": "Attempt saved. Fermín López (Barcelona) right footed shot from outside the box is saved in the centre of the goal by Ionut Radu (Celta Vigo). Assisted by Anthony Gordon."
+        },
+        {
+          "pos": 61,
+          "minute": "57'",
+          "period": 2,
+          "side": "home",
+          "kind": "goal",
+          "play_id": "56118029",
+          "players": [
+            "Anthony Gordon",
+            "João Cancelo"
+          ],
+          "cn": "进球！Anthony Gordon（巴塞罗那）在禁区左侧右脚射门破门，皮球钻入球门右下角，João Cancelo助攻。比分变为 巴塞罗那 2-0 塞尔塔。",
+          "en": "Goal! Barcelona 2, Celta Vigo 0. Anthony Gordon (Barcelona) right footed shot from the left side of the box to the bottom right corner. Assisted by João Cancelo."
+        },
+        {
+          "pos": 62,
+          "minute": "58'",
+          "period": 2,
+          "side": "away",
+          "kind": "sub",
+          "play_id": "56118195",
+          "players": [
+            "Hugo Burcio",
+            "Andrés Antañón"
+          ],
+          "cn": "塞尔塔换人：Hugo Burcio 替换 Andrés Antañón。",
+          "en": "Substitution, Celta Vigo. Hugo Burcio replaces Andrés Antañón."
+        },
+        {
+          "pos": 63,
+          "minute": "59'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56118507",
+          "players": [
+            "Anthony Gordon",
+            "Javi Rodríguez"
+          ],
+          "cn": "Javi Rodríguez（塞尔塔）在后场制造任意球。",
+          "en": "Javi Rodríguez (Celta Vigo) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 63,
+          "minute": "59'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56118507",
+          "players": [
+            "Anthony Gordon",
+            "Javi Rodríguez"
+          ],
+          "cn": "Anthony Gordon（巴塞罗那）犯规。",
+          "en": "Foul by Anthony Gordon (Barcelona)."
+        },
+        {
+          "pos": 64,
+          "minute": "60'",
+          "period": 2,
+          "side": "away",
+          "kind": "offside",
+          "play_id": "56118515",
+          "players": [
+            "Hugo Álvarez"
+          ],
+          "cn": "塞尔塔的 Pablo Durán 越位。",
+          "en": "Offside, Celta Vigo. Pablo Durán is caught offside."
+        },
+        {
+          "pos": 66,
+          "minute": "62'",
+          "period": 2,
+          "side": "away",
+          "kind": "shot_on",
+          "play_id": "56119022",
+          "players": [
+            "Pablo Durán",
+            "Williot Swedberg"
+          ],
+          "cn": "Pablo Durán（塞尔塔）在禁区中路右脚射门，被 Joan García 在球门中路扑出，Williot Swedberg直塞助攻。",
+          "en": "Attempt saved. Pablo Durán (Celta Vigo) right footed shot from the centre of the box is saved in the centre of the goal by Joan García (Barcelona). Assisted by Williot Swedberg with a through ball."
+        },
+        {
+          "pos": 69,
+          "minute": "65'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56119583",
+          "players": [
+            "Javi Galán",
+            "Karim Adeyemi"
+          ],
+          "cn": "Javi Galán（塞尔塔）犯规。",
+          "en": "Foul by Javi Galán (Celta Vigo)."
+        },
+        {
+          "pos": 69,
+          "minute": "65'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56119583",
+          "players": [
+            "Javi Galán",
+            "Karim Adeyemi"
+          ],
+          "cn": "Karim Adeyemi（巴塞罗那）在后场制造任意球。",
+          "en": "Karim Adeyemi (Barcelona) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 69,
+          "minute": "65'",
+          "period": 2,
+          "side": "away",
+          "kind": "yellow",
+          "play_id": "56119785",
+          "players": [
+            "Javi Galán"
+          ],
+          "cn": "Javi Galán（塞尔塔）吃到黄牌（恶意犯规）。",
+          "en": "Javi Galán (Celta Vigo) is shown the yellow card for a bad foul."
+        },
+        {
+          "pos": 71,
+          "minute": "67'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56122571",
+          "players": [
+            "Hugo Burcio",
+            "Fermín López"
+          ],
+          "cn": "Hugo Burcio（塞尔塔）犯规。",
+          "en": "Foul by Hugo Burcio (Celta Vigo)."
+        },
+        {
+          "pos": 71,
+          "minute": "67'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56122571",
+          "players": [
+            "Hugo Burcio",
+            "Fermín López"
+          ],
+          "cn": "Fermín López（巴塞罗那）在后场制造任意球。",
+          "en": "Fermín López (Barcelona) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 71,
+          "minute": "67'",
+          "period": 2,
+          "side": "away",
+          "kind": "yellow",
+          "play_id": "56120271",
+          "players": [
+            "Hugo Burcio"
+          ],
+          "cn": "Hugo Burcio（塞尔塔）吃到黄牌（恶意犯规）。",
+          "en": "Hugo Burcio (Celta Vigo) is shown the yellow card for a bad foul."
+        },
+        {
+          "pos": 72,
+          "minute": "68'",
+          "period": 2,
+          "side": "home",
+          "kind": "goal",
+          "play_id": "56120288",
+          "players": [
+            "Raphinha",
+            "Fermín López"
+          ],
+          "cn": "进球！Raphinha（巴塞罗那）在禁区中路左脚射门破门，皮球钻入球门上部中路，Fermín López助攻。比分变为 巴塞罗那 3-0 塞尔塔。",
+          "en": "Goal! Barcelona 3, Celta Vigo 0. Raphinha (Barcelona) left footed shot from the centre of the box to the high centre of the goal. Assisted by Fermín López."
+        },
+        {
+          "pos": 74,
+          "minute": "70'",
+          "period": 2,
+          "side": "away",
+          "kind": "offside",
+          "play_id": "56120613",
+          "players": [
+            "Hugo Álvarez"
+          ],
+          "cn": "塞尔塔的 Williot Swedberg 越位。",
+          "en": "Offside, Celta Vigo. Williot Swedberg is caught offside."
+        },
+        {
+          "pos": 74,
+          "minute": "70'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56120790",
+          "players": [
+            "Ilaix Moriba",
+            "Raphinha"
+          ],
+          "cn": "Ilaix Moriba（塞尔塔）犯规。",
+          "en": "Foul by Ilaix Moriba (Celta Vigo)."
+        },
+        {
+          "pos": 74,
+          "minute": "70'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56120790",
+          "players": [
+            "Ilaix Moriba",
+            "Raphinha"
+          ],
+          "cn": "Raphinha（巴塞罗那）在右路制造任意球。",
+          "en": "Raphinha (Barcelona) wins a free kick on the right wing."
+        },
+        {
+          "pos": 75,
+          "minute": "71'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56120794",
+          "players": [
+            "Javi Rodríguez",
+            "Anthony Gordon"
+          ],
+          "cn": "Javi Rodríguez（塞尔塔）犯规。",
+          "en": "Foul by Javi Rodríguez (Celta Vigo)."
+        },
+        {
+          "pos": 75,
+          "minute": "71'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56120794",
+          "players": [
+            "Javi Rodríguez",
+            "Anthony Gordon"
+          ],
+          "cn": "Anthony Gordon（巴塞罗那）在左路制造任意球。",
+          "en": "Anthony Gordon (Barcelona) wins a free kick on the left wing."
+        },
+        {
+          "pos": 76,
+          "minute": "72'",
+          "period": 2,
+          "side": "home",
+          "kind": "shot_off",
+          "play_id": "56120966",
+          "players": [
+            "Fermín López",
+            "Karim Adeyemi"
+          ],
+          "cn": "Fermín López（巴塞罗那）在禁区中路左脚射门，稍稍偏左，Karim Adeyemi助攻。",
+          "en": "Attempt missed. Fermín López (Barcelona) left footed shot from the centre of the box is close, but misses to the left. Assisted by Karim Adeyemi."
+        },
+        {
+          "pos": 76,
+          "minute": "72'",
+          "period": 2,
+          "side": "home",
+          "kind": "sub",
+          "play_id": "56121338",
+          "players": [
+            "Gerard Martín",
+            "Rodri"
+          ],
+          "cn": "巴塞罗那换人：Gerard Martín 替换 Rodri。",
+          "en": "Substitution, Barcelona. Gerard Martín replaces Rodri."
+        },
+        {
+          "pos": 76,
+          "minute": "72'",
+          "period": 2,
+          "side": "home",
+          "kind": "sub",
+          "play_id": "56121340",
+          "players": [
+            "Dani Olmo",
+            "Anthony Gordon"
+          ],
+          "cn": "巴塞罗那换人：Dani Olmo 替换 Anthony Gordon。",
+          "en": "Substitution, Barcelona. Dani Olmo replaces Anthony Gordon."
+        },
+        {
+          "pos": 77,
+          "minute": "73'",
+          "period": 2,
+          "side": "away",
+          "kind": "sub",
+          "play_id": "56121341",
+          "players": [
+            "Iago Aspas",
+            "Pablo Durán"
+          ],
+          "cn": "塞尔塔换人：Iago Aspas 替换 Pablo Durán。",
+          "en": "Substitution, Celta Vigo. Iago Aspas replaces Pablo Durán."
+        },
+        {
+          "pos": 78,
+          "minute": "74'",
+          "period": 2,
+          "side": "away",
+          "kind": "shot_blocked",
+          "play_id": "56121377",
+          "players": [
+            "Javi Rueda",
+            "Hugo Burcio"
+          ],
+          "cn": "Javi Rueda（塞尔塔）在禁区外右脚射门，被防守球员封堵，Hugo Burcio助攻。",
+          "en": "Attempt blocked. Javi Rueda (Celta Vigo) right footed shot from outside the box is blocked. Assisted by Hugo Burcio."
+        },
+        {
+          "pos": 79,
+          "minute": "75'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56121593",
+          "players": [
+            "Javi Rueda",
+            "João Cancelo"
+          ],
+          "cn": "Javi Rueda（塞尔塔）犯规。",
+          "en": "Foul by Javi Rueda (Celta Vigo)."
+        },
+        {
+          "pos": 79,
+          "minute": "75'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56121593",
+          "players": [
+            "Javi Rueda",
+            "João Cancelo"
+          ],
+          "cn": "João Cancelo（巴塞罗那）在前场制造任意球。",
+          "en": "João Cancelo (Barcelona) wins a free kick in the attacking half."
+        },
+        {
+          "pos": 80,
+          "minute": "76'",
+          "period": 2,
+          "side": "away",
+          "kind": "yellow",
+          "play_id": "56121788",
+          "players": [
+            "Javi Rueda"
+          ],
+          "cn": "Javi Rueda（塞尔塔）吃到黄牌（恶意犯规）。",
+          "en": "Javi Rueda (Celta Vigo) is shown the yellow card for a bad foul."
+        },
+        {
+          "pos": 82,
+          "minute": "78'",
+          "period": 2,
+          "side": "away",
+          "kind": "corner",
+          "play_id": "56121819",
+          "players": [],
+          "cn": "塞尔塔获得角球，Jules Koundé 将球碰出底线。",
+          "en": "Corner, Celta Vigo. Conceded by Jules Koundé."
+        },
+        {
+          "pos": 83,
+          "minute": "79'",
+          "period": 2,
+          "side": "home",
+          "kind": "shot_off",
+          "play_id": "56122106",
+          "players": [
+            "Raphinha",
+            "Dani Olmo"
+          ],
+          "cn": "Raphinha（巴塞罗那）在禁区左侧左脚射门，高出并偏左，Dani Olmo助攻。",
+          "en": "Attempt missed. Raphinha (Barcelona) left footed shot from the left side of the box is high and wide to the left. Assisted by Dani Olmo."
+        },
+        {
+          "pos": 84,
+          "minute": "80'",
+          "period": 2,
+          "side": "home",
+          "kind": "sub",
+          "play_id": "56122323",
+          "players": [
+            "Brian Fariñas",
+            "Eric García"
+          ],
+          "cn": "巴塞罗那换人：Brian Fariñas 替换 Eric García。",
+          "en": "Substitution, Barcelona. Brian Fariñas replaces Eric García."
+        },
+        {
+          "pos": 85,
+          "minute": "81'",
+          "period": 2,
+          "side": "home",
+          "kind": "shot_off",
+          "play_id": "56122287",
+          "players": [
+            "Karim Adeyemi",
+            "Gerard Martín"
+          ],
+          "cn": "Karim Adeyemi（巴塞罗那）在左侧小角度左路远距离左脚射门，偏出右侧门柱，Gerard Martín助攻。",
+          "en": "Attempt missed. Karim Adeyemi (Barcelona) left footed shot from a difficult angle and long range on the left misses to the right. Assisted by Gerard Martín."
+        },
+        {
+          "pos": 85,
+          "minute": "81'",
+          "period": 2,
+          "side": "home",
+          "kind": "goal",
+          "play_id": "56122288",
+          "players": [
+            "Raphinha",
+            "Karim Adeyemi"
+          ],
+          "cn": "进球！Raphinha（巴塞罗那）在近距离右脚射门破门，皮球钻入球门中路，Karim Adeyemi助攻。比分变为 巴塞罗那 4-0 塞尔塔。",
+          "en": "Goal! Barcelona 4, Celta Vigo 0. Raphinha (Barcelona) right footed shot from very close range to the centre of the goal. Assisted by Karim Adeyemi."
+        },
+        {
+          "pos": 87,
+          "minute": "83'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56122579",
+          "players": [
+            "Fermín López",
+            "Javi Rueda"
+          ],
+          "cn": "Javi Rueda（塞尔塔）在右路制造任意球。",
+          "en": "Javi Rueda (Celta Vigo) wins a free kick on the right wing."
+        },
+        {
+          "pos": 87,
+          "minute": "83'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56122579",
+          "players": [
+            "Fermín López",
+            "Javi Rueda"
+          ],
+          "cn": "Fermín López（巴塞罗那）犯规。",
+          "en": "Foul by Fermín López (Barcelona)."
+        },
+        {
+          "pos": 87,
+          "minute": "83'",
+          "period": 2,
+          "side": "home",
+          "kind": "yellow",
+          "play_id": "56122581",
+          "players": [
+            "Fermín López"
+          ],
+          "cn": "Fermín López（巴塞罗那）吃到黄牌。",
+          "en": "Fermín López (Barcelona) is shown the yellow card."
+        },
+        {
+          "pos": 88,
+          "minute": "84'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56122598",
+          "players": [
+            "Ilaix Moriba",
+            "Brian Fariñas"
+          ],
+          "cn": "Ilaix Moriba（塞尔塔）犯规。",
+          "en": "Foul by Ilaix Moriba (Celta Vigo)."
+        },
+        {
+          "pos": 88,
+          "minute": "84'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56122598",
+          "players": [
+            "Ilaix Moriba",
+            "Brian Fariñas"
+          ],
+          "cn": "Brian Fariñas（巴塞罗那）在后场制造任意球。",
+          "en": "Brian Fariñas (Barcelona) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 88,
+          "minute": "84'",
+          "period": 2,
+          "side": "away",
+          "kind": "yellow",
+          "play_id": "56122818",
+          "players": [
+            "Ilaix Moriba"
+          ],
+          "cn": "Ilaix Moriba（塞尔塔）吃到黄牌（恶意犯规）。",
+          "en": "Ilaix Moriba (Celta Vigo) is shown the yellow card for a bad foul."
+        },
+        {
+          "pos": 89,
+          "minute": "85'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56122826",
+          "players": [
+            "Javi Galán",
+            "Karim Adeyemi"
+          ],
+          "cn": "Javi Galán（塞尔塔）犯规。",
+          "en": "Foul by Javi Galán (Celta Vigo)."
+        },
+        {
+          "pos": 89,
+          "minute": "85'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56122826",
+          "players": [
+            "Javi Galán",
+            "Karim Adeyemi"
+          ],
+          "cn": "Karim Adeyemi（巴塞罗那）在后场制造任意球。",
+          "en": "Karim Adeyemi (Barcelona) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 91,
+          "minute": "87'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56122903",
+          "players": [
+            "João Cancelo",
+            "Iago Aspas"
+          ],
+          "cn": "Iago Aspas（塞尔塔）在右路制造任意球。",
+          "en": "Iago Aspas (Celta Vigo) wins a free kick on the right wing."
+        },
+        {
+          "pos": 91,
+          "minute": "87'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56122903",
+          "players": [
+            "João Cancelo",
+            "Iago Aspas"
+          ],
+          "cn": "João Cancelo（巴塞罗那）犯规。",
+          "en": "Foul by João Cancelo (Barcelona)."
+        },
+        {
+          "pos": 92,
+          "minute": "88'",
+          "period": 2,
+          "side": "away",
+          "kind": "shot_on",
+          "play_id": "56122971",
+          "players": [
+            "Ilaix Moriba",
+            "Iago Aspas"
+          ],
+          "cn": "Ilaix Moriba（塞尔塔）在禁区外左脚射门，被 Joan García 在右下角扑出，Iago Aspas助攻。",
+          "en": "Attempt saved. Ilaix Moriba (Celta Vigo) left footed shot from outside the box is saved in the bottom right corner by Joan García (Barcelona). Assisted by Iago Aspas."
+        },
+        {
+          "pos": 93,
+          "minute": "89'",
+          "period": 2,
+          "side": "away",
+          "kind": "shot_on",
+          "play_id": "56123077",
+          "players": [
+            "Javi Rueda",
+            "Williot Swedberg"
+          ],
+          "cn": "Javi Rueda（塞尔塔）在禁区右侧右脚射门，被 Joan García 在右下角扑出，Williot Swedberg助攻。",
+          "en": "Attempt saved. Javi Rueda (Celta Vigo) right footed shot from the right side of the box is saved in the bottom right corner by Joan García (Barcelona). Assisted by Williot Swedberg."
+        },
+        {
+          "pos": 93,
+          "minute": "89'",
+          "period": 2,
+          "side": "away",
+          "kind": "goal",
+          "play_id": "56123079",
+          "players": [
+            "Williot Swedberg"
+          ],
+          "cn": "进球！Williot Swedberg（塞尔塔）在禁区右侧右脚射门破门，皮球钻入球门中路。比分变为 巴塞罗那 4-1 塞尔塔。",
+          "en": "Goal! Barcelona 4, Celta Vigo 1. Williot Swedberg (Celta Vigo) right footed shot from the right side of the box to the centre of the goal."
+        },
+        {
+          "pos": 94,
+          "minute": "90'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56123175",
+          "players": [
+            "Fermín López",
+            "Ilaix Moriba"
+          ],
+          "cn": "Ilaix Moriba（塞尔塔）在后场制造任意球。",
+          "en": "Ilaix Moriba (Celta Vigo) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 94,
+          "minute": "90'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56123175",
+          "players": [
+            "Fermín López",
+            "Ilaix Moriba"
+          ],
+          "cn": "Fermín López（巴塞罗那）犯规。",
+          "en": "Foul by Fermín López (Barcelona)."
+        },
+        {
+          "pos": 94,
+          "minute": "90'",
+          "period": 2,
+          "side": "",
+          "kind": "info",
+          "play_id": "",
+          "players": [],
+          "cn": "第四官员示意补时 3 分钟。",
+          "en": "Fourth official has announced 3 minutes of added time."
+        },
+        {
+          "pos": 95,
+          "minute": "90'+1'",
+          "period": 2,
+          "side": "away",
+          "kind": "corner",
+          "play_id": "56123198",
+          "players": [],
+          "cn": "塞尔塔获得角球，Jules Koundé 将球碰出底线。",
+          "en": "Corner, Celta Vigo. Conceded by Jules Koundé."
+        },
+        {
+          "pos": 96,
+          "minute": "90'+2'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56123264",
+          "players": [
+            "Fermín López",
+            "Hugo Álvarez"
+          ],
+          "cn": "Hugo Álvarez（塞尔塔）在右路制造任意球。",
+          "en": "Hugo Álvarez (Celta Vigo) wins a free kick on the right wing."
+        },
+        {
+          "pos": 96,
+          "minute": "90'+2'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56123264",
+          "players": [
+            "Fermín López",
+            "Hugo Álvarez"
+          ],
+          "cn": "Fermín López（巴塞罗那）犯规。",
+          "en": "Foul by Fermín López (Barcelona)."
+        },
+        {
+          "pos": 98,
+          "minute": "90'+4'",
+          "period": 2,
+          "side": "home",
+          "kind": "shot_off",
+          "play_id": "56123337",
+          "players": [
+            "Karim Adeyemi",
+            "Joan García"
+          ],
+          "cn": "Karim Adeyemi（巴塞罗那）在禁区中路右脚射门，高出横梁，Joan García助攻。",
+          "en": "Attempt missed. Karim Adeyemi (Barcelona) right footed shot from the centre of the box is too high. Assisted by Joan García."
+        },
+        {
+          "pos": 98,
+          "minute": "90'+4'",
+          "period": 2,
+          "side": "",
+          "kind": "info",
+          "play_id": "",
+          "players": [],
+          "cn": "下半场结束，比分 巴塞罗那 4-1 塞尔塔。",
+          "en": "Second Half ends, Barcelona 4, Celta Vigo 1."
+        },
+        {
+          "pos": 98,
+          "minute": "",
+          "period": 2,
+          "side": "",
+          "kind": "info",
+          "play_id": "",
+          "players": [],
+          "cn": "全场比赛结束，最终比分 巴塞罗那 4-1 塞尔塔。",
+          "en": "Match ends, Barcelona 4, Celta Vigo 1."
+        }
+      ],
+      "replay": {
+        "max_pos": 98,
+        "periods": [
+          {
+            "n": 1,
+            "start_pos": 0,
+            "start_base": 0,
+            "end_base": 45,
+            "added": 4
+          },
+          {
+            "n": 2,
+            "start_pos": 49,
+            "start_base": 45,
+            "end_base": 90,
+            "added": 4
+          }
+        ],
+        "momentum": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0,
+          -0.83,
+          -0.67,
+          -0.5,
+          1.67,
+          1.5,
+          1.33,
+          1.0,
+          0.67,
+          0.83,
+          -1.58,
+          -2.33,
+          -1.92,
+          0.5,
+          0.58,
+          -4.33,
+          -3.33,
+          -2.67,
+          -0.17,
+          2.0,
+          2.17,
+          4.33,
+          6.33,
+          4.83,
+          5.33,
+          2.83,
+          0.83,
+          -0.0,
+          -2.5,
+          -2.17,
+          0.17,
+          0.5,
+          -0.33,
+          4.83,
+          4.17,
+          5.17,
+          2.83,
+          2.0,
+          5.17,
+          4.5,
+          3.0,
+          2.08,
+          0.5,
+          -0.08,
+          -0.67,
+          -0.58,
+          -0.33,
+          1.33,
+          0.75,
+          2.58,
+          2.58,
+          5.0,
+          8.92,
+          7.0,
+          5.83,
+          3.0,
+          1.67,
+          -2.58,
+          -2.83,
+          -2.25,
+          -2.17,
+          -1.42,
+          -1.33,
+          4.33,
+          3.67,
+          3.0,
+          3.33,
+          4.42,
+          3.17,
+          -0.17,
+          0.67,
+          0.33,
+          0.0,
+          -2.17,
+          0.33,
+          0.5,
+          7.33,
+          6.17,
+          4.0,
+          2.5,
+          0.75,
+          -0.08,
+          -1.92,
+          -4.42,
+          -11.42,
+          -8.75,
+          -8.75,
+          -7.5,
+          -5.08,
+          -0.83
+        ],
+        "tempo": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1
+        ],
+        "delays": []
+      },
+      "stats_groups": [
+        {
+          "id": "attack",
+          "title": "进攻表现",
+          "rows": [
+            {
+              "key": "totalShots",
+              "label": "射门次数",
+              "home_display": "21",
+              "away_display": "8",
+              "home_num": 21.0,
+              "away_num": 8.0,
+              "home_pct": 72.4,
+              "away_pct": 27.6
+            },
+            {
+              "key": "shotsOnTarget",
+              "label": "射正次数",
+              "home_display": "6",
+              "away_display": "5",
+              "home_num": 6.0,
+              "away_num": 5.0,
+              "home_pct": 54.5,
+              "away_pct": 45.5
+            },
+            {
+              "key": "shotPct",
+              "label": "射正率",
+              "home_display": "29%",
+              "away_display": "62%",
+              "home_num": 28.6,
+              "away_num": 62.5,
+              "home_pct": 31.4,
+              "away_pct": 68.6
+            },
+            {
+              "key": "wonCorners",
+              "label": "角球",
+              "home_display": "2",
+              "away_display": "3",
+              "home_num": 2.0,
+              "away_num": 3.0,
+              "home_pct": 40.0,
+              "away_pct": 60.0
+            },
+            {
+              "key": "offsides",
+              "label": "越位",
+              "home_display": "0",
+              "away_display": "5",
+              "home_num": 0.0,
+              "away_num": 5.0,
+              "home_pct": 0.0,
+              "away_pct": 100.0
+            }
+          ]
+        },
+        {
+          "id": "passing",
+          "title": "传控组织",
+          "rows": [
+            {
+              "key": "possessionPct",
+              "label": "控球率",
+              "home_display": "63.9%",
+              "away_display": "36.1%",
+              "home_num": 63.9,
+              "away_num": 36.1,
+              "home_pct": 63.9,
+              "away_pct": 36.1
+            },
+            {
+              "key": "accuratePasses",
+              "label": "成功传球",
+              "home_display": "614",
+              "away_display": "284",
+              "home_num": 614.0,
+              "away_num": 284.0,
+              "home_pct": 68.4,
+              "away_pct": 31.6
+            },
+            {
+              "key": "totalPasses",
+              "label": "总传球数",
+              "home_display": "666",
+              "away_display": "368",
+              "home_num": 666.0,
+              "away_num": 368.0,
+              "home_pct": 64.4,
+              "away_pct": 35.6
+            },
+            {
+              "key": "passPct",
+              "label": "传球成功率",
+              "home_display": "90%",
+              "away_display": "80%",
+              "home_num": 90.0,
+              "away_num": 80.0,
+              "home_pct": 52.9,
+              "away_pct": 47.1
+            },
+            {
+              "key": "accurateCrosses",
+              "label": "成功传中",
+              "home_display": "2",
+              "away_display": "0",
+              "home_num": 2.0,
+              "away_num": 0.0,
+              "home_pct": 100.0,
+              "away_pct": 0.0
+            },
+            {
+              "key": "accurateLongBalls",
+              "label": "成功长传",
+              "home_display": "25",
+              "away_display": "13",
+              "home_num": 25.0,
+              "away_num": 13.0,
+              "home_pct": 65.8,
+              "away_pct": 34.2
+            }
+          ]
+        },
+        {
+          "id": "defense",
+          "title": "防守与纪律",
+          "rows": [
+            {
+              "key": "effectiveTackles",
+              "label": "成功抢断",
+              "home_display": "7",
+              "away_display": "15",
+              "home_num": 7.0,
+              "away_num": 15.0,
+              "home_pct": 31.8,
+              "away_pct": 68.2
+            },
+            {
+              "key": "interceptions",
+              "label": "拦截",
+              "home_display": "5",
+              "away_display": "6",
+              "home_num": 5.0,
+              "away_num": 6.0,
+              "home_pct": 45.5,
+              "away_pct": 54.5
+            },
+            {
+              "key": "effectiveClearance",
+              "label": "解围",
+              "home_display": "24",
+              "away_display": "15",
+              "home_num": 24.0,
+              "away_num": 15.0,
+              "home_pct": 61.5,
+              "away_pct": 38.5
+            },
+            {
+              "key": "saves",
+              "label": "门将扑救",
+              "home_display": "4",
+              "away_display": "2",
+              "home_num": 4.0,
+              "away_num": 2.0,
+              "home_pct": 66.7,
+              "away_pct": 33.3
+            },
+            {
+              "key": "foulsCommitted",
+              "label": "犯规",
+              "home_display": "14",
+              "away_display": "14",
+              "home_num": 14.0,
+              "away_num": 14.0,
+              "home_pct": 50.0,
+              "away_pct": 50.0
+            },
+            {
+              "key": "yellowCards",
+              "label": "黄牌",
+              "home_display": "1",
+              "away_display": "5",
+              "home_num": 1.0,
+              "away_num": 5.0,
+              "home_pct": 16.7,
+              "away_pct": 83.3
+            },
+            {
+              "key": "redCards",
+              "label": "红牌",
+              "home_display": "0",
+              "away_display": "0",
+              "home_num": 0.0,
+              "away_num": 0.0,
+              "home_pct": 50.0,
+              "away_pct": 50.0
+            }
+          ]
+        }
+      ],
+      "stats_flat": {
+        "totalShots": {
+          "key": "totalShots",
+          "label": "射门次数",
+          "home_display": "21",
+          "away_display": "8",
+          "home_num": 21.0,
+          "away_num": 8.0,
+          "home_pct": 72.4,
+          "away_pct": 27.6
+        },
+        "shotsOnTarget": {
+          "key": "shotsOnTarget",
+          "label": "射正次数",
+          "home_display": "6",
+          "away_display": "5",
+          "home_num": 6.0,
+          "away_num": 5.0,
+          "home_pct": 54.5,
+          "away_pct": 45.5
+        },
+        "shotPct": {
+          "key": "shotPct",
+          "label": "射正率",
+          "home_display": "29%",
+          "away_display": "62%",
+          "home_num": 28.6,
+          "away_num": 62.5,
+          "home_pct": 31.4,
+          "away_pct": 68.6
+        },
+        "wonCorners": {
+          "key": "wonCorners",
+          "label": "角球",
+          "home_display": "2",
+          "away_display": "3",
+          "home_num": 2.0,
+          "away_num": 3.0,
+          "home_pct": 40.0,
+          "away_pct": 60.0
+        },
+        "offsides": {
+          "key": "offsides",
+          "label": "越位",
+          "home_display": "0",
+          "away_display": "5",
+          "home_num": 0.0,
+          "away_num": 5.0,
+          "home_pct": 0.0,
+          "away_pct": 100.0
+        },
+        "possessionPct": {
+          "key": "possessionPct",
+          "label": "控球率",
+          "home_display": "63.9%",
+          "away_display": "36.1%",
+          "home_num": 63.9,
+          "away_num": 36.1,
+          "home_pct": 63.9,
+          "away_pct": 36.1
+        },
+        "accuratePasses": {
+          "key": "accuratePasses",
+          "label": "成功传球",
+          "home_display": "614",
+          "away_display": "284",
+          "home_num": 614.0,
+          "away_num": 284.0,
+          "home_pct": 68.4,
+          "away_pct": 31.6
+        },
+        "totalPasses": {
+          "key": "totalPasses",
+          "label": "总传球数",
+          "home_display": "666",
+          "away_display": "368",
+          "home_num": 666.0,
+          "away_num": 368.0,
+          "home_pct": 64.4,
+          "away_pct": 35.6
+        },
+        "passPct": {
+          "key": "passPct",
+          "label": "传球成功率",
+          "home_display": "90%",
+          "away_display": "80%",
+          "home_num": 90.0,
+          "away_num": 80.0,
+          "home_pct": 52.9,
+          "away_pct": 47.1
+        },
+        "accurateCrosses": {
+          "key": "accurateCrosses",
+          "label": "成功传中",
+          "home_display": "2",
+          "away_display": "0",
+          "home_num": 2.0,
+          "away_num": 0.0,
+          "home_pct": 100.0,
+          "away_pct": 0.0
+        },
+        "accurateLongBalls": {
+          "key": "accurateLongBalls",
+          "label": "成功长传",
+          "home_display": "25",
+          "away_display": "13",
+          "home_num": 25.0,
+          "away_num": 13.0,
+          "home_pct": 65.8,
+          "away_pct": 34.2
+        },
+        "effectiveTackles": {
+          "key": "effectiveTackles",
+          "label": "成功抢断",
+          "home_display": "7",
+          "away_display": "15",
+          "home_num": 7.0,
+          "away_num": 15.0,
+          "home_pct": 31.8,
+          "away_pct": 68.2
+        },
+        "interceptions": {
+          "key": "interceptions",
+          "label": "拦截",
+          "home_display": "5",
+          "away_display": "6",
+          "home_num": 5.0,
+          "away_num": 6.0,
+          "home_pct": 45.5,
+          "away_pct": 54.5
+        },
+        "effectiveClearance": {
+          "key": "effectiveClearance",
+          "label": "解围",
+          "home_display": "24",
+          "away_display": "15",
+          "home_num": 24.0,
+          "away_num": 15.0,
+          "home_pct": 61.5,
+          "away_pct": 38.5
+        },
+        "saves": {
+          "key": "saves",
+          "label": "门将扑救",
+          "home_display": "4",
+          "away_display": "2",
+          "home_num": 4.0,
+          "away_num": 2.0,
+          "home_pct": 66.7,
+          "away_pct": 33.3
+        },
+        "foulsCommitted": {
+          "key": "foulsCommitted",
+          "label": "犯规",
+          "home_display": "14",
+          "away_display": "14",
+          "home_num": 14.0,
+          "away_num": 14.0,
+          "home_pct": 50.0,
+          "away_pct": 50.0
+        },
+        "yellowCards": {
+          "key": "yellowCards",
+          "label": "黄牌",
+          "home_display": "1",
+          "away_display": "5",
+          "home_num": 1.0,
+          "away_num": 5.0,
+          "home_pct": 16.7,
+          "away_pct": 83.3
+        },
+        "redCards": {
+          "key": "redCards",
+          "label": "红牌",
+          "home_display": "0",
+          "away_display": "0",
+          "home_num": 0.0,
+          "away_num": 0.0,
+          "home_pct": 50.0,
+          "away_pct": 50.0
+        }
+      },
+      "rosters": {
+        "home": {
+          "formation": "4-3-3",
+          "starters": [
+            {
+              "id": "297362",
+              "name": "Joan García",
+              "jersey": "1",
+              "pos": "G",
+              "pos_cn": "门将",
+              "formation_place": 1,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 4,
+              "yellow": 0,
+              "red": 0,
+              "rating": 7.6
+            },
+            {
+              "id": "231692",
+              "name": "Jules Koundé",
+              "jersey": "23",
+              "pos": "RB",
+              "pos_cn": "右后卫",
+              "formation_place": 2,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.6
+            },
+            {
+              "id": "176399",
+              "name": "João Cancelo",
+              "jersey": "2",
+              "pos": "LB",
+              "pos_cn": "左后卫",
+              "formation_place": 3,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 0,
+              "assists": 1,
+              "shots": 1,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 7.4
+            },
+            {
+              "id": "231828",
+              "name": "Rodri",
+              "jersey": "16",
+              "pos": "CM",
+              "pos_cn": "中前卫",
+              "formation_place": 4,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 2,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.7
+            },
+            {
+              "id": "368992",
+              "name": "Pau Cubarsí",
+              "jersey": "5",
+              "pos": "CD-R",
+              "pos_cn": "右中卫",
+              "formation_place": 5,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.6
+            },
+            {
+              "id": "128714",
+              "name": "Eric García",
+              "jersey": "24",
+              "pos": "CD-L",
+              "pos_cn": "左中卫",
+              "formation_place": 6,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.6
+            },
+            {
+              "id": "354334",
+              "name": "Fermín López",
+              "jersey": "7",
+              "pos": "RM",
+              "pos_cn": "右中场",
+              "formation_place": 7,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 0,
+              "assists": 1,
+              "shots": 4,
+              "shots_on_target": 1,
+              "saves": 0,
+              "yellow": 1,
+              "red": 0,
+              "rating": 7.4
+            },
+            {
+              "id": "323702",
+              "name": "Gavi",
+              "jersey": "6",
+              "pos": "LM",
+              "pos_cn": "左中场",
+              "formation_place": 8,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 1,
+              "assists": 0,
+              "shots": 2,
+              "shots_on_target": 2,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 8.2
+            },
+            {
+              "id": "217289",
+              "name": "Gabriel Jesus",
+              "jersey": "9",
+              "pos": "F",
+              "pos_cn": "前锋",
+              "formation_place": 9,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.7
+            },
+            {
+              "id": "274913",
+              "name": "Karim Adeyemi",
+              "jersey": "14",
+              "pos": "RF",
+              "pos_cn": "右边锋",
+              "formation_place": 10,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 0,
+              "assists": 1,
+              "shots": 4,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 7.5
+            },
+            {
+              "id": "268782",
+              "name": "Anthony Gordon",
+              "jersey": "17",
+              "pos": "LF",
+              "pos_cn": "左边锋",
+              "formation_place": 11,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 1,
+              "assists": 0,
+              "shots": 4,
+              "shots_on_target": 1,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 8.1
+            }
+          ],
+          "subs_used": [
+            {
+              "id": "403575",
+              "name": "Brian Fariñas",
+              "jersey": "4",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.3
+            },
+            {
+              "id": "227765",
+              "name": "Dani Olmo",
+              "jersey": "20",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.3
+            },
+            {
+              "id": "312015",
+              "name": "Gerard Martín",
+              "jersey": "18",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.3
+            },
+            {
+              "id": "250465",
+              "name": "Pedri",
+              "jersey": "8",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.3
+            },
+            {
+              "id": "231050",
+              "name": "Raphinha",
+              "jersey": "11",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 2,
+              "assists": 0,
+              "shots": 3,
+              "shots_on_target": 2,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 9.0,
+              "is_mvp": true
+            }
+          ],
+          "bench": [
+            {
+              "id": "131634",
+              "name": "Wojciech Szczesny",
+              "jersey": "13",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "416496",
+              "name": "Orian Goren",
+              "jersey": "32",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "94947",
+              "name": "Álex Campos",
+              "jersey": "41",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "365318",
+              "name": "Jesse Bisiwu",
+              "jersey": "27",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "323703",
+              "name": "Alejandro Balde",
+              "jersey": "3",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "187946",
+              "name": "Dominik Livakovic",
+              "jersey": "25",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            }
+          ]
+        },
+        "away": {
+          "formation": "3-4-3",
+          "starters": [
+            {
+              "id": "144720",
+              "name": "Andrei Radu",
+              "jersey": "13",
+              "pos": "G",
+              "pos_cn": "门将",
+              "formation_place": 1,
+              "club": "塞尔塔",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 2,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.5
+            },
+            {
+              "id": "367430",
+              "name": "Álvaro Núñez",
+              "jersey": "15",
+              "pos": "RM",
+              "pos_cn": "右中场",
+              "formation_place": 2,
+              "club": "塞尔塔",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.2
+            },
+            {
+              "id": "298343",
+              "name": "Sergio Carreira",
+              "jersey": "5",
+              "pos": "LM",
+              "pos_cn": "左中场",
+              "formation_place": 3,
+              "club": "塞尔塔",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.2
+            },
+            {
+              "id": "146127",
+              "name": "Marcos Alonso",
+              "jersey": "3",
+              "pos": "CD-L",
+              "pos_cn": "左中卫",
+              "formation_place": 4,
+              "club": "塞尔塔",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 1,
+              "red": 0,
+              "rating": 5.7
+            },
+            {
+              "id": "285756",
+              "name": "Sebastián Cáceres",
+              "jersey": "21",
+              "pos": "CD",
+              "pos_cn": "中后卫",
+              "formation_place": 5,
+              "club": "塞尔塔",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.0
+            },
+            {
+              "id": "376147",
+              "name": "Javi Rodríguez",
+              "jersey": "20",
+              "pos": "CD-R",
+              "pos_cn": "右中卫",
+              "formation_place": 6,
+              "club": "塞尔塔",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.0
+            },
+            {
+              "id": "414292",
+              "name": "Andrés Antañón",
+              "jersey": "28",
+              "pos": "CM-R",
+              "pos_cn": "右中前卫",
+              "formation_place": 7,
+              "club": "塞尔塔",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.3
+            },
+            {
+              "id": "297829",
+              "name": "Ilaix Moriba",
+              "jersey": "6",
+              "pos": "CM-L",
+              "pos_cn": "左中前卫",
+              "formation_place": 8,
+              "club": "塞尔塔",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 2,
+              "shots_on_target": 1,
+              "saves": 0,
+              "yellow": 1,
+              "red": 0,
+              "rating": 6.2
+            },
+            {
+              "id": "138448",
+              "name": "Pablo Durán",
+              "jersey": "11",
+              "pos": "F",
+              "pos_cn": "前锋",
+              "formation_place": 9,
+              "club": "塞尔塔",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "shots_on_target": 1,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.5
+            },
+            {
+              "id": "331586",
+              "name": "Javi Rueda",
+              "jersey": "17",
+              "pos": "CF-R",
+              "pos_cn": "右中锋",
+              "formation_place": 10,
+              "club": "塞尔塔",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 3,
+              "shots_on_target": 2,
+              "saves": 0,
+              "yellow": 1,
+              "red": 0,
+              "rating": 6.4
+            },
+            {
+              "id": "304592",
+              "name": "Couhaib Driouech",
+              "jersey": "24",
+              "pos": "CF-L",
+              "pos_cn": "左中锋",
+              "formation_place": 11,
+              "club": "塞尔塔",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.2
+            }
+          ],
+          "subs_used": [
+            {
+              "id": "231838",
+              "name": "Javi Galán",
+              "jersey": "22",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "塞尔塔",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 1,
+              "red": 0,
+              "rating": 5.6
+            },
+            {
+              "id": "414293",
+              "name": "Hugo Burcio",
+              "jersey": "30",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "塞尔塔",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 1,
+              "red": 0,
+              "rating": 5.6
+            },
+            {
+              "id": "322652",
+              "name": "Williot Swedberg",
+              "jersey": "19",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "塞尔塔",
+              "side": "away",
+              "goals": 1,
+              "assists": 0,
+              "shots": 1,
+              "shots_on_target": 1,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 7.3
+            },
+            {
+              "id": "92800",
+              "name": "Iago Aspas",
+              "jersey": "10",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "塞尔塔",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 5.9
+            },
+            {
+              "id": "188391",
+              "name": "Hugo Álvarez",
+              "jersey": "23",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "塞尔塔",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 5.9
+            }
+          ],
+          "bench": [
+            {
+              "id": "195790",
+              "name": "Carl Starfelt",
+              "jersey": "2",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "塞尔塔",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "384643",
+              "name": "Yoel Lago",
+              "jersey": "18",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "塞尔塔",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "334111",
+              "name": "Jones El-Abdellaoui",
+              "jersey": "39",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "塞尔塔",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "274272",
+              "name": "Altay Bayindir",
+              "jersey": "1",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "塞尔塔",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "214995",
+              "name": "Borja Iglesias",
+              "jersey": "7",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "塞尔塔",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "279904",
+              "name": "Ferran Jutglà",
+              "jersey": "9",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "塞尔塔",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "240235",
+              "name": "Aleix Febas",
+              "jersey": "14",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "塞尔塔",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            }
+          ]
+        }
+      },
+      "mvp": {
+        "id": "231050",
+        "name": "Raphinha",
+        "jersey": "11",
+        "pos_cn": "替补",
+        "club": "巴塞罗那",
+        "rating": 9.0,
+        "goals": 2,
+        "assists": 0,
+        "shots": 3,
+        "shots_on_target": 2,
+        "saves": 0
+      },
+      "form": {
+        "home": [
+          {
+            "result": "W",
+            "score": "2-1",
+            "opponent_cn": "马德里竞技",
+            "date": "2026-11-08"
+          },
+          {
+            "result": "W",
+            "score": "3-2",
+            "opponent_cn": "比利亚雷亚尔",
+            "date": "2026-11-22"
+          },
+          {
+            "result": "W",
+            "score": "4-1",
+            "opponent_cn": "萨巴赫",
+            "date": "2026-11-25"
+          },
+          {
+            "result": "W",
+            "score": "5-1",
+            "opponent_cn": "拉科鲁尼亚",
+            "date": "2026-11-29"
+          },
+          {
+            "result": "W",
+            "score": "2-1",
+            "opponent_cn": "马德里竞技",
+            "date": "2026-12-02"
+          }
+        ],
+        "away": [
+          {
+            "result": "W",
+            "score": "5-0",
+            "opponent_cn": "Salamanca UDS",
+            "date": "2026-11-13"
+          },
+          {
+            "result": "L",
+            "score": "2-1",
+            "opponent_cn": "皇家马德里",
+            "date": "2026-11-21"
+          },
+          {
+            "result": "L",
+            "score": "2-1",
+            "opponent_cn": "AFC Bournemouth",
+            "date": "2026-11-26"
+          },
+          {
+            "result": "L",
+            "score": "2-1",
+            "opponent_cn": "比利亚雷亚尔",
+            "date": "2026-11-29"
+          },
+          {
+            "result": "L",
+            "score": "1-0",
+            "opponent_cn": "Arosa",
+            "date": "2026-12-02"
+          }
+        ]
+      },
+      "standings": {
+        "title": "西班牙足球甲级联赛积分榜",
+        "is_ucl": false,
+        "rows": [
+          {
+            "rank": 1,
+            "id": "83",
+            "team_en": "Barcelona",
+            "team_cn": "巴塞罗那",
+            "gp": "16",
+            "w": "15",
+            "d": "0",
+            "l": "1",
+            "gd": "+44",
+            "pts": "45",
+            "zone": "ucl"
+          },
+          {
+            "rank": 2,
+            "id": "86",
+            "team_en": "Real Madrid",
+            "team_cn": "皇家马德里",
+            "gp": "15",
+            "w": "12",
+            "d": "0",
+            "l": "3",
+            "gd": "+25",
+            "pts": "36",
+            "zone": "ucl"
+          },
+          {
+            "rank": 3,
+            "id": "1068",
+            "team_en": "Atlético Madrid",
+            "team_cn": "马德里竞技",
+            "gp": "15",
+            "w": "11",
+            "d": "1",
+            "l": "3",
+            "gd": "+16",
+            "pts": "34",
+            "zone": "ucl"
+          },
+          {
+            "rank": 4,
+            "id": "244",
+            "team_en": "Real Betis",
+            "team_cn": "皇家贝蒂斯",
+            "gp": "14",
+            "w": "8",
+            "d": "3",
+            "l": "3",
+            "gd": "+4",
+            "pts": "27",
+            "zone": "ucl"
+          },
+          {
+            "rank": 5,
+            "id": "243",
+            "team_en": "Sevilla",
+            "team_cn": "塞维利亚",
+            "gp": "14",
+            "w": "6",
+            "d": "4",
+            "l": "4",
+            "gd": "0",
+            "pts": "22",
+            "zone": "uel"
+          },
+          {
+            "rank": 6,
+            "id": "89",
+            "team_en": "Real Sociedad",
+            "team_cn": "皇家社会",
+            "gp": "16",
+            "w": "7",
+            "d": "1",
+            "l": "8",
+            "gd": "-8",
+            "pts": "22",
+            "zone": "uel"
+          },
+          {
+            "rank": 7,
+            "id": "102",
+            "team_en": "Villarreal",
+            "team_cn": "比利亚雷亚尔",
+            "gp": "15",
+            "w": "6",
+            "d": "3",
+            "l": "6",
+            "gd": "+4",
+            "pts": "21",
+            "zone": ""
+          },
+          {
+            "rank": 8,
+            "id": "96",
+            "team_en": "Alavés",
+            "team_cn": "阿拉维斯",
+            "gp": "15",
+            "w": "5",
+            "d": "5",
+            "l": "5",
+            "gd": "+1",
+            "pts": "20",
+            "zone": ""
+          },
+          {
+            "rank": 9,
+            "id": "87",
+            "team_en": "Racing Santander",
+            "team_cn": "桑坦德竞技",
+            "gp": "15",
+            "w": "6",
+            "d": "2",
+            "l": "7",
+            "gd": "-11",
+            "pts": "20",
+            "zone": ""
+          },
+          {
+            "rank": 10,
+            "id": "93",
+            "team_en": "Athletic Club",
+            "team_cn": "毕尔巴鄂竞技",
+            "gp": "13",
+            "w": "5",
+            "d": "4",
+            "l": "4",
+            "gd": "+4",
+            "pts": "19",
+            "zone": ""
+          },
+          {
+            "rank": 11,
+            "id": "90",
+            "team_en": "Deportivo",
+            "team_cn": "拉科鲁尼亚",
+            "gp": "15",
+            "w": "4",
+            "d": "6",
+            "l": "5",
+            "gd": "-4",
+            "pts": "18",
+            "zone": ""
+          },
+          {
+            "rank": 12,
+            "id": "101",
+            "team_en": "Rayo Vallecano",
+            "team_cn": "巴列卡诺",
+            "gp": "14",
+            "w": "5",
+            "d": "3",
+            "l": "6",
+            "gd": "-5",
+            "pts": "18",
+            "zone": ""
+          },
+          {
+            "rank": 13,
+            "id": "88",
+            "team_en": "Espanyol",
+            "team_cn": "西班牙人",
+            "gp": "15",
+            "w": "4",
+            "d": "5",
+            "l": "6",
+            "gd": "0",
+            "pts": "17",
+            "zone": ""
+          },
+          {
+            "rank": 14,
+            "id": "97",
+            "team_en": "Osasuna",
+            "team_cn": "奥萨苏纳",
+            "gp": "14",
+            "w": "4",
+            "d": "4",
+            "l": "6",
+            "gd": "-10",
+            "pts": "16",
+            "zone": ""
+          },
+          {
+            "rank": 15,
+            "id": "85",
+            "team_en": "Celta Vigo",
+            "team_cn": "塞尔塔",
+            "gp": "15",
+            "w": "2",
+            "d": "7",
+            "l": "6",
+            "gd": "-5",
+            "pts": "13",
+            "zone": ""
+          },
+          {
+            "rank": 16,
+            "id": "94",
+            "team_en": "Valencia",
+            "team_cn": "瓦伦西亚",
+            "gp": "14",
+            "w": "3",
+            "d": "4",
+            "l": "7",
+            "gd": "-11",
+            "pts": "13",
+            "zone": ""
+          },
+          {
+            "rank": 17,
+            "id": "2922",
+            "team_en": "Getafe",
+            "team_cn": "赫塔菲",
+            "gp": "14",
+            "w": "3",
+            "d": "4",
+            "l": "7",
+            "gd": "-13",
+            "pts": "13",
+            "zone": ""
+          },
+          {
+            "rank": 18,
+            "id": "1538",
+            "team_en": "Levante",
+            "team_cn": "莱万特",
+            "gp": "15",
+            "w": "2",
+            "d": "6",
+            "l": "7",
+            "gd": "-8",
+            "pts": "12",
+            "zone": "relegation"
+          },
+          {
+            "rank": 19,
+            "id": "3751",
+            "team_en": "Elche",
+            "team_cn": "埃尔切",
+            "gp": "14",
+            "w": "2",
+            "d": "5",
+            "l": "7",
+            "gd": "-7",
+            "pts": "11",
+            "zone": "relegation"
+          },
+          {
+            "rank": 20,
+            "id": "99",
+            "team_en": "Málaga",
+            "team_cn": "马拉加",
+            "gp": "14",
+            "w": "0",
+            "d": "5",
+            "l": "9",
+            "gd": "-16",
+            "pts": "5",
+            "zone": "relegation"
+          }
+        ]
+      },
+      "briefing": {
+        "headline": "Raphinha 梅开二度，巴塞罗那主场 4-1 大胜塞尔塔",
+        "halftime_score": "1-0",
+        "lead_paragraphs": [
+          "北京时间 2026-12-06 04:00，西班牙足球甲级联赛迎来焦点交锋，巴塞罗那主场坐镇 Spotify Camp Nou · Barcelona 迎战塞尔塔。双方联手献上一场高节奏进球大战，双方半场战成 1-0，全场比赛结束后比分定格在 巴塞罗那 4-1 塞尔塔。",
+          "本场进球分布方面，巴塞罗那方面由 Raphinha（2球）、Gavi、Anthony Gordon 建功，塞尔塔 则由 Williot Swedberg 破门。"
+        ],
+        "prematch_paragraphs": [
+          "积分形势上，巴塞罗那在西班牙足球甲级联赛积 45 分位列第 1 名，塞尔塔 积 13 分排在第 15 名。现场共有 54,176 名观众入场观战。",
+          "赛前状态方面，巴萨近 5 场取得 5 胜 0 平 0 负，塞尔塔近 5 场取得 1 胜 0 平 4 负。排兵布阵上，巴萨以 4-3-3 首发应战，塞尔塔 则摆出 3-4-3 迎敌。"
+        ],
+        "first_half_paragraphs": [
+          "开场后双方很快进入比赛节奏。第 42' 分钟，场上僵局被打破：Gavi 破门得分。",
+          "据逐分钟进攻统计，前 45 分钟巴萨制造了 11 次攻门尝试，塞尔塔 则有 3 次射门回应；门将表现同样抢眼，例如第 24' 分钟的扑救（Javi Rueda（塞尔塔）在禁区右侧右脚射门，被 Joan García 在右上角扑出，Álvaro Núñez助攻）；身体对抗方面，上半场出现牌面判罚：45'+4' Marcos Alonso 领到黄牌。半场哨响时，场上比分为 巴塞罗那 1-0 塞尔塔。"
+        ],
+        "second_half_paragraphs": [
+          "易边再战，比赛悬念与节奏在下半场进一步升级：57' Anthony Gordon 破门得分（João Cancelo 助攻）；68' Raphinha 破门得分（Fermín López 助攻）；81' Raphinha 破门得分（Karim Adeyemi 助攻）；89' Williot Swedberg 破门得分。",
+          "巴萨教练组先后完成 5 次换人调整，具体为：56' Raphinha 替补登场，换下 Gabriel Jesus；56' Pedri 替补登场，换下 Gavi；72' Gerard Martín 替补登场，换下 Rodri；72' Dani Olmo 替补登场，换下 Anthony Gordon；80' Brian Fariñas 替补登场，换下 Eric García；对手塞尔塔也派出 5 名替补寻找变招（包括 45' Javi Galán 替补登场，换下 Marcos Alonso；45' Hugo Álvarez 替补登场，换下 Couhaib Driouech；45' Williot Swedberg 替补登场，换下 Álvaro Núñez）；末段门前仍有惊险扑救（89' Javi Rueda（塞尔塔）在禁区右侧右脚射门，被 Joan García 在右下角扑出，Williot Swedberg助攻）；下半场共产生 5 次牌面判罚。"
+        ],
+        "tactical_points": [
+          "全场焦点球员：Raphinha（巴塞罗那，评分 9.0）获评本场最佳，贡献 2 粒进球、2 次射正。",
+          "传控主导：巴萨控球率 63.9%（对手 36.1%），全场完成 614/666 次传球，传球成功率保持在 90%。",
+          "射门与威胁：巴萨全场 21 脚射门（6 次射正），对手 塞尔塔 则有 8 脚射门（5 次射正）；角球数方面，巴萨 2 比 3 略少于对手。",
+          "防守强度：巴萨防线全场累计成功抢断 7 次、拦截 5 次、解围 24 次。",
+          "关键细节：João Cancelo 贡献 1 次助攻、Fermín López 贡献 1 次助攻、Karim Adeyemi 贡献 1 次助攻；巴萨门将 Joan García 完成 4 次扑救；对手门将 Andrei Radu 做出 2 次扑救。",
+          "纪律尺度：主裁判全场共出示 6 张黄牌，中场对抗强度不低。"
+        ],
+        "momentum_paragraphs": [
+          "从全场的攻势推进波形来看，巴塞罗那最具压迫感的进攻波峰出现在第 57 至 63 分钟区间（攻势指数峰值 +8.9），期间连续打出威胁攻势（56' Fermín López（巴塞罗那）在禁区外右脚射门，被 Ionut Radu 在球门中路扑出，Anthony Gordon助攻；57' 进球！Anthony Gordon（巴塞罗那）在禁区左侧右脚射门破门，皮球钻入球门右下角，João Cancelo助攻。比分变为 巴塞罗那 2-0 塞尔塔），这一阶段的持续前场压迫直接左右了比赛节奏。",
+          "对手的反扑高峰则集中在第 89 至 95 分钟（反扑峰值 -11.4），先后制造了 88' Ilaix Moriba（塞尔塔）在禁区外左脚射门，被 Joan García 在右下角扑出，Iago Aspas助攻；89' Javi Rueda（塞尔塔）在禁区右侧右脚射门，被 Joan García 在右下角扑出，Williot Swedberg助攻，考验了巴萨中后场的回防站位与禁区保护能力。",
+          "在进攻方式与球权分配维度，巴萨完成 2 次成功传中（对手 0 次），成功长传转移 25 次（对手 13 次），双方犯规比 14 比 14，越位次数 0 比 5，体现出两队在边路推进与防线前提上的不同策略。"
+        ],
+        "player_deep_paragraphs": [
+          "巴塞罗那前场重点球员表现方面：Raphinha（评分 9.0）全场贡献 3 脚射门、2 次射正、攻入 2 球；Gavi（评分 8.2）全场贡献 2 脚射门、2 次射正、攻入 1 球；Anthony Gordon（评分 8.1）全场贡献 4 脚射门、1 次射正、攻入 1 球；Fermín López（评分 7.4）全场贡献 4 脚射门、1 次射正、送出 1 次助攻；Karim Adeyemi（评分 7.5）全场贡献 4 脚射门、送出 1 次助攻。",
+          "轮换阵容方面，巴萨共启用 5 名替补：Brian Fariñas（替补，6.3分）、Dani Olmo（替补，6.3分）、Gerard Martín（替补，6.3分）、Pedri（替补，6.3分）、Raphinha（替补，9.0分）。其中 Raphinha（2球） 直接参与了进球。",
+          "对手塞尔塔阵中最具存在感的球员包括：Williot Swedberg（替补，打入 1 球）、Javi Rueda（右中锋，2 次射正）。"
+        ],
+        "postmatch": "全取三分后，巴塞罗那在西班牙足球甲级联赛积 45 分（净胜球 +44），继续稳居第 1 位，延续了良好的抢分势头。",
+        "lead": "北京时间 2026-12-06 04:00，西班牙足球甲级联赛迎来焦点交锋，巴塞罗那主场坐镇 Spotify Camp Nou · Barcelona 迎战塞尔塔。双方联手献上一场高节奏进球大战，双方半场战成 1-0，全场比赛结束后比分定格在 巴塞罗那 4-1 塞尔塔。 本场进球分布方面，巴塞罗那方面由 Raphinha（2球）、Gavi、Anthony Gordon 建功，塞尔塔 则由 Williot Swedberg 破门。",
+        "first_half": "开场后双方很快进入比赛节奏。第 42' 分钟，场上僵局被打破：Gavi 破门得分。 据逐分钟进攻统计，前 45 分钟巴萨制造了 11 次攻门尝试，塞尔塔 则有 3 次射门回应；门将表现同样抢眼，例如第 24' 分钟的扑救（Javi Rueda（塞尔塔）在禁区右侧右脚射门，被 Joan García 在右上角扑出，Álvaro Núñez助攻）；身体对抗方面，上半场出现牌面判罚：45'+4' Marcos Alonso 领到黄牌。半场哨响时，场上比分为 巴塞罗那 1-0 塞尔塔。",
+        "second_half": "易边再战，比赛悬念与节奏在下半场进一步升级：57' Anthony Gordon 破门得分（João Cancelo 助攻）；68' Raphinha 破门得分（Fermín López 助攻）；81' Raphinha 破门得分（Karim Adeyemi 助攻）；89' Williot Swedberg 破门得分。 巴萨教练组先后完成 5 次换人调整，具体为：56' Raphinha 替补登场，换下 Gabriel Jesus；56' Pedri 替补登场，换下 Gavi；72' Gerard Martín 替补登场，换下 Rodri；72' Dani Olmo 替补登场，换下 Anthony Gordon；80' Brian Fariñas 替补登场，换下 Eric García；对手塞尔塔也派出 5 名替补寻找变招（包括 45' Javi Galán 替补登场，换下 Marcos Alonso；45' Hugo Álvarez 替补登场，换下 Couhaib Driouech；45' Williot Swedberg 替补登场，换下 Álvaro Núñez）；末段门前仍有惊险扑救（89' Javi Rueda（塞尔塔）在禁区右侧右脚射门，被 Joan García 在右下角扑出，Williot Swedberg助攻）；下半场共产生 5 次牌面判罚。"
+      }
+    },
     {
       "id": "401882700",
       "schema_version": 4,
