@@ -1,7 +1,3954 @@
 {
-  "updated_at": "2026-12-09 00:22",
+  "updated_at": "2026-12-09 10:23",
   "upcoming": [],
   "matches": [
+    {
+      "id": "401915285",
+      "schema_version": 4,
+      "date_utc": "2026-12-08T20:00Z",
+      "date_beijing": "2026-12-09 04:00",
+      "competition": "UEFA Champions League",
+      "competition_cn": "欧洲冠军联赛",
+      "venue": "Spotify Camp Nou · Barcelona",
+      "attendance": 60689,
+      "status": "终场",
+      "home": {
+        "id": "83",
+        "name": "Barcelona",
+        "cn_name": "巴塞罗那",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+        "score": 2,
+        "shootout_score": null,
+        "is_barca": true
+      },
+      "away": {
+        "id": "382",
+        "name": "Manchester City",
+        "cn_name": "曼城",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+        "score": 1,
+        "shootout_score": null,
+        "is_barca": false
+      },
+      "barca_result": "win",
+      "key_events": [
+        {
+          "minute": "16'",
+          "base_min": 16,
+          "added_min": 0,
+          "pos": 16,
+          "half": 1,
+          "kind": "yellow",
+          "label": "黄牌",
+          "team": "曼城",
+          "is_home": false,
+          "is_away": true,
+          "is_barca": false,
+          "players": [
+            "Elliot Anderson"
+          ],
+          "desc": "Elliot Anderson 领到黄牌",
+          "video_id": ""
+        },
+        {
+          "minute": "30'",
+          "base_min": 30,
+          "added_min": 0,
+          "pos": 30,
+          "half": 1,
+          "kind": "yellow",
+          "label": "黄牌",
+          "team": "曼城",
+          "is_home": false,
+          "is_away": true,
+          "is_barca": false,
+          "players": [
+            "Enzo Fernández"
+          ],
+          "desc": "Enzo Fernández 领到黄牌",
+          "video_id": ""
+        },
+        {
+          "minute": "34'",
+          "base_min": 34,
+          "added_min": 0,
+          "pos": 34,
+          "half": 1,
+          "kind": "goal",
+          "label": "头球破门",
+          "team": "巴塞罗那",
+          "is_home": true,
+          "is_away": false,
+          "is_barca": true,
+          "players": [
+            "Fermín López"
+          ],
+          "desc": "Fermín López 头球破门",
+          "video_id": ""
+        },
+        {
+          "minute": "50'",
+          "base_min": 50,
+          "added_min": 0,
+          "pos": 51,
+          "half": 2,
+          "kind": "sub",
+          "label": "换人",
+          "team": "曼城",
+          "is_home": false,
+          "is_away": true,
+          "is_barca": false,
+          "players": [
+            "Nico O'Reilly",
+            "Elliot Anderson"
+          ],
+          "desc": "Nico O'Reilly 替补登场，换下 Elliot Anderson",
+          "video_id": ""
+        },
+        {
+          "minute": "66'",
+          "base_min": 66,
+          "added_min": 0,
+          "pos": 67,
+          "half": 2,
+          "kind": "sub",
+          "label": "换人",
+          "team": "曼城",
+          "is_home": false,
+          "is_away": true,
+          "is_barca": false,
+          "players": [
+            "Rayan Cherki",
+            "Enzo Fernández"
+          ],
+          "desc": "Rayan Cherki 替补登场，换下 Enzo Fernández",
+          "video_id": ""
+        },
+        {
+          "minute": "66'",
+          "base_min": 66,
+          "added_min": 0,
+          "pos": 67,
+          "half": 2,
+          "kind": "sub",
+          "label": "换人",
+          "team": "曼城",
+          "is_home": false,
+          "is_away": true,
+          "is_barca": false,
+          "players": [
+            "Rico Lewis",
+            "Matheus Nunes"
+          ],
+          "desc": "Rico Lewis 替补登场，换下 Matheus Nunes",
+          "video_id": ""
+        },
+        {
+          "minute": "66'",
+          "base_min": 66,
+          "added_min": 0,
+          "pos": 67,
+          "half": 2,
+          "kind": "sub",
+          "label": "换人",
+          "team": "曼城",
+          "is_home": false,
+          "is_away": true,
+          "is_barca": false,
+          "players": [
+            "Antoine Semenyo",
+            "Jérémy Doku"
+          ],
+          "desc": "Antoine Semenyo 替补登场，换下 Jérémy Doku",
+          "video_id": ""
+        },
+        {
+          "minute": "70'",
+          "base_min": 70,
+          "added_min": 0,
+          "pos": 71,
+          "half": 2,
+          "kind": "sub",
+          "label": "换人",
+          "team": "巴塞罗那",
+          "is_home": true,
+          "is_away": false,
+          "is_barca": true,
+          "players": [
+            "Marc Bernal",
+            "Anthony Gordon"
+          ],
+          "desc": "Marc Bernal 替补登场，换下 Anthony Gordon",
+          "video_id": ""
+        },
+        {
+          "minute": "73'",
+          "base_min": 73,
+          "added_min": 0,
+          "pos": 74,
+          "half": 2,
+          "kind": "goal",
+          "label": "头球破门",
+          "team": "曼城",
+          "is_home": false,
+          "is_away": true,
+          "is_barca": false,
+          "players": [
+            "Erling Haaland"
+          ],
+          "desc": "Erling Haaland 头球破门",
+          "video_id": ""
+        },
+        {
+          "minute": "78'",
+          "base_min": 78,
+          "added_min": 0,
+          "pos": 79,
+          "half": 2,
+          "kind": "goal",
+          "label": "破门得分",
+          "team": "巴塞罗那",
+          "is_home": true,
+          "is_away": false,
+          "is_barca": true,
+          "players": [
+            "Raphinha",
+            "Dani Olmo"
+          ],
+          "desc": "Raphinha 破门得分（Dani Olmo 助攻）",
+          "video_id": "50726011"
+        },
+        {
+          "minute": "84'",
+          "base_min": 84,
+          "added_min": 0,
+          "pos": 85,
+          "half": 2,
+          "kind": "sub",
+          "label": "换人",
+          "team": "巴塞罗那",
+          "is_home": true,
+          "is_away": false,
+          "is_barca": true,
+          "players": [
+            "Gabriel Jesus",
+            "Karim Adeyemi"
+          ],
+          "desc": "Gabriel Jesus 替补登场，换下 Karim Adeyemi",
+          "video_id": ""
+        },
+        {
+          "minute": "84'",
+          "base_min": 84,
+          "added_min": 0,
+          "pos": 85,
+          "half": 2,
+          "kind": "sub",
+          "label": "换人",
+          "team": "巴塞罗那",
+          "is_home": true,
+          "is_away": false,
+          "is_barca": true,
+          "players": [
+            "Alejandro Balde",
+            "Fermín López"
+          ],
+          "desc": "Alejandro Balde 替补登场，换下 Fermín López",
+          "video_id": ""
+        },
+        {
+          "minute": "89'",
+          "base_min": 89,
+          "added_min": 0,
+          "pos": 90,
+          "half": 2,
+          "kind": "sub",
+          "label": "换人",
+          "team": "巴塞罗那",
+          "is_home": true,
+          "is_away": false,
+          "is_barca": true,
+          "players": [
+            "Gavi",
+            "Dani Olmo"
+          ],
+          "desc": "Gavi 替补登场，换下 Dani Olmo",
+          "video_id": ""
+        }
+      ],
+      "videos": [
+        {
+          "id": "50726011",
+          "title": "Leboeuf's advice on how to 'cope' with defending against Raphinha",
+          "duration": 44,
+          "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1208/dm_261208_Leboeufs_advice_on_how_to_cope_with_defending_against_Raphinha/dm_261208_Leboeufs_advice_on_how_to_cope_with_defending_against_Raphinha.jpg",
+          "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1208/dm_261208_Leboeufs_advice_on_how_to_cope_with_defending_against_Raphinha/dm_261208_Leboeufs_advice_on_how_to_cope_with_defending_against_Raphinha.mp4",
+          "web": "https://www.espn.com/video/clip/_/id/50726011/leboeuf-advice-how-cope-defending-raphinha",
+          "kind": "goal",
+          "pos": 79,
+          "minute": "78'",
+          "label": "78' Raphinha 进球"
+        }
+      ],
+      "commentary": [
+        {
+          "pos": 0,
+          "minute": "",
+          "period": 1,
+          "side": "",
+          "kind": "info",
+          "play_id": "",
+          "players": [],
+          "cn": "双方首发名单公布，球员正在热身。",
+          "en": "Lineups are announced and players are warming up."
+        },
+        {
+          "pos": 0,
+          "minute": "",
+          "period": 1,
+          "side": "",
+          "kind": "info",
+          "play_id": "56218531",
+          "players": [],
+          "cn": "上半场比赛开始。",
+          "en": "First Half begins."
+        },
+        {
+          "pos": 1,
+          "minute": "1'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56218652",
+          "players": [
+            "Fermín López",
+            "Jérémy Doku"
+          ],
+          "cn": "Fermín López（巴塞罗那）犯规。",
+          "en": "Foul by Fermín López (Barcelona)."
+        },
+        {
+          "pos": 1,
+          "minute": "1'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56218652",
+          "players": [
+            "Fermín López",
+            "Jérémy Doku"
+          ],
+          "cn": "Jérémy Doku（曼城）在左路制造任意球。",
+          "en": "Jérémy Doku (Manchester City) wins a free kick on the left wing."
+        },
+        {
+          "pos": 2,
+          "minute": "2'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56218741",
+          "players": [
+            "Rodri",
+            "Enzo Fernández"
+          ],
+          "cn": "Rodri（巴塞罗那）犯规。",
+          "en": "Foul by Rodri (Barcelona)."
+        },
+        {
+          "pos": 2,
+          "minute": "2'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56218741",
+          "players": [
+            "Rodri",
+            "Enzo Fernández"
+          ],
+          "cn": "Enzo Fernández（曼城）在后场制造任意球。",
+          "en": "Enzo Fernández (Manchester City) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 2,
+          "minute": "2'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56218948",
+          "players": [
+            "Gerard Martín",
+            "Iliman Ndiaye"
+          ],
+          "cn": "Gerard Martín（巴塞罗那）犯规。",
+          "en": "Foul by Gerard Martín (Barcelona)."
+        },
+        {
+          "pos": 2,
+          "minute": "2'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56218948",
+          "players": [
+            "Gerard Martín",
+            "Iliman Ndiaye"
+          ],
+          "cn": "Iliman Ndiaye（曼城）在后场制造任意球。",
+          "en": "Iliman Ndiaye (Manchester City) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 5,
+          "minute": "5'",
+          "period": 1,
+          "side": "home",
+          "kind": "shot_on",
+          "play_id": "56219750",
+          "players": [
+            "Anthony Gordon",
+            "Raphinha"
+          ],
+          "cn": "Anthony Gordon（巴塞罗那）在禁区左侧右脚射门，被 Gianluigi Donnarumma 在球门中路扑出，Raphinha助攻。",
+          "en": "Attempt saved. Anthony Gordon (Barcelona) right footed shot from the left side of the box is saved in the centre of the goal by Gianluigi Donnarumma (Manchester City). Assisted by Raphinha."
+        },
+        {
+          "pos": 5,
+          "minute": "5'",
+          "period": 1,
+          "side": "home",
+          "kind": "corner",
+          "play_id": "56219972",
+          "players": [],
+          "cn": "巴塞罗那获得角球，Gianluigi Donnarumma 将球碰出底线。",
+          "en": "Corner, Barcelona. Conceded by Gianluigi Donnarumma."
+        },
+        {
+          "pos": 10,
+          "minute": "10'",
+          "period": 1,
+          "side": "home",
+          "kind": "shot_off",
+          "play_id": "56221007",
+          "players": [
+            "Raphinha",
+            "Rodri"
+          ],
+          "cn": "Raphinha（巴塞罗那）在禁区右侧右脚射门，高出横梁，Rodri助攻。",
+          "en": "Attempt missed. Raphinha (Barcelona) right footed shot from the right side of the box is too high. Assisted by Rodri."
+        },
+        {
+          "pos": 11,
+          "minute": "11'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56221384",
+          "players": [
+            "Enzo Fernández",
+            "Dani Olmo"
+          ],
+          "cn": "Dani Olmo（巴塞罗那）在前场制造任意球。",
+          "en": "Dani Olmo (Barcelona) wins a free kick in the attacking half."
+        },
+        {
+          "pos": 11,
+          "minute": "11'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56221384",
+          "players": [
+            "Enzo Fernández",
+            "Dani Olmo"
+          ],
+          "cn": "Enzo Fernández（曼城）犯规。",
+          "en": "Foul by Enzo Fernández (Manchester City)."
+        },
+        {
+          "pos": 12,
+          "minute": "12'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56221590",
+          "players": [
+            "Fermín López",
+            "Elliot Anderson"
+          ],
+          "cn": "Elliot Anderson（曼城）在后场制造任意球。",
+          "en": "Elliot Anderson (Manchester City) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 12,
+          "minute": "12'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56221590",
+          "players": [
+            "Fermín López",
+            "Elliot Anderson"
+          ],
+          "cn": "Fermín López（巴塞罗那）犯规。",
+          "en": "Foul by Fermín López (Barcelona)."
+        },
+        {
+          "pos": 13,
+          "minute": "13'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56221913",
+          "players": [
+            "Josko Gvardiol",
+            "Karim Adeyemi"
+          ],
+          "cn": "Josko Gvardiol（曼城）犯规。",
+          "en": "Foul by Josko Gvardiol (Manchester City)."
+        },
+        {
+          "pos": 13,
+          "minute": "13'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56221913",
+          "players": [
+            "Josko Gvardiol",
+            "Karim Adeyemi"
+          ],
+          "cn": "Karim Adeyemi（巴塞罗那）在后场制造任意球。",
+          "en": "Karim Adeyemi (Barcelona) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 14,
+          "minute": "14'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56221933",
+          "players": [
+            "Karim Adeyemi",
+            "Josko Gvardiol"
+          ],
+          "cn": "Josko Gvardiol（曼城）在后场制造任意球。",
+          "en": "Josko Gvardiol (Manchester City) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 14,
+          "minute": "14'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56221933",
+          "players": [
+            "Karim Adeyemi",
+            "Josko Gvardiol"
+          ],
+          "cn": "Karim Adeyemi（巴塞罗那）犯规。",
+          "en": "Foul by Karim Adeyemi (Barcelona)."
+        },
+        {
+          "pos": 16,
+          "minute": "16'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56222435",
+          "players": [
+            "Elliot Anderson",
+            "Dani Olmo"
+          ],
+          "cn": "Elliot Anderson（曼城）犯规。",
+          "en": "Foul by Elliot Anderson (Manchester City)."
+        },
+        {
+          "pos": 16,
+          "minute": "16'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56222435",
+          "players": [
+            "Elliot Anderson",
+            "Dani Olmo"
+          ],
+          "cn": "Dani Olmo（巴塞罗那）在前场制造任意球。",
+          "en": "Dani Olmo (Barcelona) wins a free kick in the attacking half."
+        },
+        {
+          "pos": 16,
+          "minute": "16'",
+          "period": 1,
+          "side": "away",
+          "kind": "yellow",
+          "play_id": "56222436",
+          "players": [
+            "Elliot Anderson"
+          ],
+          "cn": "Elliot Anderson（曼城）吃到黄牌（恶意犯规）。",
+          "en": "Elliot Anderson (Manchester City) is shown the yellow card for a bad foul."
+        },
+        {
+          "pos": 17,
+          "minute": "17'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56222900",
+          "players": [
+            "Fermín López",
+            "Josko Gvardiol"
+          ],
+          "cn": "Josko Gvardiol（曼城）在后场制造任意球。",
+          "en": "Josko Gvardiol (Manchester City) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 17,
+          "minute": "17'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56222900",
+          "players": [
+            "Fermín López",
+            "Josko Gvardiol"
+          ],
+          "cn": "Fermín López（巴塞罗那）犯规。",
+          "en": "Foul by Fermín López (Barcelona)."
+        },
+        {
+          "pos": 17,
+          "minute": "17'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56222908",
+          "players": [
+            "Enzo Fernández",
+            "Dani Olmo"
+          ],
+          "cn": "Enzo Fernández（曼城）犯规。",
+          "en": "Foul by Enzo Fernández (Manchester City)."
+        },
+        {
+          "pos": 17,
+          "minute": "17'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56222908",
+          "players": [
+            "Enzo Fernández",
+            "Dani Olmo"
+          ],
+          "cn": "Dani Olmo（巴塞罗那）在后场制造任意球。",
+          "en": "Dani Olmo (Barcelona) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 19,
+          "minute": "19'",
+          "period": 1,
+          "side": "away",
+          "kind": "offside",
+          "play_id": "56223189",
+          "players": [
+            "Matheus Nunes"
+          ],
+          "cn": "曼城的 Jérémy Doku 越位。",
+          "en": "Offside, Manchester City. Jérémy Doku is caught offside."
+        },
+        {
+          "pos": 22,
+          "minute": "22'",
+          "period": 1,
+          "side": "away",
+          "kind": "shot_on",
+          "play_id": "56223742",
+          "players": [
+            "Erling Haaland",
+            "Elliot Anderson"
+          ],
+          "cn": "Erling Haaland（曼城）射门，被 Joan García 在球门上沿扑出，Elliot Anderson传中助攻。",
+          "en": "Attempt saved. Erling Haaland (Manchester City) with an attempt from the centre of the box is saved in the top centre of the goal by Joan García (Barcelona). Assisted by Elliot Anderson with a cross."
+        },
+        {
+          "pos": 22,
+          "minute": "22'",
+          "period": 1,
+          "side": "away",
+          "kind": "corner",
+          "play_id": "56223744",
+          "players": [],
+          "cn": "曼城获得角球，Joan García 将球碰出底线。",
+          "en": "Corner, Manchester City. Conceded by Joan García."
+        },
+        {
+          "pos": 23,
+          "minute": "23'",
+          "period": 1,
+          "side": "away",
+          "kind": "shot_on",
+          "play_id": "56223892",
+          "players": [
+            "Enzo Fernández"
+          ],
+          "cn": "Enzo Fernández（曼城）在禁区左侧右脚射门，被 Joan García 在左下角扑出。",
+          "en": "Attempt saved. Enzo Fernández (Manchester City) right footed shot from the left side of the box is saved in the bottom left corner by Joan García (Barcelona)."
+        },
+        {
+          "pos": 23,
+          "minute": "23'",
+          "period": 1,
+          "side": "away",
+          "kind": "corner",
+          "play_id": "56223894",
+          "players": [],
+          "cn": "曼城获得角球，Joan García 将球碰出底线。",
+          "en": "Corner, Manchester City. Conceded by Joan García."
+        },
+        {
+          "pos": 24,
+          "minute": "24'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56224345",
+          "players": [
+            "Enzo Fernández",
+            "Gerard Martín"
+          ],
+          "cn": "Enzo Fernández（曼城）犯规。",
+          "en": "Foul by Enzo Fernández (Manchester City)."
+        },
+        {
+          "pos": 24,
+          "minute": "24'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56224345",
+          "players": [
+            "Enzo Fernández",
+            "Gerard Martín"
+          ],
+          "cn": "Gerard Martín（巴塞罗那）在后场制造任意球。",
+          "en": "Gerard Martín (Barcelona) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 25,
+          "minute": "25'",
+          "period": 1,
+          "side": "home",
+          "kind": "shot_blocked",
+          "play_id": "56224676",
+          "players": [
+            "Fermín López",
+            "Raphinha"
+          ],
+          "cn": "Fermín López（巴塞罗那）在禁区右侧右脚射门，被防守球员封堵，Raphinha助攻。",
+          "en": "Attempt blocked. Fermín López (Barcelona) right footed shot from the right side of the box is blocked. Assisted by Raphinha."
+        },
+        {
+          "pos": 25,
+          "minute": "25'",
+          "period": 1,
+          "side": "home",
+          "kind": "corner",
+          "play_id": "56224681",
+          "players": [],
+          "cn": "巴塞罗那获得角球，Ayyoub Bouaddi 将球碰出底线。",
+          "en": "Corner, Barcelona. Conceded by Ayyoub Bouaddi."
+        },
+        {
+          "pos": 26,
+          "minute": "26'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56224859",
+          "players": [
+            "Enzo Fernández",
+            "Fermín López"
+          ],
+          "cn": "Enzo Fernández（曼城）犯规。",
+          "en": "Foul by Enzo Fernández (Manchester City)."
+        },
+        {
+          "pos": 26,
+          "minute": "26'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56224859",
+          "players": [
+            "Enzo Fernández",
+            "Fermín López"
+          ],
+          "cn": "Fermín López（巴塞罗那）在前场制造任意球。",
+          "en": "Fermín López (Barcelona) wins a free kick in the attacking half."
+        },
+        {
+          "pos": 27,
+          "minute": "27'",
+          "period": 1,
+          "side": "home",
+          "kind": "shot_blocked",
+          "play_id": "56225234",
+          "players": [
+            "Raphinha"
+          ],
+          "cn": "Raphinha（巴塞罗那）在禁区外左脚射门，被防守球员封堵。",
+          "en": "Attempt blocked. Raphinha (Barcelona) left footed shot from outside the box is blocked."
+        },
+        {
+          "pos": 27,
+          "minute": "27'",
+          "period": 1,
+          "side": "home",
+          "kind": "corner",
+          "play_id": "56225237",
+          "players": [],
+          "cn": "巴塞罗那获得角球，Enzo Fernández 将球碰出底线。",
+          "en": "Corner, Barcelona. Conceded by Enzo Fernández."
+        },
+        {
+          "pos": 29,
+          "minute": "29'",
+          "period": 1,
+          "side": "home",
+          "kind": "shot_off",
+          "play_id": "56225540",
+          "players": [
+            "Jules Koundé"
+          ],
+          "cn": "Jules Koundé（巴塞罗那）在禁区中路左脚射门，偏出左侧门柱。",
+          "en": "Attempt missed. Jules Koundé (Barcelona) left footed shot from the centre of the box misses to the left."
+        },
+        {
+          "pos": 30,
+          "minute": "30'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56225890",
+          "players": [
+            "Enzo Fernández",
+            "Jules Koundé"
+          ],
+          "cn": "Enzo Fernández（曼城）犯规。",
+          "en": "Foul by Enzo Fernández (Manchester City)."
+        },
+        {
+          "pos": 30,
+          "minute": "30'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56225890",
+          "players": [
+            "Enzo Fernández",
+            "Jules Koundé"
+          ],
+          "cn": "Jules Koundé（巴塞罗那）在前场制造任意球。",
+          "en": "Jules Koundé (Barcelona) wins a free kick in the attacking half."
+        },
+        {
+          "pos": 30,
+          "minute": "30'",
+          "period": 1,
+          "side": "away",
+          "kind": "yellow",
+          "play_id": "56225891",
+          "players": [
+            "Enzo Fernández"
+          ],
+          "cn": "Enzo Fernández（曼城）吃到黄牌（恶意犯规）。",
+          "en": "Enzo Fernández (Manchester City) is shown the yellow card for a bad foul."
+        },
+        {
+          "pos": 30,
+          "minute": "30'",
+          "period": 1,
+          "side": "home",
+          "kind": "shot_on",
+          "play_id": "56225895",
+          "players": [
+            "Rodri",
+            "Dani Olmo"
+          ],
+          "cn": "Rodri（巴塞罗那）在禁区中路头球攻门，被 Gianluigi Donnarumma 在球门中路扑出，Dani Olmo助攻。",
+          "en": "Attempt saved. Rodri (Barcelona) header from the centre of the box is saved in the centre of the goal by Gianluigi Donnarumma (Manchester City). Assisted by Dani Olmo."
+        },
+        {
+          "pos": 31,
+          "minute": "31'",
+          "period": 1,
+          "side": "away",
+          "kind": "offside",
+          "play_id": "56226217",
+          "players": [
+            "Matheus Nunes"
+          ],
+          "cn": "曼城的 Iliman Ndiaye 越位。",
+          "en": "Offside, Manchester City. Iliman Ndiaye is caught offside."
+        },
+        {
+          "pos": 33,
+          "minute": "33'",
+          "period": 1,
+          "side": "home",
+          "kind": "shot_off",
+          "play_id": "56226435",
+          "players": [
+            "Dani Olmo",
+            "Anthony Gordon"
+          ],
+          "cn": "Dani Olmo（巴塞罗那）在禁区左侧右脚射门，高出并偏右，Anthony Gordon助攻。",
+          "en": "Attempt missed. Dani Olmo (Barcelona) right footed shot from the left side of the box is high and wide to the right. Assisted by Anthony Gordon."
+        },
+        {
+          "pos": 34,
+          "minute": "34'",
+          "period": 1,
+          "side": "home",
+          "kind": "goal",
+          "play_id": "56226551",
+          "players": [
+            "Fermín López"
+          ],
+          "cn": "进球！Fermín López（巴塞罗那）在小禁区右侧头球攻门破门，皮球钻入球门右上角。比分变为 巴塞罗那 1-0 曼城。",
+          "en": "Goal! Barcelona 1, Manchester City 0. Fermín López (Barcelona) header from the right side of the six yard box to the top right corner."
+        },
+        {
+          "pos": 38,
+          "minute": "38'",
+          "period": 1,
+          "side": "home",
+          "kind": "shot_blocked",
+          "play_id": "56227044",
+          "players": [
+            "Raphinha",
+            "Anthony Gordon"
+          ],
+          "cn": "Raphinha（巴塞罗那）在禁区外左脚射门，被防守球员封堵，Anthony Gordon助攻。",
+          "en": "Attempt blocked. Raphinha (Barcelona) left footed shot from outside the box is blocked. Assisted by Anthony Gordon."
+        },
+        {
+          "pos": 38,
+          "minute": "38'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56227188",
+          "players": [
+            "Fermín López",
+            "Elliot Anderson"
+          ],
+          "cn": "Elliot Anderson（曼城）在后场制造任意球。",
+          "en": "Elliot Anderson (Manchester City) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 38,
+          "minute": "38'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56227188",
+          "players": [
+            "Fermín López",
+            "Elliot Anderson"
+          ],
+          "cn": "Fermín López（巴塞罗那）犯规。",
+          "en": "Foul by Fermín López (Barcelona)."
+        },
+        {
+          "pos": 40,
+          "minute": "40'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56227399",
+          "players": [
+            "Abdukodir Khusanov",
+            "Raphinha"
+          ],
+          "cn": "Abdukodir Khusanov（曼城）犯规。",
+          "en": "Foul by Abdukodir Khusanov (Manchester City)."
+        },
+        {
+          "pos": 40,
+          "minute": "40'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56227399",
+          "players": [
+            "Abdukodir Khusanov",
+            "Raphinha"
+          ],
+          "cn": "Raphinha（巴塞罗那）在后场制造任意球。",
+          "en": "Raphinha (Barcelona) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 41,
+          "minute": "41'",
+          "period": 1,
+          "side": "home",
+          "kind": "shot_on",
+          "play_id": "56227428",
+          "players": [
+            "Karim Adeyemi",
+            "Rodri"
+          ],
+          "cn": "Karim Adeyemi（巴塞罗那）在禁区右侧左脚射门，被 Gianluigi Donnarumma 在球门中路扑出，Rodri助攻。",
+          "en": "Attempt saved. Karim Adeyemi (Barcelona) left footed shot from the right side of the box is saved in the centre of the goal by Gianluigi Donnarumma (Manchester City). Assisted by Rodri."
+        },
+        {
+          "pos": 42,
+          "minute": "42'",
+          "period": 1,
+          "side": "away",
+          "kind": "corner",
+          "play_id": "56227588",
+          "players": [],
+          "cn": "曼城获得角球，Eric García 将球碰出底线。",
+          "en": "Corner, Manchester City. Conceded by Eric García."
+        },
+        {
+          "pos": 44,
+          "minute": "44'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56228048",
+          "players": [
+            "Elliot Anderson",
+            "Gerard Martín"
+          ],
+          "cn": "Elliot Anderson（曼城）犯规。",
+          "en": "Foul by Elliot Anderson (Manchester City)."
+        },
+        {
+          "pos": 44,
+          "minute": "44'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56228048",
+          "players": [
+            "Elliot Anderson",
+            "Gerard Martín"
+          ],
+          "cn": "Gerard Martín（巴塞罗那）在左路制造任意球。",
+          "en": "Gerard Martín (Barcelona) wins a free kick on the left wing."
+        },
+        {
+          "pos": 45,
+          "minute": "45'",
+          "period": 1,
+          "side": "home",
+          "kind": "offside",
+          "play_id": "56228124",
+          "players": [
+            "Raphinha"
+          ],
+          "cn": "巴塞罗那的 Rodri 越位。",
+          "en": "Offside, Barcelona. Rodri is caught offside."
+        },
+        {
+          "pos": 45,
+          "minute": "45'",
+          "period": 1,
+          "side": "",
+          "kind": "info",
+          "play_id": "",
+          "players": [],
+          "cn": "第四官员示意补时 0 分钟。",
+          "en": "Fourth official has announced 0 minutes of added time."
+        },
+        {
+          "pos": 46,
+          "minute": "45'+1'",
+          "period": 1,
+          "side": "",
+          "kind": "info",
+          "play_id": "56228216",
+          "players": [],
+          "cn": "上半场结束，比分 巴塞罗那 1-0 曼城。",
+          "en": "First Half ends, Barcelona 1, Manchester City 0."
+        },
+        {
+          "pos": 46,
+          "minute": "45'",
+          "period": 2,
+          "side": "",
+          "kind": "info",
+          "play_id": "",
+          "players": [],
+          "cn": "下半场比赛开始，当前比分 巴塞罗那 1-0 曼城。",
+          "en": "Second Half begins Barcelona 1, Manchester City 0."
+        },
+        {
+          "pos": 47,
+          "minute": "46'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56229858",
+          "players": [
+            "Gerard Martín",
+            "Iliman Ndiaye"
+          ],
+          "cn": "Iliman Ndiaye（曼城）在后场制造任意球。",
+          "en": "Iliman Ndiaye (Manchester City) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 47,
+          "minute": "46'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56229858",
+          "players": [
+            "Gerard Martín",
+            "Iliman Ndiaye"
+          ],
+          "cn": "Gerard Martín（巴塞罗那）犯规。",
+          "en": "Foul by Gerard Martín (Barcelona)."
+        },
+        {
+          "pos": 47,
+          "minute": "46'",
+          "period": 2,
+          "side": "home",
+          "kind": "shot_on",
+          "play_id": "56229868",
+          "players": [
+            "Raphinha",
+            "Fermín López"
+          ],
+          "cn": "Raphinha（巴塞罗那）在禁区中路左脚射门，被 Gianluigi Donnarumma 在右下角扑出，Fermín López助攻。",
+          "en": "Attempt saved. Raphinha (Barcelona) left footed shot from the centre of the box is saved in the bottom right corner by Gianluigi Donnarumma (Manchester City). Assisted by Fermín López."
+        },
+        {
+          "pos": 49,
+          "minute": "48'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56230266",
+          "players": [
+            "Elliot Anderson",
+            "Anthony Gordon"
+          ],
+          "cn": "Elliot Anderson（曼城）犯规。",
+          "en": "Foul by Elliot Anderson (Manchester City)."
+        },
+        {
+          "pos": 49,
+          "minute": "48'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56230266",
+          "players": [
+            "Elliot Anderson",
+            "Anthony Gordon"
+          ],
+          "cn": "Anthony Gordon（巴塞罗那）在前场制造任意球。",
+          "en": "Anthony Gordon (Barcelona) wins a free kick in the attacking half."
+        },
+        {
+          "pos": 50,
+          "minute": "49'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56230277",
+          "players": [
+            "Ayyoub Bouaddi"
+          ],
+          "cn": "Ayyoub Bouaddi（曼城）手球犯规。",
+          "en": "Handball by Ayyoub Bouaddi (Manchester City)."
+        },
+        {
+          "pos": 50,
+          "minute": "49'",
+          "period": 2,
+          "side": "home",
+          "kind": "corner",
+          "play_id": "56230619",
+          "players": [],
+          "cn": "巴塞罗那获得角球，Iliman Ndiaye 将球碰出底线。",
+          "en": "Corner, Barcelona. Conceded by Iliman Ndiaye."
+        },
+        {
+          "pos": 51,
+          "minute": "50'",
+          "period": 2,
+          "side": "home",
+          "kind": "shot_off",
+          "play_id": "56230622",
+          "players": [
+            "Raphinha"
+          ],
+          "cn": "Raphinha（巴塞罗那）在禁区外左脚射门，稍稍偏右（角球机会）。",
+          "en": "Attempt missed. Raphinha (Barcelona) left footed shot from outside the box is close, but misses to the right following a corner."
+        },
+        {
+          "pos": 51,
+          "minute": "50'",
+          "period": 2,
+          "side": "away",
+          "kind": "sub",
+          "play_id": "56231044",
+          "players": [
+            "Nico O'Reilly",
+            "Elliot Anderson"
+          ],
+          "cn": "曼城换人：Nico O'Reilly 替换 Elliot Anderson。",
+          "en": "Substitution, Manchester City. Nico O'Reilly replaces Elliot Anderson."
+        },
+        {
+          "pos": 53,
+          "minute": "52'",
+          "period": 2,
+          "side": "away",
+          "kind": "shot_on",
+          "play_id": "56231284",
+          "players": [
+            "Jérémy Doku",
+            "Erling Haaland"
+          ],
+          "cn": "Jérémy Doku（曼城）在禁区中路右脚射门，被 Joan García 在球门中路扑出，Erling Haaland助攻。",
+          "en": "Attempt saved. Jérémy Doku (Manchester City) right footed shot from the centre of the box is saved in the centre of the goal by Joan García (Barcelona). Assisted by Erling Haaland."
+        },
+        {
+          "pos": 54,
+          "minute": "53'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56231390",
+          "players": [
+            "Anthony Gordon",
+            "Ayyoub Bouaddi"
+          ],
+          "cn": "Ayyoub Bouaddi（曼城）在前场制造任意球。",
+          "en": "Ayyoub Bouaddi (Manchester City) wins a free kick in the attacking half."
+        },
+        {
+          "pos": 54,
+          "minute": "53'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56231390",
+          "players": [
+            "Anthony Gordon",
+            "Ayyoub Bouaddi"
+          ],
+          "cn": "Anthony Gordon（巴塞罗那）犯规。",
+          "en": "Foul by Anthony Gordon (Barcelona)."
+        },
+        {
+          "pos": 55,
+          "minute": "54'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56231830",
+          "players": [
+            "Marc Guéhi",
+            "Anthony Gordon"
+          ],
+          "cn": "Marc Guéhi（曼城）犯规。",
+          "en": "Foul by Marc Guéhi (Manchester City)."
+        },
+        {
+          "pos": 55,
+          "minute": "54'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56231830",
+          "players": [
+            "Marc Guéhi",
+            "Anthony Gordon"
+          ],
+          "cn": "Anthony Gordon（巴塞罗那）在后场制造任意球。",
+          "en": "Anthony Gordon (Barcelona) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 57,
+          "minute": "56'",
+          "period": 2,
+          "side": "home",
+          "kind": "shot_off",
+          "play_id": "56232071",
+          "players": [
+            "Karim Adeyemi",
+            "Fermín López"
+          ],
+          "cn": "Karim Adeyemi（巴塞罗那）在禁区中路左脚射门，稍稍偏左，Fermín López助攻。",
+          "en": "Attempt missed. Karim Adeyemi (Barcelona) left footed shot from the centre of the box is close, but misses to the left. Assisted by Fermín López."
+        },
+        {
+          "pos": 58,
+          "minute": "57'",
+          "period": 2,
+          "side": "home",
+          "kind": "delay_start",
+          "play_id": "56232364",
+          "players": [],
+          "cn": "比赛暂停（巴塞罗那）。",
+          "en": "Delay in match (Barcelona)."
+        },
+        {
+          "pos": 58,
+          "minute": "57'",
+          "period": 2,
+          "side": "home",
+          "kind": "delay_end",
+          "play_id": "56232367",
+          "players": [],
+          "cn": "比赛恢复进行。",
+          "en": "Delay over. They are ready to continue."
+        },
+        {
+          "pos": 59,
+          "minute": "58'",
+          "period": 2,
+          "side": "home",
+          "kind": "shot_blocked",
+          "play_id": "56232384",
+          "players": [
+            "Karim Adeyemi",
+            "Fermín López"
+          ],
+          "cn": "Karim Adeyemi（巴塞罗那）在禁区右侧右脚射门，被防守球员封堵，Fermín López助攻。",
+          "en": "Attempt blocked. Karim Adeyemi (Barcelona) right footed shot from the right side of the box is blocked. Assisted by Fermín López."
+        },
+        {
+          "pos": 59,
+          "minute": "58'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56232716",
+          "players": [
+            "Matheus Nunes",
+            "Gerard Martín"
+          ],
+          "cn": "Matheus Nunes（曼城）犯规。",
+          "en": "Foul by Matheus Nunes (Manchester City)."
+        },
+        {
+          "pos": 59,
+          "minute": "58'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56232716",
+          "players": [
+            "Matheus Nunes",
+            "Gerard Martín"
+          ],
+          "cn": "Gerard Martín（巴塞罗那）在左路制造任意球。",
+          "en": "Gerard Martín (Barcelona) wins a free kick on the left wing."
+        },
+        {
+          "pos": 62,
+          "minute": "61'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56233244",
+          "players": [
+            "Fermín López",
+            "Jérémy Doku"
+          ],
+          "cn": "Jérémy Doku（曼城）在后场制造任意球。",
+          "en": "Jérémy Doku (Manchester City) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 62,
+          "minute": "61'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56233244",
+          "players": [
+            "Fermín López",
+            "Jérémy Doku"
+          ],
+          "cn": "Fermín López（巴塞罗那）犯规。",
+          "en": "Foul by Fermín López (Barcelona)."
+        },
+        {
+          "pos": 66,
+          "minute": "65'",
+          "period": 2,
+          "side": "away",
+          "kind": "shot_off",
+          "play_id": "56234193",
+          "players": [
+            "Iliman Ndiaye",
+            "Jérémy Doku"
+          ],
+          "cn": "Iliman Ndiaye（曼城）在禁区中路左脚射门，高出并偏左，Jérémy Doku助攻。",
+          "en": "Attempt missed. Iliman Ndiaye (Manchester City) left footed shot from the centre of the box is high and wide to the left. Assisted by Jérémy Doku."
+        },
+        {
+          "pos": 67,
+          "minute": "66'",
+          "period": 2,
+          "side": "away",
+          "kind": "sub",
+          "play_id": "56234578",
+          "players": [
+            "Rayan Cherki",
+            "Enzo Fernández"
+          ],
+          "cn": "曼城换人：Rayan Cherki 替换 Enzo Fernández。",
+          "en": "Substitution, Manchester City. Rayan Cherki replaces Enzo Fernández."
+        },
+        {
+          "pos": 67,
+          "minute": "66'",
+          "period": 2,
+          "side": "away",
+          "kind": "sub",
+          "play_id": "56234579",
+          "players": [
+            "Rico Lewis",
+            "Matheus Nunes"
+          ],
+          "cn": "曼城换人：Rico Lewis 替换 Matheus Nunes。",
+          "en": "Substitution, Manchester City. Rico Lewis replaces Matheus Nunes."
+        },
+        {
+          "pos": 67,
+          "minute": "66'",
+          "period": 2,
+          "side": "away",
+          "kind": "sub",
+          "play_id": "56234580",
+          "players": [
+            "Antoine Semenyo",
+            "Jérémy Doku"
+          ],
+          "cn": "曼城换人：Antoine Semenyo 替换 Jérémy Doku。",
+          "en": "Substitution, Manchester City. Antoine Semenyo replaces Jérémy Doku."
+        },
+        {
+          "pos": 68,
+          "minute": "67'",
+          "period": 2,
+          "side": "away",
+          "kind": "shot_off",
+          "play_id": "56234428",
+          "players": [
+            "Rayan Cherki",
+            "Iliman Ndiaye"
+          ],
+          "cn": "Rayan Cherki（曼城）在禁区外右脚射门，高出横梁，Iliman Ndiaye助攻。",
+          "en": "Attempt missed. Rayan Cherki (Manchester City) right footed shot from outside the box is too high. Assisted by Iliman Ndiaye."
+        },
+        {
+          "pos": 69,
+          "minute": "68'",
+          "period": 2,
+          "side": "home",
+          "kind": "shot_off",
+          "play_id": "56234672",
+          "players": [
+            "Raphinha",
+            "Karim Adeyemi"
+          ],
+          "cn": "Raphinha（巴塞罗那）在禁区中路右脚射门，偏出右侧门柱，Karim Adeyemi助攻。",
+          "en": "Attempt missed. Raphinha (Barcelona) right footed shot from the centre of the box misses to the right. Assisted by Karim Adeyemi."
+        },
+        {
+          "pos": 69,
+          "minute": "68'",
+          "period": 2,
+          "side": "home",
+          "kind": "corner",
+          "play_id": "56234743",
+          "players": [],
+          "cn": "巴塞罗那获得角球，Marc Guéhi 将球碰出底线。",
+          "en": "Corner, Barcelona. Conceded by Marc Guéhi."
+        },
+        {
+          "pos": 71,
+          "minute": "70'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56235120",
+          "players": [
+            "Iliman Ndiaye",
+            "Dani Olmo"
+          ],
+          "cn": "Iliman Ndiaye（曼城）犯规。",
+          "en": "Foul by Iliman Ndiaye (Manchester City)."
+        },
+        {
+          "pos": 71,
+          "minute": "70'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56235120",
+          "players": [
+            "Iliman Ndiaye",
+            "Dani Olmo"
+          ],
+          "cn": "Dani Olmo（巴塞罗那）在后场制造任意球。",
+          "en": "Dani Olmo (Barcelona) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 71,
+          "minute": "70'",
+          "period": 2,
+          "side": "home",
+          "kind": "sub",
+          "play_id": "56235367",
+          "players": [
+            "Marc Bernal",
+            "Anthony Gordon"
+          ],
+          "cn": "巴塞罗那换人：Marc Bernal 替换 Anthony Gordon。",
+          "en": "Substitution, Barcelona. Marc Bernal replaces Anthony Gordon."
+        },
+        {
+          "pos": 72,
+          "minute": "71'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56235328",
+          "players": [
+            "Fermín López",
+            "Rico Lewis"
+          ],
+          "cn": "Rico Lewis（曼城）在右路制造任意球。",
+          "en": "Rico Lewis (Manchester City) wins a free kick on the right wing."
+        },
+        {
+          "pos": 72,
+          "minute": "71'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56235328",
+          "players": [
+            "Fermín López",
+            "Rico Lewis"
+          ],
+          "cn": "Fermín López（巴塞罗那）犯规。",
+          "en": "Foul by Fermín López (Barcelona)."
+        },
+        {
+          "pos": 73,
+          "minute": "72'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56235580",
+          "players": [
+            "Rodri",
+            "Rayan Cherki"
+          ],
+          "cn": "Rayan Cherki（曼城）在前场制造任意球。",
+          "en": "Rayan Cherki (Manchester City) wins a free kick in the attacking half."
+        },
+        {
+          "pos": 73,
+          "minute": "72'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56235580",
+          "players": [
+            "Rodri",
+            "Rayan Cherki"
+          ],
+          "cn": "Rodri（巴塞罗那）犯规。",
+          "en": "Foul by Rodri (Barcelona)."
+        },
+        {
+          "pos": 74,
+          "minute": "73'",
+          "period": 2,
+          "side": "away",
+          "kind": "goal",
+          "play_id": "56235768",
+          "players": [
+            "Erling Haaland"
+          ],
+          "cn": "进球！Erling Haaland（曼城）在近距离头球攻门破门（定位球机会）。比分变为 巴塞罗那 1-1 曼城。",
+          "en": "Goal! Barcelona 1, Manchester City 1. Erling Haaland (Manchester City) header from very close range to the bottom left corner following a set piece situation."
+        },
+        {
+          "pos": 78,
+          "minute": "77'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56236889",
+          "players": [
+            "Josko Gvardiol",
+            "Karim Adeyemi"
+          ],
+          "cn": "Josko Gvardiol（曼城）犯规。",
+          "en": "Foul by Josko Gvardiol (Manchester City)."
+        },
+        {
+          "pos": 78,
+          "minute": "77'",
+          "period": 2,
+          "side": "home",
+          "kind": "info",
+          "play_id": "56236531",
+          "players": [
+            "Karim Adeyemi"
+          ],
+          "cn": "Karim Adeyemi（巴塞罗那）在右路制造任意球。",
+          "en": "Karim Adeyemi (Barcelona) wins a free kick on the right wing."
+        },
+        {
+          "pos": 79,
+          "minute": "78'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56236900",
+          "players": [
+            "Nico O'Reilly",
+            "Gerard Martín"
+          ],
+          "cn": "Nico O'Reilly（曼城）犯规。",
+          "en": "Foul by Nico O'Reilly (Manchester City)."
+        },
+        {
+          "pos": 79,
+          "minute": "78'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56236900",
+          "players": [
+            "Nico O'Reilly",
+            "Gerard Martín"
+          ],
+          "cn": "Gerard Martín（巴塞罗那）在后场制造任意球。",
+          "en": "Gerard Martín (Barcelona) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 79,
+          "minute": "78'",
+          "period": 2,
+          "side": "home",
+          "kind": "goal",
+          "play_id": "56236909",
+          "players": [
+            "Raphinha",
+            "Dani Olmo"
+          ],
+          "cn": "进球！Raphinha（巴塞罗那）在禁区中路左脚射门破门，皮球钻入球门左下角，Dani Olmo直塞助攻。比分变为 巴塞罗那 2-1 曼城。",
+          "en": "Goal! Barcelona 2, Manchester City 1. Raphinha (Barcelona) left footed shot from the centre of the box to the bottom left corner. Assisted by Dani Olmo with a through ball."
+        },
+        {
+          "pos": 84,
+          "minute": "83'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56237643",
+          "players": [
+            "Erling Haaland",
+            "Pau Cubarsí"
+          ],
+          "cn": "Erling Haaland（曼城）犯规。",
+          "en": "Foul by Erling Haaland (Manchester City)."
+        },
+        {
+          "pos": 84,
+          "minute": "83'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56237643",
+          "players": [
+            "Erling Haaland",
+            "Pau Cubarsí"
+          ],
+          "cn": "Pau Cubarsí（巴塞罗那）在后场制造任意球。",
+          "en": "Pau Cubarsí (Barcelona) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 85,
+          "minute": "84'",
+          "period": 2,
+          "side": "home",
+          "kind": "sub",
+          "play_id": "56237917",
+          "players": [
+            "Gabriel Jesus",
+            "Karim Adeyemi"
+          ],
+          "cn": "巴塞罗那换人：Gabriel Jesus 替换 Karim Adeyemi。",
+          "en": "Substitution, Barcelona. Gabriel Jesus replaces Karim Adeyemi."
+        },
+        {
+          "pos": 85,
+          "minute": "84'",
+          "period": 2,
+          "side": "home",
+          "kind": "sub",
+          "play_id": "56237918",
+          "players": [
+            "Alejandro Balde",
+            "Fermín López"
+          ],
+          "cn": "巴塞罗那换人：Alejandro Balde 替换 Fermín López。",
+          "en": "Substitution, Barcelona. Alejandro Balde replaces Fermín López."
+        },
+        {
+          "pos": 88,
+          "minute": "87'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56238202",
+          "players": [
+            "Gerard Martín",
+            "Rico Lewis"
+          ],
+          "cn": "Rico Lewis（曼城）在后场制造任意球。",
+          "en": "Rico Lewis (Manchester City) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 88,
+          "minute": "87'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56238202",
+          "players": [
+            "Gerard Martín",
+            "Rico Lewis"
+          ],
+          "cn": "Gerard Martín（巴塞罗那）犯规。",
+          "en": "Foul by Gerard Martín (Barcelona)."
+        },
+        {
+          "pos": 89,
+          "minute": "88'",
+          "period": 2,
+          "side": "away",
+          "kind": "shot_on",
+          "play_id": "56238429",
+          "players": [
+            "Rayan Cherki",
+            "Erling Haaland"
+          ],
+          "cn": "Rayan Cherki（曼城）在禁区外左脚射门，被 Joan García 在右下角扑出，Erling Haaland助攻。",
+          "en": "Attempt saved. Rayan Cherki (Manchester City) left footed shot from outside the box is saved in the bottom right corner by Joan García (Barcelona). Assisted by Erling Haaland."
+        },
+        {
+          "pos": 90,
+          "minute": "89'",
+          "period": 2,
+          "side": "home",
+          "kind": "sub",
+          "play_id": "56238518",
+          "players": [
+            "Gavi",
+            "Dani Olmo"
+          ],
+          "cn": "巴塞罗那换人：Gavi 替换 Dani Olmo。",
+          "en": "Substitution, Barcelona. Gavi replaces Dani Olmo."
+        },
+        {
+          "pos": 90,
+          "minute": "89'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56238515",
+          "players": [
+            "Ayyoub Bouaddi",
+            "Gavi"
+          ],
+          "cn": "Ayyoub Bouaddi（曼城）犯规。",
+          "en": "Foul by Ayyoub Bouaddi (Manchester City)."
+        },
+        {
+          "pos": 90,
+          "minute": "89'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56238515",
+          "players": [
+            "Ayyoub Bouaddi",
+            "Gavi"
+          ],
+          "cn": "Gavi（巴塞罗那）在左路制造任意球。",
+          "en": "Gavi (Barcelona) wins a free kick on the left wing."
+        },
+        {
+          "pos": 91,
+          "minute": "90'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56238775",
+          "players": [
+            "Gerard Martín",
+            "Rico Lewis"
+          ],
+          "cn": "Rico Lewis（曼城）在后场制造任意球。",
+          "en": "Rico Lewis (Manchester City) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 91,
+          "minute": "90'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56238775",
+          "players": [
+            "Gerard Martín",
+            "Rico Lewis"
+          ],
+          "cn": "Gerard Martín（巴塞罗那）犯规。",
+          "en": "Foul by Gerard Martín (Barcelona)."
+        },
+        {
+          "pos": 91,
+          "minute": "90'",
+          "period": 2,
+          "side": "",
+          "kind": "info",
+          "play_id": "",
+          "players": [],
+          "cn": "第四官员示意补时 3 分钟。",
+          "en": "Fourth official has announced 3 minutes of added time."
+        },
+        {
+          "pos": 92,
+          "minute": "90'+1'",
+          "period": 2,
+          "side": "away",
+          "kind": "corner",
+          "play_id": "56238792",
+          "players": [],
+          "cn": "曼城获得角球，Rodri 将球碰出底线。",
+          "en": "Corner, Manchester City. Conceded by Rodri."
+        },
+        {
+          "pos": 93,
+          "minute": "90'+2'",
+          "period": 2,
+          "side": "away",
+          "kind": "shot_blocked",
+          "play_id": "56238908",
+          "players": [
+            "Abdukodir Khusanov",
+            "Antoine Semenyo"
+          ],
+          "cn": "Abdukodir Khusanov（曼城）在禁区中路头球攻门，被 Joan García 在右下角扑出，Antoine Semenyo传中助攻。",
+          "en": "Attempt saved. Abdukodir Khusanov (Manchester City) header from the centre of the box is saved in the bottom right corner by Joan García (Barcelona). Assisted by Antoine Semenyo with a cross."
+        },
+        {
+          "pos": 94,
+          "minute": "90'+3'",
+          "period": 2,
+          "side": "home",
+          "kind": "offside",
+          "play_id": "56239097",
+          "players": [
+            "Marc Bernal"
+          ],
+          "cn": "巴塞罗那的 Raphinha 越位。",
+          "en": "Offside, Barcelona. Raphinha is caught offside."
+        },
+        {
+          "pos": 95,
+          "minute": "90'+4'",
+          "period": 2,
+          "side": "",
+          "kind": "info",
+          "play_id": "",
+          "players": [],
+          "cn": "下半场结束，比分 巴塞罗那 2-1 曼城。",
+          "en": "Second Half ends, Barcelona 2, Manchester City 1."
+        },
+        {
+          "pos": 95,
+          "minute": "",
+          "period": 2,
+          "side": "",
+          "kind": "info",
+          "play_id": "",
+          "players": [],
+          "cn": "全场比赛结束，最终比分 巴塞罗那 2-1 曼城。",
+          "en": "Match ends, Barcelona 2, Manchester City 1."
+        }
+      ],
+      "replay": {
+        "max_pos": 95,
+        "periods": [
+          {
+            "n": 1,
+            "start_pos": 0,
+            "start_base": 0,
+            "end_base": 45,
+            "added": 1
+          },
+          {
+            "n": 2,
+            "start_pos": 46,
+            "start_base": 45,
+            "end_base": 90,
+            "added": 4
+          }
+        ],
+        "momentum": [
+          0.0,
+          -1.0,
+          0.17,
+          0.17,
+          0.17,
+          5.17,
+          4.33,
+          3.5,
+          2.5,
+          1.67,
+          2.83,
+          2.67,
+          2.67,
+          1.58,
+          1.58,
+          1.0,
+          1.42,
+          1.0,
+          0.75,
+          -0.42,
+          -0.5,
+          -0.5,
+          -5.5,
+          -9.5,
+          -8.17,
+          -2.25,
+          -0.17,
+          4.75,
+          5.0,
+          6.42,
+          8.67,
+          5.17,
+          3.5,
+          4.0,
+          7.83,
+          5.83,
+          4.17,
+          3.17,
+          4.5,
+          2.92,
+          1.17,
+          3.83,
+          1.0,
+          0.5,
+          1.0,
+          1.75,
+          1.33,
+          4.33,
+          3.75,
+          3.83,
+          4.75,
+          5.5,
+          4.08,
+          -0.33,
+          -1.67,
+          -2.33,
+          -2.25,
+          0.17,
+          0.58,
+          4.0,
+          3.42,
+          2.67,
+          2.33,
+          1.42,
+          0.83,
+          0.25,
+          -1.83,
+          -1.58,
+          -3.33,
+          1.33,
+          1.33,
+          0.83,
+          -0.08,
+          -1.17,
+          -6.08,
+          -5.5,
+          -4.25,
+          -3.0,
+          -1.83,
+          3.67,
+          3.75,
+          3.0,
+          2.25,
+          1.5,
+          0.25,
+          -0.42,
+          -0.33,
+          -0.25,
+          0.33,
+          -2.67,
+          -1.17,
+          -0.42,
+          -2.25,
+          -3.75,
+          -1.92,
+          -1.17
+        ],
+        "tempo": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1
+        ],
+        "delays": [
+          [
+            58,
+            58
+          ]
+        ]
+      },
+      "stats_groups": [
+        {
+          "id": "attack",
+          "title": "进攻表现",
+          "rows": [
+            {
+              "key": "totalShots",
+              "label": "射门次数",
+              "home_display": "16",
+              "away_display": "8",
+              "home_num": 16.0,
+              "away_num": 8.0,
+              "home_pct": 66.7,
+              "away_pct": 33.3
+            },
+            {
+              "key": "shotsOnTarget",
+              "label": "射正次数",
+              "home_display": "6",
+              "away_display": "6",
+              "home_num": 6.0,
+              "away_num": 6.0,
+              "home_pct": 50.0,
+              "away_pct": 50.0
+            },
+            {
+              "key": "shotPct",
+              "label": "射正率",
+              "home_display": "38%",
+              "away_display": "75%",
+              "home_num": 37.5,
+              "away_num": 75.0,
+              "home_pct": 33.3,
+              "away_pct": 66.7
+            },
+            {
+              "key": "wonCorners",
+              "label": "角球",
+              "home_display": "5",
+              "away_display": "4",
+              "home_num": 5.0,
+              "away_num": 4.0,
+              "home_pct": 55.6,
+              "away_pct": 44.4
+            },
+            {
+              "key": "offsides",
+              "label": "越位",
+              "home_display": "2",
+              "away_display": "2",
+              "home_num": 2.0,
+              "away_num": 2.0,
+              "home_pct": 50.0,
+              "away_pct": 50.0
+            }
+          ]
+        },
+        {
+          "id": "passing",
+          "title": "传控组织",
+          "rows": [
+            {
+              "key": "possessionPct",
+              "label": "控球率",
+              "home_display": "57.5%",
+              "away_display": "42.5%",
+              "home_num": 57.5,
+              "away_num": 42.5,
+              "home_pct": 57.5,
+              "away_pct": 42.5
+            },
+            {
+              "key": "accuratePasses",
+              "label": "成功传球",
+              "home_display": "491",
+              "away_display": "339",
+              "home_num": 491.0,
+              "away_num": 339.0,
+              "home_pct": 59.2,
+              "away_pct": 40.8
+            },
+            {
+              "key": "totalPasses",
+              "label": "总传球数",
+              "home_display": "556",
+              "away_display": "402",
+              "home_num": 556.0,
+              "away_num": 402.0,
+              "home_pct": 58.0,
+              "away_pct": 42.0
+            },
+            {
+              "key": "passPct",
+              "label": "传球成功率",
+              "home_display": "90%",
+              "away_display": "80%",
+              "home_num": 90.0,
+              "away_num": 80.0,
+              "home_pct": 52.9,
+              "away_pct": 47.1
+            },
+            {
+              "key": "accurateCrosses",
+              "label": "成功传中",
+              "home_display": "0",
+              "away_display": "2",
+              "home_num": 0.0,
+              "away_num": 2.0,
+              "home_pct": 0.0,
+              "away_pct": 100.0
+            },
+            {
+              "key": "accurateLongBalls",
+              "label": "成功长传",
+              "home_display": "18",
+              "away_display": "26",
+              "home_num": 18.0,
+              "away_num": 26.0,
+              "home_pct": 40.9,
+              "away_pct": 59.1
+            }
+          ]
+        },
+        {
+          "id": "defense",
+          "title": "防守与纪律",
+          "rows": [
+            {
+              "key": "effectiveTackles",
+              "label": "成功抢断",
+              "home_display": "11",
+              "away_display": "14",
+              "home_num": 11.0,
+              "away_num": 14.0,
+              "home_pct": 44.0,
+              "away_pct": 56.0
+            },
+            {
+              "key": "interceptions",
+              "label": "拦截",
+              "home_display": "7",
+              "away_display": "5",
+              "home_num": 7.0,
+              "away_num": 5.0,
+              "home_pct": 58.3,
+              "away_pct": 41.7
+            },
+            {
+              "key": "effectiveClearance",
+              "label": "解围",
+              "home_display": "21",
+              "away_display": "17",
+              "home_num": 21.0,
+              "away_num": 17.0,
+              "home_pct": 55.3,
+              "away_pct": 44.7
+            },
+            {
+              "key": "saves",
+              "label": "门将扑救",
+              "home_display": "5",
+              "away_display": "4",
+              "home_num": 5.0,
+              "away_num": 4.0,
+              "home_pct": 55.6,
+              "away_pct": 44.4
+            },
+            {
+              "key": "foulsCommitted",
+              "label": "犯规",
+              "home_display": "14",
+              "away_display": "18",
+              "home_num": 14.0,
+              "away_num": 18.0,
+              "home_pct": 43.8,
+              "away_pct": 56.2
+            },
+            {
+              "key": "yellowCards",
+              "label": "黄牌",
+              "home_display": "0",
+              "away_display": "2",
+              "home_num": 0.0,
+              "away_num": 2.0,
+              "home_pct": 0.0,
+              "away_pct": 100.0
+            },
+            {
+              "key": "redCards",
+              "label": "红牌",
+              "home_display": "0",
+              "away_display": "0",
+              "home_num": 0.0,
+              "away_num": 0.0,
+              "home_pct": 50.0,
+              "away_pct": 50.0
+            }
+          ]
+        }
+      ],
+      "stats_flat": {
+        "totalShots": {
+          "key": "totalShots",
+          "label": "射门次数",
+          "home_display": "16",
+          "away_display": "8",
+          "home_num": 16.0,
+          "away_num": 8.0,
+          "home_pct": 66.7,
+          "away_pct": 33.3
+        },
+        "shotsOnTarget": {
+          "key": "shotsOnTarget",
+          "label": "射正次数",
+          "home_display": "6",
+          "away_display": "6",
+          "home_num": 6.0,
+          "away_num": 6.0,
+          "home_pct": 50.0,
+          "away_pct": 50.0
+        },
+        "shotPct": {
+          "key": "shotPct",
+          "label": "射正率",
+          "home_display": "38%",
+          "away_display": "75%",
+          "home_num": 37.5,
+          "away_num": 75.0,
+          "home_pct": 33.3,
+          "away_pct": 66.7
+        },
+        "wonCorners": {
+          "key": "wonCorners",
+          "label": "角球",
+          "home_display": "5",
+          "away_display": "4",
+          "home_num": 5.0,
+          "away_num": 4.0,
+          "home_pct": 55.6,
+          "away_pct": 44.4
+        },
+        "offsides": {
+          "key": "offsides",
+          "label": "越位",
+          "home_display": "2",
+          "away_display": "2",
+          "home_num": 2.0,
+          "away_num": 2.0,
+          "home_pct": 50.0,
+          "away_pct": 50.0
+        },
+        "possessionPct": {
+          "key": "possessionPct",
+          "label": "控球率",
+          "home_display": "57.5%",
+          "away_display": "42.5%",
+          "home_num": 57.5,
+          "away_num": 42.5,
+          "home_pct": 57.5,
+          "away_pct": 42.5
+        },
+        "accuratePasses": {
+          "key": "accuratePasses",
+          "label": "成功传球",
+          "home_display": "491",
+          "away_display": "339",
+          "home_num": 491.0,
+          "away_num": 339.0,
+          "home_pct": 59.2,
+          "away_pct": 40.8
+        },
+        "totalPasses": {
+          "key": "totalPasses",
+          "label": "总传球数",
+          "home_display": "556",
+          "away_display": "402",
+          "home_num": 556.0,
+          "away_num": 402.0,
+          "home_pct": 58.0,
+          "away_pct": 42.0
+        },
+        "passPct": {
+          "key": "passPct",
+          "label": "传球成功率",
+          "home_display": "90%",
+          "away_display": "80%",
+          "home_num": 90.0,
+          "away_num": 80.0,
+          "home_pct": 52.9,
+          "away_pct": 47.1
+        },
+        "accurateCrosses": {
+          "key": "accurateCrosses",
+          "label": "成功传中",
+          "home_display": "0",
+          "away_display": "2",
+          "home_num": 0.0,
+          "away_num": 2.0,
+          "home_pct": 0.0,
+          "away_pct": 100.0
+        },
+        "accurateLongBalls": {
+          "key": "accurateLongBalls",
+          "label": "成功长传",
+          "home_display": "18",
+          "away_display": "26",
+          "home_num": 18.0,
+          "away_num": 26.0,
+          "home_pct": 40.9,
+          "away_pct": 59.1
+        },
+        "effectiveTackles": {
+          "key": "effectiveTackles",
+          "label": "成功抢断",
+          "home_display": "11",
+          "away_display": "14",
+          "home_num": 11.0,
+          "away_num": 14.0,
+          "home_pct": 44.0,
+          "away_pct": 56.0
+        },
+        "interceptions": {
+          "key": "interceptions",
+          "label": "拦截",
+          "home_display": "7",
+          "away_display": "5",
+          "home_num": 7.0,
+          "away_num": 5.0,
+          "home_pct": 58.3,
+          "away_pct": 41.7
+        },
+        "effectiveClearance": {
+          "key": "effectiveClearance",
+          "label": "解围",
+          "home_display": "21",
+          "away_display": "17",
+          "home_num": 21.0,
+          "away_num": 17.0,
+          "home_pct": 55.3,
+          "away_pct": 44.7
+        },
+        "saves": {
+          "key": "saves",
+          "label": "门将扑救",
+          "home_display": "5",
+          "away_display": "4",
+          "home_num": 5.0,
+          "away_num": 4.0,
+          "home_pct": 55.6,
+          "away_pct": 44.4
+        },
+        "foulsCommitted": {
+          "key": "foulsCommitted",
+          "label": "犯规",
+          "home_display": "14",
+          "away_display": "18",
+          "home_num": 14.0,
+          "away_num": 18.0,
+          "home_pct": 43.8,
+          "away_pct": 56.2
+        },
+        "yellowCards": {
+          "key": "yellowCards",
+          "label": "黄牌",
+          "home_display": "0",
+          "away_display": "2",
+          "home_num": 0.0,
+          "away_num": 2.0,
+          "home_pct": 0.0,
+          "away_pct": 100.0
+        },
+        "redCards": {
+          "key": "redCards",
+          "label": "红牌",
+          "home_display": "0",
+          "away_display": "0",
+          "home_num": 0.0,
+          "away_num": 0.0,
+          "home_pct": 50.0,
+          "away_pct": 50.0
+        }
+      },
+      "rosters": {
+        "home": {
+          "formation": "4-3-3",
+          "starters": [
+            {
+              "id": "297362",
+              "name": "Joan García",
+              "jersey": "1",
+              "pos": "G",
+              "pos_cn": "门将",
+              "formation_place": 1,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 5,
+              "yellow": 0,
+              "red": 0,
+              "rating": 7.9
+            },
+            {
+              "id": "231692",
+              "name": "Jules Koundé",
+              "jersey": "23",
+              "pos": "RB",
+              "pos_cn": "右后卫",
+              "formation_place": 2,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.7
+            },
+            {
+              "id": "312015",
+              "name": "Gerard Martín",
+              "jersey": "18",
+              "pos": "LB",
+              "pos_cn": "左后卫",
+              "formation_place": 3,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.6
+            },
+            {
+              "id": "231828",
+              "name": "Rodri",
+              "jersey": "16",
+              "pos": "CM",
+              "pos_cn": "中前卫",
+              "formation_place": 4,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "shots_on_target": 1,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.8
+            },
+            {
+              "id": "368992",
+              "name": "Pau Cubarsí",
+              "jersey": "5",
+              "pos": "CD-R",
+              "pos_cn": "右中卫",
+              "formation_place": 5,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.6
+            },
+            {
+              "id": "128714",
+              "name": "Eric García",
+              "jersey": "24",
+              "pos": "CD-L",
+              "pos_cn": "左中卫",
+              "formation_place": 6,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.6
+            },
+            {
+              "id": "354334",
+              "name": "Fermín López",
+              "jersey": "7",
+              "pos": "RM",
+              "pos_cn": "右中场",
+              "formation_place": 7,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 1,
+              "assists": 0,
+              "shots": 2,
+              "shots_on_target": 1,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 8.0
+            },
+            {
+              "id": "227765",
+              "name": "Dani Olmo",
+              "jersey": "20",
+              "pos": "LM",
+              "pos_cn": "左中场",
+              "formation_place": 8,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 0,
+              "assists": 1,
+              "shots": 1,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 7.4
+            },
+            {
+              "id": "231050",
+              "name": "Raphinha",
+              "jersey": "11",
+              "pos": "F",
+              "pos_cn": "前锋",
+              "formation_place": 9,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 1,
+              "assists": 0,
+              "shots": 7,
+              "shots_on_target": 2,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 8.4,
+              "is_mvp": true
+            },
+            {
+              "id": "274913",
+              "name": "Karim Adeyemi",
+              "jersey": "14",
+              "pos": "RF",
+              "pos_cn": "右边锋",
+              "formation_place": 10,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 3,
+              "shots_on_target": 1,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.9
+            },
+            {
+              "id": "268782",
+              "name": "Anthony Gordon",
+              "jersey": "17",
+              "pos": "LF",
+              "pos_cn": "左边锋",
+              "formation_place": 11,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "shots_on_target": 1,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.8
+            }
+          ],
+          "subs_used": [
+            {
+              "id": "217289",
+              "name": "Gabriel Jesus",
+              "jersey": "9",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.3
+            },
+            {
+              "id": "323702",
+              "name": "Gavi",
+              "jersey": "6",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.3
+            },
+            {
+              "id": "323703",
+              "name": "Alejandro Balde",
+              "jersey": "3",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.3
+            },
+            {
+              "id": "376423",
+              "name": "Marc Bernal",
+              "jersey": "22",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.3
+            }
+          ],
+          "bench": [
+            {
+              "id": "131634",
+              "name": "Wojciech Szczesny",
+              "jersey": "13",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "365318",
+              "name": "Jesse Bisiwu",
+              "jersey": "27",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "94947",
+              "name": "Álex Campos",
+              "jersey": "41",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "403583",
+              "name": "Guillem Víctor",
+              "jersey": "40",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "187946",
+              "name": "Dominik Livakovic",
+              "jersey": "25",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "416496",
+              "name": "Orian Goren",
+              "jersey": "32",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "403575",
+              "name": "Brian Fariñas",
+              "jersey": "4",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "176399",
+              "name": "João Cancelo",
+              "jersey": "2",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            }
+          ]
+        },
+        "away": {
+          "formation": "4-2-3-1",
+          "starters": [
+            {
+              "id": "217092",
+              "name": "Gianluigi Donnarumma",
+              "jersey": "1",
+              "pos": "G",
+              "pos_cn": "门将",
+              "formation_place": 1,
+              "club": "曼城",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 4,
+              "yellow": 0,
+              "red": 0,
+              "rating": 7.2
+            },
+            {
+              "id": "303785",
+              "name": "Matheus Nunes",
+              "jersey": "27",
+              "pos": "RB",
+              "pos_cn": "右后卫",
+              "formation_place": 2,
+              "club": "曼城",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.2
+            },
+            {
+              "id": "299910",
+              "name": "Josko Gvardiol",
+              "jersey": "24",
+              "pos": "LB",
+              "pos_cn": "左后卫",
+              "formation_place": 3,
+              "club": "曼城",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.2
+            },
+            {
+              "id": "373927",
+              "name": "Ayyoub Bouaddi",
+              "jersey": "32",
+              "pos": "LM",
+              "pos_cn": "左中场",
+              "formation_place": 4,
+              "club": "曼城",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.2
+            },
+            {
+              "id": "265907",
+              "name": "Marc Guéhi",
+              "jersey": "6",
+              "pos": "CD-R",
+              "pos_cn": "右中卫",
+              "formation_place": 5,
+              "club": "曼城",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.2
+            },
+            {
+              "id": "362211",
+              "name": "Abdukodir Khusanov",
+              "jersey": "45",
+              "pos": "CD-L",
+              "pos_cn": "左中卫",
+              "formation_place": 6,
+              "club": "曼城",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "shots_on_target": 1,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.5
+            },
+            {
+              "id": "268641",
+              "name": "Iliman Ndiaye",
+              "jersey": "7",
+              "pos": "AM-R",
+              "pos_cn": "右前腰",
+              "formation_place": 7,
+              "club": "曼城",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.3
+            },
+            {
+              "id": "238472",
+              "name": "Elliot Anderson",
+              "jersey": "5",
+              "pos": "RM",
+              "pos_cn": "右中场",
+              "formation_place": 8,
+              "club": "曼城",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 1,
+              "red": 0,
+              "rating": 6.0
+            },
+            {
+              "id": "253989",
+              "name": "Erling Haaland",
+              "jersey": "9",
+              "pos": "F",
+              "pos_cn": "前锋",
+              "formation_place": 9,
+              "club": "曼城",
+              "side": "away",
+              "goals": 1,
+              "assists": 0,
+              "shots": 2,
+              "shots_on_target": 2,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 7.8
+            },
+            {
+              "id": "285450",
+              "name": "Enzo Fernández",
+              "jersey": "17",
+              "pos": "AM",
+              "pos_cn": "前腰",
+              "formation_place": 10,
+              "club": "曼城",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "shots_on_target": 1,
+              "saves": 0,
+              "yellow": 1,
+              "red": 0,
+              "rating": 6.2
+            },
+            {
+              "id": "283672",
+              "name": "Jérémy Doku",
+              "jersey": "11",
+              "pos": "AM-L",
+              "pos_cn": "左前腰",
+              "formation_place": 11,
+              "club": "曼城",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "shots_on_target": 1,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.5
+            }
+          ],
+          "subs_used": [
+            {
+              "id": "298008",
+              "name": "Rayan Cherki",
+              "jersey": "10",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "曼城",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 2,
+              "shots_on_target": 1,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.2
+            },
+            {
+              "id": "273292",
+              "name": "Antoine Semenyo",
+              "jersey": "42",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "曼城",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 5.9
+            },
+            {
+              "id": "328464",
+              "name": "Nico O'Reilly",
+              "jersey": "33",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "曼城",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 5.9
+            },
+            {
+              "id": "325564",
+              "name": "Rico Lewis",
+              "jersey": "82",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "曼城",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 5.9
+            }
+          ],
+          "bench": [
+            {
+              "id": "382966",
+              "name": "Allan Elias",
+              "jersey": "37",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "曼城",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "234878",
+              "name": "Rúben Dias",
+              "jersey": "3",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "曼城",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "167192",
+              "name": "Gerónimo Rulli",
+              "jersey": "28",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "曼城",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "410320",
+              "name": "Floyd Samba",
+              "jersey": "75",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "曼城",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "177545",
+              "name": "Marcus Bettinelli",
+              "jersey": "13",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "曼城",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "250787",
+              "name": "Phil Foden",
+              "jersey": "47",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "曼城",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "361434",
+              "name": "Vitor Reis",
+              "jersey": "22",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "曼城",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "272512",
+              "name": "Rayan Aït-Nouri",
+              "jersey": "21",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "曼城",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            }
+          ]
+        }
+      },
+      "mvp": {
+        "id": "231050",
+        "name": "Raphinha",
+        "jersey": "11",
+        "pos_cn": "前锋",
+        "club": "巴塞罗那",
+        "rating": 8.4,
+        "goals": 1,
+        "assists": 0,
+        "shots": 7,
+        "shots_on_target": 2,
+        "saves": 0
+      },
+      "form": {
+        "home": [
+          {
+            "result": "W",
+            "score": "3-2",
+            "opponent_cn": "比利亚雷亚尔",
+            "date": "2026-11-22"
+          },
+          {
+            "result": "W",
+            "score": "4-1",
+            "opponent_cn": "萨巴赫",
+            "date": "2026-11-25"
+          },
+          {
+            "result": "W",
+            "score": "5-1",
+            "opponent_cn": "拉科鲁尼亚",
+            "date": "2026-11-29"
+          },
+          {
+            "result": "W",
+            "score": "2-1",
+            "opponent_cn": "马德里竞技",
+            "date": "2026-12-02"
+          },
+          {
+            "result": "W",
+            "score": "4-1",
+            "opponent_cn": "塞尔塔",
+            "date": "2026-12-05"
+          }
+        ],
+        "away": [
+          {
+            "result": "D",
+            "score": "1-1",
+            "opponent_cn": "Fulham",
+            "date": "2026-11-21"
+          },
+          {
+            "result": "D",
+            "score": "2-2",
+            "opponent_cn": "那不勒斯",
+            "date": "2026-11-24"
+          },
+          {
+            "result": "D",
+            "score": "2-2",
+            "opponent_cn": "阿森纳",
+            "date": "2026-11-29"
+          },
+          {
+            "result": "W",
+            "score": "2-0",
+            "opponent_cn": "Leeds United",
+            "date": "2026-12-02"
+          },
+          {
+            "result": "D",
+            "score": "1-1",
+            "opponent_cn": "Brentford",
+            "date": "2026-12-05"
+          }
+        ]
+      },
+      "standings": {
+        "title": "欧洲冠军联赛积分榜",
+        "is_ucl": true,
+        "rows": [
+          {
+            "rank": 1,
+            "id": "83",
+            "team_en": "Barcelona",
+            "team_cn": "巴塞罗那",
+            "gp": "6",
+            "w": "5",
+            "d": "0",
+            "l": "1",
+            "gd": "+12",
+            "pts": "15",
+            "zone": "ucl"
+          },
+          {
+            "rank": 2,
+            "id": "86",
+            "team_en": "Real Madrid",
+            "team_cn": "皇家马德里",
+            "gp": "5",
+            "w": "5",
+            "d": "0",
+            "l": "0",
+            "gd": "+10",
+            "pts": "15",
+            "zone": "ucl"
+          },
+          {
+            "rank": 3,
+            "id": "160",
+            "team_en": "Paris Saint-Germain",
+            "team_cn": "巴黎圣日耳曼",
+            "gp": "6",
+            "w": "4",
+            "d": "2",
+            "l": "0",
+            "gd": "+15",
+            "pts": "14",
+            "zone": "ucl"
+          },
+          {
+            "rank": 4,
+            "id": "2572",
+            "team_en": "Como",
+            "team_cn": "Como",
+            "gp": "5",
+            "w": "4",
+            "d": "0",
+            "l": "1",
+            "gd": "+14",
+            "pts": "12",
+            "zone": "ucl"
+          },
+          {
+            "rank": 5,
+            "id": "364",
+            "team_en": "Liverpool",
+            "team_cn": "利物浦",
+            "gp": "5",
+            "w": "4",
+            "d": "0",
+            "l": "1",
+            "gd": "+7",
+            "pts": "12",
+            "zone": "ucl"
+          },
+          {
+            "rank": 6,
+            "id": "244",
+            "team_en": "Real Betis",
+            "team_cn": "皇家贝蒂斯",
+            "gp": "5",
+            "w": "4",
+            "d": "0",
+            "l": "1",
+            "gd": "+4",
+            "pts": "12",
+            "zone": "ucl"
+          },
+          {
+            "rank": 7,
+            "id": "359",
+            "team_en": "Arsenal",
+            "team_cn": "阿森纳",
+            "gp": "5",
+            "w": "3",
+            "d": "2",
+            "l": "0",
+            "gd": "+5",
+            "pts": "11",
+            "zone": "ucl"
+          },
+          {
+            "rank": 8,
+            "id": "2250",
+            "team_en": "Sporting CP",
+            "team_cn": "葡萄牙体育",
+            "gp": "6",
+            "w": "3",
+            "d": "2",
+            "l": "1",
+            "gd": "+4",
+            "pts": "11",
+            "zone": "ucl"
+          },
+          {
+            "rank": 9,
+            "id": "362",
+            "team_en": "Aston Villa",
+            "team_cn": "阿斯顿维拉",
+            "gp": "6",
+            "w": "3",
+            "d": "1",
+            "l": "2",
+            "gd": "+5",
+            "pts": "10",
+            "zone": "playoff"
+          },
+          {
+            "rank": 10,
+            "id": "382",
+            "team_en": "Manchester City",
+            "team_cn": "曼城",
+            "gp": "6",
+            "w": "3",
+            "d": "1",
+            "l": "2",
+            "gd": "+4",
+            "pts": "10",
+            "zone": "playoff"
+          },
+          {
+            "rank": 11,
+            "id": "124",
+            "team_en": "Borussia Dortmund",
+            "team_cn": "多特蒙德",
+            "gp": "5",
+            "w": "3",
+            "d": "1",
+            "l": "1",
+            "gd": "+2",
+            "pts": "10",
+            "zone": "playoff"
+          },
+          {
+            "rank": 12,
+            "id": "432",
+            "team_en": "Galatasaray",
+            "team_cn": "加拉塔萨雷",
+            "gp": "6",
+            "w": "3",
+            "d": "1",
+            "l": "2",
+            "gd": "0",
+            "pts": "10",
+            "zone": "playoff"
+          },
+          {
+            "rank": 13,
+            "id": "110",
+            "team_en": "Internazionale",
+            "team_cn": "国际米兰",
+            "gp": "5",
+            "w": "3",
+            "d": "0",
+            "l": "2",
+            "gd": "+4",
+            "pts": "9",
+            "zone": "playoff"
+          },
+          {
+            "rank": 14,
+            "id": "570",
+            "team_en": "Club Brugge",
+            "team_cn": "布鲁日",
+            "gp": "6",
+            "w": "3",
+            "d": "0",
+            "l": "3",
+            "gd": "0",
+            "pts": "9",
+            "zone": "playoff"
+          },
+          {
+            "rank": 15,
+            "id": "102",
+            "team_en": "Villarreal",
+            "team_cn": "比利亚雷亚尔",
+            "gp": "6",
+            "w": "3",
+            "d": "0",
+            "l": "3",
+            "gd": "-3",
+            "pts": "9",
+            "zone": "playoff"
+          },
+          {
+            "rank": 16,
+            "id": "132",
+            "team_en": "Bayern Munich",
+            "team_cn": "拜仁慕尼黑",
+            "gp": "6",
+            "w": "2",
+            "d": "2",
+            "l": "2",
+            "gd": "+4",
+            "pts": "8",
+            "zone": "playoff"
+          },
+          {
+            "rank": 17,
+            "id": "360",
+            "team_en": "Manchester United",
+            "team_cn": "曼联",
+            "gp": "6",
+            "w": "2",
+            "d": "2",
+            "l": "2",
+            "gd": "0",
+            "pts": "8",
+            "zone": "playoff"
+          },
+          {
+            "rank": 18,
+            "id": "436",
+            "team_en": "Fenerbahce",
+            "team_cn": "Fenerbahce",
+            "gp": "5",
+            "w": "2",
+            "d": "2",
+            "l": "1",
+            "gd": "-4",
+            "pts": "8",
+            "zone": "playoff"
+          },
+          {
+            "rank": 19,
+            "id": "134",
+            "team_en": "VfB Stuttgart",
+            "team_cn": "VfB Stuttgart",
+            "gp": "5",
+            "w": "2",
+            "d": "1",
+            "l": "2",
+            "gd": "+1",
+            "pts": "7",
+            "zone": "playoff"
+          },
+          {
+            "rank": 20,
+            "id": "1068",
+            "team_en": "Atlético Madrid",
+            "team_cn": "马德里竞技",
+            "gp": "5",
+            "w": "2",
+            "d": "1",
+            "l": "2",
+            "gd": "+1",
+            "pts": "7",
+            "zone": "playoff"
+          },
+          {
+            "rank": 21,
+            "id": "510",
+            "team_en": "Viking FK",
+            "team_cn": "Viking FK",
+            "gp": "6",
+            "w": "2",
+            "d": "1",
+            "l": "3",
+            "gd": "-2",
+            "pts": "7",
+            "zone": "playoff"
+          },
+          {
+            "rank": 22,
+            "id": "114",
+            "team_en": "Napoli",
+            "team_cn": "那不勒斯",
+            "gp": "6",
+            "w": "2",
+            "d": "1",
+            "l": "3",
+            "gd": "-4",
+            "pts": "7",
+            "zone": "playoff"
+          },
+          {
+            "rank": 23,
+            "id": "11420",
+            "team_en": "RB Leipzig",
+            "team_cn": "RB Leipzig",
+            "gp": "6",
+            "w": "2",
+            "d": "1",
+            "l": "3",
+            "gd": "-4",
+            "pts": "7",
+            "zone": "playoff"
+          },
+          {
+            "rank": 24,
+            "id": "2980",
+            "team_en": "Bodo/Glimt",
+            "team_cn": "Bodo/Glimt",
+            "gp": "5",
+            "w": "2",
+            "d": "1",
+            "l": "2",
+            "gd": "-4",
+            "pts": "7",
+            "zone": "playoff"
+          },
+          {
+            "rank": 25,
+            "id": "104",
+            "team_en": "AS Roma",
+            "team_cn": "AS Roma",
+            "gp": "6",
+            "w": "1",
+            "d": "3",
+            "l": "2",
+            "gd": "+2",
+            "pts": "6",
+            "zone": ""
+          },
+          {
+            "rank": 26,
+            "id": "4411",
+            "team_en": "LASK Linz",
+            "team_cn": "LASK Linz",
+            "gp": "5",
+            "w": "2",
+            "d": "0",
+            "l": "3",
+            "gd": "0",
+            "pts": "6",
+            "zone": ""
+          },
+          {
+            "rank": 27,
+            "id": "437",
+            "team_en": "FC Porto",
+            "team_cn": "FC Porto",
+            "gp": "5",
+            "w": "2",
+            "d": "0",
+            "l": "3",
+            "gd": "0",
+            "pts": "6",
+            "zone": ""
+          },
+          {
+            "rank": 28,
+            "id": "493",
+            "team_en": "Shakhtar Donetsk",
+            "team_cn": "Shakhtar Donetsk",
+            "gp": "5",
+            "w": "1",
+            "d": "1",
+            "l": "3",
+            "gd": "-1",
+            "pts": "4",
+            "zone": ""
+          },
+          {
+            "rank": 29,
+            "id": "494",
+            "team_en": "Slavia Prague",
+            "team_cn": "Slavia Prague",
+            "gp": "6",
+            "w": "1",
+            "d": "1",
+            "l": "4",
+            "gd": "-3",
+            "pts": "4",
+            "zone": ""
+          },
+          {
+            "rank": 30,
+            "id": "166",
+            "team_en": "Lille",
+            "team_cn": "Lille",
+            "gp": "5",
+            "w": "1",
+            "d": "1",
+            "l": "3",
+            "gd": "-5",
+            "pts": "4",
+            "zone": ""
+          },
+          {
+            "rank": 31,
+            "id": "148",
+            "team_en": "PSV Eindhoven",
+            "team_cn": "埃因霍温",
+            "gp": "5",
+            "w": "1",
+            "d": "1",
+            "l": "3",
+            "gd": "-5",
+            "pts": "4",
+            "zone": ""
+          },
+          {
+            "rank": 32,
+            "id": "887",
+            "team_en": "AEK Athens",
+            "team_cn": "AEK Athens",
+            "gp": "6",
+            "w": "1",
+            "d": "1",
+            "l": "4",
+            "gd": "-7",
+            "pts": "4",
+            "zone": ""
+          },
+          {
+            "rank": 33,
+            "id": "142",
+            "team_en": "Feyenoord Rotterdam",
+            "team_cn": "费耶诺德",
+            "gp": "6",
+            "w": "1",
+            "d": "0",
+            "l": "5",
+            "gd": "-9",
+            "pts": "3",
+            "zone": ""
+          },
+          {
+            "rank": 34,
+            "id": "21922",
+            "team_en": "Sabah FK",
+            "team_cn": "萨巴赫",
+            "gp": "6",
+            "w": "1",
+            "d": "0",
+            "l": "5",
+            "gd": "-11",
+            "pts": "3",
+            "zone": ""
+          },
+          {
+            "rank": 35,
+            "id": "175",
+            "team_en": "Lens",
+            "team_cn": "Lens",
+            "gp": "5",
+            "w": "1",
+            "d": "0",
+            "l": "4",
+            "gd": "-14",
+            "pts": "3",
+            "zone": ""
+          },
+          {
+            "rank": 36,
+            "id": "521",
+            "team_en": "Slovan Bratislava",
+            "team_cn": "Slovan Bratislava",
+            "gp": "5",
+            "w": "0",
+            "d": "0",
+            "l": "5",
+            "gd": "-18",
+            "pts": "0",
+            "zone": ""
+          }
+        ]
+      },
+      "briefing": {
+        "headline": "巴塞罗那主场 2-1 力克曼城",
+        "halftime_score": "1-0",
+        "lead_paragraphs": [
+          "北京时间 2026-12-09 04:00，欧洲冠军联赛迎来焦点交锋，巴塞罗那主场坐镇 Spotify Camp Nou · Barcelona 迎战曼城。双方半场战成 1-0，全场比赛结束后比分定格在 巴塞罗那 2-1 曼城。",
+          "本场进球分布方面，巴塞罗那方面由 Fermín López、Raphinha 建功，曼城 则由 Erling Haaland 破门。"
+        ],
+        "prematch_paragraphs": [
+          "积分形势上，巴塞罗那在欧洲冠军联赛积 15 分位列第 1 名，曼城 积 10 分排在第 10 名。现场共有 60,689 名观众入场观战。",
+          "赛前状态方面，巴萨近 5 场取得 5 胜 0 平 0 负，曼城近 5 场取得 1 胜 4 平 0 负。排兵布阵上，巴萨以 4-3-3 首发应战，曼城 则摆出 4-2-3-1 迎敌。"
+        ],
+        "first_half_paragraphs": [
+          "开场后双方很快进入比赛节奏。第 34' 分钟，场上僵局被打破：Fermín López 头球破门。",
+          "据逐分钟进攻统计，前 45 分钟巴萨制造了 10 次攻门尝试，曼城 则有 2 次射门回应；门将表现同样抢眼，例如第 5' 分钟的扑救（Anthony Gordon（巴塞罗那）在禁区左侧右脚射门，被 Gianluigi Donnarumma 在球门中路扑出，Raphinha助攻）；身体对抗方面，上半场出现牌面判罚：16' Elliot Anderson 领到黄牌、30' Enzo Fernández 领到黄牌。半场哨响时，场上比分为 巴塞罗那 1-0 曼城。"
+        ],
+        "second_half_paragraphs": [
+          "易边再战，比赛悬念与节奏在下半场进一步升级：73' Erling Haaland 头球破门；78' Raphinha 破门得分（Dani Olmo 助攻）。",
+          "巴萨教练组先后完成 4 次换人调整，具体为：70' Marc Bernal 替补登场，换下 Anthony Gordon；84' Gabriel Jesus 替补登场，换下 Karim Adeyemi；84' Alejandro Balde 替补登场，换下 Fermín López；89' Gavi 替补登场，换下 Dani Olmo；对手曼城也派出 4 名替补寻找变招（包括 50' Nico O'Reilly 替补登场，换下 Elliot Anderson；66' Rayan Cherki 替补登场，换下 Enzo Fernández；66' Rico Lewis 替补登场，换下 Matheus Nunes）；末段门前仍有惊险扑救（88' Rayan Cherki（曼城）在禁区外左脚射门，被 Joan García 在右下角扑出，Erling Haaland助攻）。"
+        ],
+        "tactical_points": [
+          "全场焦点球员：Raphinha（巴塞罗那，评分 8.4）获评本场最佳，贡献 1 粒进球、2 次射正。",
+          "传控主导：巴萨控球率 57.5%（对手 42.5%），全场完成 491/556 次传球，传球成功率保持在 90%。",
+          "射门与威胁：巴萨全场 16 脚射门（6 次射正），对手 曼城 则有 8 脚射门（6 次射正）；角球数方面，巴萨以 5 比 4 占据定位球主动。",
+          "防守强度：巴萨防线全场累计成功抢断 11 次、拦截 7 次、解围 21 次。",
+          "关键细节：Dani Olmo 贡献 1 次助攻；巴萨门将 Joan García 完成 5 次扑救；对手门将 Gianluigi Donnarumma 做出 4 次扑救。",
+          "纪律尺度：主裁判全场共出示 2 张黄牌，中场对抗强度不低。"
+        ],
+        "momentum_paragraphs": [
+          "从全场的攻势推进波形来看，巴塞罗那最具压迫感的进攻波峰出现在第 26 至 32 分钟区间（攻势指数峰值 +8.7），期间连续打出威胁攻势（27' 巴塞罗那获得角球，Enzo Fernández 将球碰出底线；30' Rodri（巴塞罗那）在禁区中路头球攻门，被 Gianluigi Donnarumma 在球门中路扑出，Dani Olmo助攻；34' 进球！Fermín López（巴塞罗那）在小禁区右侧头球攻门破门，皮球钻入球门右上角。比分变为 巴塞罗那 1-0 曼城），这一阶段的持续前场压迫直接左右了比赛节奏。",
+          "对手的反扑高峰则集中在第 19 至 25 分钟（反扑峰值 -9.5），先后制造了 22' Erling Haaland（曼城）射门，被 Joan García 在球门上沿扑出，Elliot Anderson传中助攻；22' 曼城获得角球，Joan García 将球碰出底线，考验了巴萨中后场的回防站位与禁区保护能力。",
+          "在进攻方式与球权分配维度，巴萨完成 0 次成功传中（对手 2 次），成功长传转移 18 次（对手 26 次），双方犯规比 14 比 18，越位次数 2 比 2，体现出两队在边路推进与防线前提上的不同策略。"
+        ],
+        "player_deep_paragraphs": [
+          "巴塞罗那前场重点球员表现方面：Raphinha（评分 8.4）全场贡献 7 脚射门、2 次射正、攻入 1 球；Fermín López（评分 8.0）全场贡献 2 脚射门、1 次射正、攻入 1 球；Dani Olmo（评分 7.4）全场贡献 1 脚射门、送出 1 次助攻；Karim Adeyemi（评分 6.9）全场贡献 3 脚射门、1 次射正。",
+          "轮换阵容方面，巴萨共启用 4 名替补：Gabriel Jesus（替补，6.3分）、Gavi（替补，6.3分）、Alejandro Balde（替补，6.3分）、Marc Bernal（替补，6.3分）。替补席在下半场较好地维持了球队体能与控球强度。",
+          "对手曼城阵中最具存在感的球员包括：Gianluigi Donnarumma（门将，做出 4 次扑救）、Erling Haaland（前锋，打入 1 球）。"
+        ],
+        "postmatch": "全取三分后，巴塞罗那在欧洲冠军联赛积 15 分（净胜球 +12），继续稳居第 1 位，延续了良好的抢分势头。",
+        "lead": "北京时间 2026-12-09 04:00，欧洲冠军联赛迎来焦点交锋，巴塞罗那主场坐镇 Spotify Camp Nou · Barcelona 迎战曼城。双方半场战成 1-0，全场比赛结束后比分定格在 巴塞罗那 2-1 曼城。 本场进球分布方面，巴塞罗那方面由 Fermín López、Raphinha 建功，曼城 则由 Erling Haaland 破门。",
+        "first_half": "开场后双方很快进入比赛节奏。第 34' 分钟，场上僵局被打破：Fermín López 头球破门。 据逐分钟进攻统计，前 45 分钟巴萨制造了 10 次攻门尝试，曼城 则有 2 次射门回应；门将表现同样抢眼，例如第 5' 分钟的扑救（Anthony Gordon（巴塞罗那）在禁区左侧右脚射门，被 Gianluigi Donnarumma 在球门中路扑出，Raphinha助攻）；身体对抗方面，上半场出现牌面判罚：16' Elliot Anderson 领到黄牌、30' Enzo Fernández 领到黄牌。半场哨响时，场上比分为 巴塞罗那 1-0 曼城。",
+        "second_half": "易边再战，比赛悬念与节奏在下半场进一步升级：73' Erling Haaland 头球破门；78' Raphinha 破门得分（Dani Olmo 助攻）。 巴萨教练组先后完成 4 次换人调整，具体为：70' Marc Bernal 替补登场，换下 Anthony Gordon；84' Gabriel Jesus 替补登场，换下 Karim Adeyemi；84' Alejandro Balde 替补登场，换下 Fermín López；89' Gavi 替补登场，换下 Dani Olmo；对手曼城也派出 4 名替补寻找变招（包括 50' Nico O'Reilly 替补登场，换下 Elliot Anderson；66' Rayan Cherki 替补登场，换下 Enzo Fernández；66' Rico Lewis 替补登场，换下 Matheus Nunes）；末段门前仍有惊险扑救（88' Rayan Cherki（曼城）在禁区外左脚射门，被 Joan García 在右下角扑出，Erling Haaland助攻）。"
+      }
+    },
     {
       "id": "401882783",
       "schema_version": 4,
