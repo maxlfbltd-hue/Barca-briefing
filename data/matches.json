@@ -1,7 +1,3783 @@
 {
-  "updated_at": "2026-12-12 15:28",
+  "updated_at": "2026-12-13 07:50",
   "upcoming": [],
   "matches": [
+    {
+      "id": "401882770",
+      "schema_version": 4,
+      "date_utc": "2026-12-12T17:30Z",
+      "date_beijing": "2026-12-13 01:30",
+      "competition": "Spanish LALIGA",
+      "competition_cn": "西班牙足球甲级联赛",
+      "venue": "La Rosaleda · Malaga",
+      "attendance": 29554,
+      "status": "终场",
+      "home": {
+        "id": "99",
+        "name": "Málaga",
+        "cn_name": "马拉加",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+        "score": 0,
+        "shootout_score": null,
+        "is_barca": false
+      },
+      "away": {
+        "id": "83",
+        "name": "Barcelona",
+        "cn_name": "巴塞罗那",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+        "score": 6,
+        "shootout_score": null,
+        "is_barca": true
+      },
+      "barca_result": "win",
+      "key_events": [
+        {
+          "minute": "15'",
+          "base_min": 15,
+          "added_min": 0,
+          "pos": 15,
+          "half": 1,
+          "kind": "goal",
+          "label": "破门得分",
+          "team": "巴塞罗那",
+          "is_home": false,
+          "is_away": true,
+          "is_barca": true,
+          "players": [
+            "Fermín López",
+            "Raphinha"
+          ],
+          "desc": "Fermín López 破门得分（Raphinha 助攻）",
+          "video_id": "50761651"
+        },
+        {
+          "minute": "33'",
+          "base_min": 33,
+          "added_min": 0,
+          "pos": 33,
+          "half": 1,
+          "kind": "goal",
+          "label": "头球破门",
+          "team": "巴塞罗那",
+          "is_home": false,
+          "is_away": true,
+          "is_barca": true,
+          "players": [
+            "Fermín López",
+            "Gerard Martín"
+          ],
+          "desc": "Fermín López 头球破门（Gerard Martín 助攻）",
+          "video_id": "50761796"
+        },
+        {
+          "minute": "45'",
+          "base_min": 45,
+          "added_min": 0,
+          "pos": 45,
+          "half": 1,
+          "kind": "yellow",
+          "label": "黄牌",
+          "team": "马拉加",
+          "is_home": true,
+          "is_away": false,
+          "is_barca": false,
+          "players": [
+            "Rafa Rodríguez"
+          ],
+          "desc": "Rafa Rodríguez 领到黄牌",
+          "video_id": ""
+        },
+        {
+          "minute": "45'+2'",
+          "base_min": 45,
+          "added_min": 2,
+          "pos": 47,
+          "half": 1,
+          "kind": "yellow",
+          "label": "黄牌",
+          "team": "马拉加",
+          "is_home": true,
+          "is_away": false,
+          "is_barca": false,
+          "players": [
+            "Alfonso Herrero"
+          ],
+          "desc": "Alfonso Herrero 领到黄牌",
+          "video_id": ""
+        },
+        {
+          "minute": "45'+4'",
+          "base_min": 45,
+          "added_min": 4,
+          "pos": 49,
+          "half": 1,
+          "kind": "goal",
+          "label": "点球破门",
+          "team": "巴塞罗那",
+          "is_home": false,
+          "is_away": true,
+          "is_barca": true,
+          "players": [
+            "Raphinha"
+          ],
+          "desc": "Raphinha 点球破门",
+          "video_id": "50761941"
+        },
+        {
+          "minute": "45'",
+          "base_min": 45,
+          "added_min": 0,
+          "pos": 50,
+          "half": 2,
+          "kind": "sub",
+          "label": "换人",
+          "team": "巴塞罗那",
+          "is_home": false,
+          "is_away": true,
+          "is_barca": true,
+          "players": [
+            "Marc Bernal",
+            "Rodri"
+          ],
+          "desc": "Marc Bernal 替补登场，换下 Rodri",
+          "video_id": ""
+        },
+        {
+          "minute": "45'",
+          "base_min": 45,
+          "added_min": 0,
+          "pos": 50,
+          "half": 2,
+          "kind": "sub",
+          "label": "换人",
+          "team": "马拉加",
+          "is_home": true,
+          "is_away": false,
+          "is_barca": false,
+          "players": [
+            "Joaquín Muñoz",
+            "Daniel Lorenzo"
+          ],
+          "desc": "Joaquín Muñoz 替补登场，换下 Daniel Lorenzo",
+          "video_id": ""
+        },
+        {
+          "minute": "55'",
+          "base_min": 55,
+          "added_min": 0,
+          "pos": 60,
+          "half": 2,
+          "kind": "sub",
+          "label": "换人",
+          "team": "马拉加",
+          "is_home": true,
+          "is_away": false,
+          "is_barca": false,
+          "players": [
+            "David Larrubia",
+            "Juan Cruz"
+          ],
+          "desc": "David Larrubia 替补登场，换下 Juan Cruz",
+          "video_id": ""
+        },
+        {
+          "minute": "55'",
+          "base_min": 55,
+          "added_min": 0,
+          "pos": 60,
+          "half": 2,
+          "kind": "sub",
+          "label": "换人",
+          "team": "马拉加",
+          "is_home": true,
+          "is_away": false,
+          "is_barca": false,
+          "players": [
+            "Jens Cajuste",
+            "Rafa Rodríguez"
+          ],
+          "desc": "Jens Cajuste 替补登场，换下 Rafa Rodríguez",
+          "video_id": ""
+        },
+        {
+          "minute": "57'",
+          "base_min": 57,
+          "added_min": 0,
+          "pos": 62,
+          "half": 2,
+          "kind": "yellow",
+          "label": "黄牌",
+          "team": "马拉加",
+          "is_home": true,
+          "is_away": false,
+          "is_barca": false,
+          "players": [
+            "Carlos Puga"
+          ],
+          "desc": "Carlos Puga 领到黄牌",
+          "video_id": ""
+        },
+        {
+          "minute": "58'",
+          "base_min": 58,
+          "added_min": 0,
+          "pos": 63,
+          "half": 2,
+          "kind": "sub",
+          "label": "换人",
+          "team": "巴塞罗那",
+          "is_home": false,
+          "is_away": true,
+          "is_barca": true,
+          "players": [
+            "João Cancelo",
+            "Fermín López"
+          ],
+          "desc": "João Cancelo 替补登场，换下 Fermín López",
+          "video_id": ""
+        },
+        {
+          "minute": "58'",
+          "base_min": 58,
+          "added_min": 0,
+          "pos": 63,
+          "half": 2,
+          "kind": "sub",
+          "label": "换人",
+          "team": "巴塞罗那",
+          "is_home": false,
+          "is_away": true,
+          "is_barca": true,
+          "players": [
+            "Gabriel Jesus",
+            "Anthony Gordon"
+          ],
+          "desc": "Gabriel Jesus 替补登场，换下 Anthony Gordon",
+          "video_id": ""
+        },
+        {
+          "minute": "58'",
+          "base_min": 58,
+          "added_min": 0,
+          "pos": 63,
+          "half": 2,
+          "kind": "sub",
+          "label": "换人",
+          "team": "巴塞罗那",
+          "is_home": false,
+          "is_away": true,
+          "is_barca": true,
+          "players": [
+            "Alejandro Balde",
+            "Eric García"
+          ],
+          "desc": "Alejandro Balde 替补登场，换下 Eric García",
+          "video_id": ""
+        },
+        {
+          "minute": "72'",
+          "base_min": 72,
+          "added_min": 0,
+          "pos": 77,
+          "half": 2,
+          "kind": "sub",
+          "label": "换人",
+          "team": "马拉加",
+          "is_home": true,
+          "is_away": false,
+          "is_barca": false,
+          "players": [
+            "Eneko Jauregui",
+            "Adrián Niño"
+          ],
+          "desc": "Eneko Jauregui 替补登场，换下 Adrián Niño",
+          "video_id": ""
+        },
+        {
+          "minute": "74'",
+          "base_min": 74,
+          "added_min": 0,
+          "pos": 79,
+          "half": 2,
+          "kind": "sub",
+          "label": "换人",
+          "team": "巴塞罗那",
+          "is_home": false,
+          "is_away": true,
+          "is_barca": true,
+          "players": [
+            "Gavi",
+            "Raphinha"
+          ],
+          "desc": "Gavi 替补登场，换下 Raphinha",
+          "video_id": ""
+        },
+        {
+          "minute": "76'",
+          "base_min": 76,
+          "added_min": 0,
+          "pos": 81,
+          "half": 2,
+          "kind": "goal",
+          "label": "破门得分",
+          "team": "巴塞罗那",
+          "is_home": false,
+          "is_away": true,
+          "is_barca": true,
+          "players": [
+            "Gabriel Jesus",
+            "João Cancelo"
+          ],
+          "desc": "Gabriel Jesus 破门得分（João Cancelo 助攻）",
+          "video_id": "50762269"
+        },
+        {
+          "minute": "79'",
+          "base_min": 79,
+          "added_min": 0,
+          "pos": 84,
+          "half": 2,
+          "kind": "sub",
+          "label": "换人",
+          "team": "马拉加",
+          "is_home": true,
+          "is_away": false,
+          "is_barca": false,
+          "players": [
+            "Izan Merino",
+            "Pablo Martínez"
+          ],
+          "desc": "Izan Merino 替补登场，换下 Pablo Martínez",
+          "video_id": ""
+        },
+        {
+          "minute": "80'",
+          "base_min": 80,
+          "added_min": 0,
+          "pos": 85,
+          "half": 2,
+          "kind": "goal",
+          "label": "破门得分",
+          "team": "巴塞罗那",
+          "is_home": false,
+          "is_away": true,
+          "is_barca": true,
+          "players": [
+            "Gabriel Jesus",
+            "Karim Adeyemi"
+          ],
+          "desc": "Gabriel Jesus 破门得分（Karim Adeyemi 助攻）",
+          "video_id": "50762314"
+        },
+        {
+          "minute": "82'",
+          "base_min": 82,
+          "added_min": 0,
+          "pos": 87,
+          "half": 2,
+          "kind": "yellow",
+          "label": "黄牌",
+          "team": "马拉加",
+          "is_home": true,
+          "is_away": false,
+          "is_barca": false,
+          "players": [
+            "Joaquín Muñoz"
+          ],
+          "desc": "Joaquín Muñoz 领到黄牌",
+          "video_id": ""
+        },
+        {
+          "minute": "85'",
+          "base_min": 85,
+          "added_min": 0,
+          "pos": 90,
+          "half": 2,
+          "kind": "goal",
+          "label": "破门得分",
+          "team": "巴塞罗那",
+          "is_home": false,
+          "is_away": true,
+          "is_barca": true,
+          "players": [
+            "Karim Adeyemi",
+            "Alejandro Balde"
+          ],
+          "desc": "Karim Adeyemi 破门得分（Alejandro Balde 助攻）",
+          "video_id": "50762339"
+        }
+      ],
+      "videos": [
+        {
+          "id": "50762478",
+          "title": "Málaga vs. Barcelona - Game Highlights",
+          "duration": 73,
+          "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1212/2466090d-c240-4755-81c8-6480fdb03f62/2466090d-c240-4755-81c8-6480fdb03f62.jpg",
+          "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1212/2466090d-c240-4755-81c8-6480fdb03f62/2466090d-c240-4755-81c8-6480fdb03f62.mp4",
+          "web": "https://www.espn.com/video/clip/_/id/50762478/malaga-vs-barcelona-game-highlights",
+          "kind": "highlights",
+          "pos": null,
+          "minute": "",
+          "label": "全场集锦"
+        },
+        {
+          "id": "50761651",
+          "title": "Fermín López finds the back of the net for Barcelona",
+          "duration": 52,
+          "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1212/2a636a0c-9c38-4b7a-841f-8975ec18f57b/2a636a0c-9c38-4b7a-841f-8975ec18f57b.jpg",
+          "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1212/2a636a0c-9c38-4b7a-841f-8975ec18f57b/2a636a0c-9c38-4b7a-841f-8975ec18f57b.mp4",
+          "web": "https://www.espn.com/video/clip/_/id/50761651/fermin-lopez-finds-back-net-barcelona",
+          "kind": "goal",
+          "pos": 15,
+          "minute": "15'",
+          "label": "15' Fermín López 进球"
+        },
+        {
+          "id": "50761796",
+          "title": "Fermín López slots in the goal for Barcelona",
+          "duration": 57,
+          "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1212/747fb6f8-7991-424e-b6a0-ee1b5c32e95e/747fb6f8-7991-424e-b6a0-ee1b5c32e95e.jpg",
+          "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1212/747fb6f8-7991-424e-b6a0-ee1b5c32e95e/747fb6f8-7991-424e-b6a0-ee1b5c32e95e.mp4",
+          "web": "https://www.espn.com/video/clip/_/id/50761796/fermin-lopez-slots-goal-barcelona",
+          "kind": "goal",
+          "pos": 33,
+          "minute": "33'",
+          "label": "33' Fermín López 进球"
+        },
+        {
+          "id": "50761941",
+          "title": "Raphinha scores from the spot",
+          "duration": 45,
+          "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1212/41afbcef-a9bc-43d2-97a6-ae6b42fb2928/41afbcef-a9bc-43d2-97a6-ae6b42fb2928.jpg",
+          "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1212/41afbcef-a9bc-43d2-97a6-ae6b42fb2928/41afbcef-a9bc-43d2-97a6-ae6b42fb2928.mp4",
+          "web": "https://www.espn.com/video/clip/_/id/50761941/raphinha-scores-spot",
+          "kind": "goal",
+          "pos": 49,
+          "minute": "45'+4'",
+          "label": "45'+4' Raphinha 进球"
+        },
+        {
+          "id": "50762269",
+          "title": "Gabriel Jesus gets on the scoresheet for Barcelona",
+          "duration": 61,
+          "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1212/c2c0604c-4d96-4496-9c92-fc1cef3c16eb/c2c0604c-4d96-4496-9c92-fc1cef3c16eb.jpg",
+          "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1212/c2c0604c-4d96-4496-9c92-fc1cef3c16eb/c2c0604c-4d96-4496-9c92-fc1cef3c16eb.mp4",
+          "web": "https://www.espn.com/video/clip/_/id/50762269/gabriel-jesus-gets-scoresheet-barcelona",
+          "kind": "goal",
+          "pos": 81,
+          "minute": "76'",
+          "label": "76' Gabriel Jesus 进球"
+        },
+        {
+          "id": "50762314",
+          "title": "Gabriel Jesus finds the back of the net for Barcelona",
+          "duration": 48,
+          "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1212/32506342-40eb-4d5d-a93d-a76d5fc7ae73/32506342-40eb-4d5d-a93d-a76d5fc7ae73.jpg",
+          "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1212/32506342-40eb-4d5d-a93d-a76d5fc7ae73/32506342-40eb-4d5d-a93d-a76d5fc7ae73.mp4",
+          "web": "https://www.espn.com/video/clip/_/id/50762314/gabriel-jesus-finds-back-net-barcelona",
+          "kind": "goal",
+          "pos": 85,
+          "minute": "80'",
+          "label": "80' Gabriel Jesus 进球"
+        },
+        {
+          "id": "50762339",
+          "title": "Karim Adeyemi scores goal for Barcelona",
+          "duration": 54,
+          "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1212/172c5c00-e00f-45c0-8fd2-a7abb79bfd82/172c5c00-e00f-45c0-8fd2-a7abb79bfd82.jpg",
+          "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1212/172c5c00-e00f-45c0-8fd2-a7abb79bfd82/172c5c00-e00f-45c0-8fd2-a7abb79bfd82.mp4",
+          "web": "https://www.espn.com/video/clip/_/id/50762339/karim-adeyemi-scores-goal-barcelona",
+          "kind": "goal",
+          "pos": 90,
+          "minute": "85'",
+          "label": "85' Karim Adeyemi 进球"
+        },
+        {
+          "id": "50762618",
+          "title": "Moreno: 6-0 win a training session for 'scary' Barcelona",
+          "duration": 70,
+          "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1212/dm_261212_Moreno_6_0_win_a_training_session_for_scary_Barcelona/dm_261212_Moreno_6_0_win_a_training_session_for_scary_Barcelona.jpg",
+          "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1212/dm_261212_Moreno_6_0_win_a_training_session_for_scary_Barcelona/dm_261212_Moreno_6_0_win_a_training_session_for_scary_Barcelona.mp4",
+          "web": "https://www.espn.com/video/clip/_/id/50762618/6-0-win-training-session-scary-barcelona",
+          "kind": "other",
+          "pos": null,
+          "minute": "",
+          "label": "赛后视频"
+        }
+      ],
+      "commentary": [
+        {
+          "pos": 0,
+          "minute": "",
+          "period": 1,
+          "side": "",
+          "kind": "info",
+          "play_id": "",
+          "players": [],
+          "cn": "双方首发名单公布，球员正在热身。",
+          "en": "Lineups are announced and players are warming up."
+        },
+        {
+          "pos": 0,
+          "minute": "",
+          "period": 1,
+          "side": "",
+          "kind": "info",
+          "play_id": "",
+          "players": [],
+          "cn": "上半场比赛开始。",
+          "en": "First Half begins."
+        },
+        {
+          "pos": 2,
+          "minute": "2'",
+          "period": 1,
+          "side": "away",
+          "kind": "shot_off",
+          "play_id": "56383786",
+          "players": [
+            "Anthony Gordon",
+            "Jules Koundé"
+          ],
+          "cn": "Anthony Gordon（巴塞罗那）在禁区中路右脚射门，稍稍高出横梁，Jules Koundé传中助攻。",
+          "en": "Attempt missed. Anthony Gordon (Barcelona) right footed shot from the centre of the box is just a bit too high. Assisted by Jules Koundé with a cross."
+        },
+        {
+          "pos": 3,
+          "minute": "3'",
+          "period": 1,
+          "side": "home",
+          "kind": "shot_blocked",
+          "play_id": "56383956",
+          "players": [
+            "Chupete",
+            "Juan Cruz"
+          ],
+          "cn": "Chupe（马拉加）在禁区中路右脚射门，被防守球员封堵，Juan Cruz助攻。",
+          "en": "Attempt blocked. Chupe (Malaga) right footed shot from the centre of the box is blocked. Assisted by Juan Cruz."
+        },
+        {
+          "pos": 5,
+          "minute": "5'",
+          "period": 1,
+          "side": "away",
+          "kind": "shot_blocked",
+          "play_id": "56384120",
+          "players": [
+            "Dani Olmo",
+            "Anthony Gordon"
+          ],
+          "cn": "Dani Olmo（巴塞罗那）在禁区中路左脚射门，被防守球员封堵，Anthony Gordon传中助攻。",
+          "en": "Attempt blocked. Dani Olmo (Barcelona) left footed shot from the centre of the box is blocked. Assisted by Anthony Gordon with a cross."
+        },
+        {
+          "pos": 6,
+          "minute": "6'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56384238",
+          "players": [
+            "Daniel Lorenzo",
+            "Jules Koundé"
+          ],
+          "cn": "Dani Lorenzo（马拉加）犯规。",
+          "en": "Foul by Dani Lorenzo (Malaga)."
+        },
+        {
+          "pos": 6,
+          "minute": "6'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56384238",
+          "players": [
+            "Daniel Lorenzo",
+            "Jules Koundé"
+          ],
+          "cn": "Jules Koundé（巴塞罗那）在右路制造任意球。",
+          "en": "Jules Koundé (Barcelona) wins a free kick on the right wing."
+        },
+        {
+          "pos": 7,
+          "minute": "7'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56384282",
+          "players": [
+            "Pablo Martínez",
+            "Fermín López"
+          ],
+          "cn": "Pablo Martínez（马拉加）犯规。",
+          "en": "Foul by Pablo Martínez (Malaga)."
+        },
+        {
+          "pos": 7,
+          "minute": "7'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56384282",
+          "players": [
+            "Pablo Martínez",
+            "Fermín López"
+          ],
+          "cn": "Fermín López（巴塞罗那）在后场制造任意球。",
+          "en": "Fermín López (Barcelona) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 11,
+          "minute": "11'",
+          "period": 1,
+          "side": "home",
+          "kind": "shot_off",
+          "play_id": "56384498",
+          "players": [
+            "Rafa Rodríguez",
+            "Juan Cruz"
+          ],
+          "cn": "Rafa Rodríguez（马拉加）在禁区外右脚射门，高出横梁，Juan Cruz助攻。",
+          "en": "Attempt missed. Rafa Rodríguez (Malaga) right footed shot from outside the box is too high. Assisted by Juan Cruz."
+        },
+        {
+          "pos": 13,
+          "minute": "13'",
+          "period": 1,
+          "side": "away",
+          "kind": "shot_off",
+          "play_id": "56384796",
+          "players": [
+            "Fermín López",
+            "Karim Adeyemi"
+          ],
+          "cn": "Fermín López（巴塞罗那）在禁区中路右脚射门，偏出右侧门柱，Karim Adeyemi助攻。",
+          "en": "Attempt missed. Fermín López (Barcelona) right footed shot from the centre of the box misses to the right. Assisted by Karim Adeyemi."
+        },
+        {
+          "pos": 15,
+          "minute": "15'",
+          "period": 1,
+          "side": "away",
+          "kind": "shot_off",
+          "play_id": "56385071",
+          "players": [
+            "Raphinha",
+            "Gerard Martín"
+          ],
+          "cn": "Raphinha（巴塞罗那）在禁区中路头球攻门，偏出右侧门柱，Gerard Martín传中助攻。",
+          "en": "Attempt missed. Raphinha (Barcelona) header from the centre of the box misses to the right. Assisted by Gerard Martín with a cross."
+        },
+        {
+          "pos": 15,
+          "minute": "15'",
+          "period": 1,
+          "side": "away",
+          "kind": "goal",
+          "play_id": "56385073",
+          "players": [
+            "Fermín López",
+            "Raphinha"
+          ],
+          "cn": "进球！Fermín López（巴塞罗那）在禁区中路右脚射门破门，皮球钻入球门上部中路，Raphinha助攻。比分变为 马拉加 0-1 巴塞罗那。",
+          "en": "Goal! Malaga 0, Barcelona 1. Fermín López (Barcelona) right footed shot from the centre of the box to the high centre of the goal. Assisted by Raphinha."
+        },
+        {
+          "pos": 18,
+          "minute": "18'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56385236",
+          "players": [
+            "Dani Olmo",
+            "Chupete"
+          ],
+          "cn": "Chupe（马拉加）在前场制造任意球。",
+          "en": "Chupe (Malaga) wins a free kick in the attacking half."
+        },
+        {
+          "pos": 18,
+          "minute": "18'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56385236",
+          "players": [
+            "Dani Olmo",
+            "Chupete"
+          ],
+          "cn": "Dani Olmo（巴塞罗那）犯规。",
+          "en": "Foul by Dani Olmo (Barcelona)."
+        },
+        {
+          "pos": 19,
+          "minute": "19'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56385391",
+          "players": [
+            "Rafa Rodríguez",
+            "Dani Olmo"
+          ],
+          "cn": "Rafa Rodríguez（马拉加）犯规。",
+          "en": "Foul by Rafa Rodríguez (Malaga)."
+        },
+        {
+          "pos": 19,
+          "minute": "19'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56385391",
+          "players": [
+            "Rafa Rodríguez",
+            "Dani Olmo"
+          ],
+          "cn": "Dani Olmo（巴塞罗那）在后场制造任意球。",
+          "en": "Dani Olmo (Barcelona) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 20,
+          "minute": "20'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56385448",
+          "players": [
+            "Óscar González",
+            "Karim Adeyemi"
+          ],
+          "cn": "Óscar González（马拉加）犯规。",
+          "en": "Foul by Óscar González (Malaga)."
+        },
+        {
+          "pos": 20,
+          "minute": "20'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56385448",
+          "players": [
+            "Óscar González",
+            "Karim Adeyemi"
+          ],
+          "cn": "Karim Adeyemi（巴塞罗那）在右路制造任意球。",
+          "en": "Karim Adeyemi (Barcelona) wins a free kick on the right wing."
+        },
+        {
+          "pos": 22,
+          "minute": "22'",
+          "period": 1,
+          "side": "away",
+          "kind": "offside",
+          "play_id": "56385621",
+          "players": [
+            "Gerard Martín"
+          ],
+          "cn": "巴塞罗那的 Anthony Gordon 越位。",
+          "en": "Offside, Barcelona. Anthony Gordon is caught offside."
+        },
+        {
+          "pos": 23,
+          "minute": "23'",
+          "period": 1,
+          "side": "away",
+          "kind": "shot_on",
+          "play_id": "56385638",
+          "players": [
+            "Dani Olmo",
+            "Karim Adeyemi"
+          ],
+          "cn": "Dani Olmo（巴塞罗那）在禁区外右脚射门，被 Alfonso Herrero 在左下角扑出，Karim Adeyemi助攻。",
+          "en": "Attempt saved. Dani Olmo (Barcelona) right footed shot from outside the box is saved in the bottom left corner by Alfonso Herrero (Malaga). Assisted by Karim Adeyemi."
+        },
+        {
+          "pos": 23,
+          "minute": "23'",
+          "period": 1,
+          "side": "away",
+          "kind": "corner",
+          "play_id": "56385640",
+          "players": [],
+          "cn": "巴塞罗那获得角球，Alfonso Herrero 将球碰出底线。",
+          "en": "Corner, Barcelona. Conceded by Alfonso Herrero."
+        },
+        {
+          "pos": 24,
+          "minute": "24'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56385717",
+          "players": [
+            "Rafa Rodríguez",
+            "Dani Olmo"
+          ],
+          "cn": "Rafa Rodríguez（马拉加）犯规。",
+          "en": "Foul by Rafa Rodríguez (Malaga)."
+        },
+        {
+          "pos": 24,
+          "minute": "24'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56385717",
+          "players": [
+            "Rafa Rodríguez",
+            "Dani Olmo"
+          ],
+          "cn": "Dani Olmo（巴塞罗那）在前场制造任意球。",
+          "en": "Dani Olmo (Barcelona) wins a free kick in the attacking half."
+        },
+        {
+          "pos": 25,
+          "minute": "25'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56385745",
+          "players": [
+            "Anthony Gordon",
+            "Carlos Puga"
+          ],
+          "cn": "Carlos Puga（马拉加）在后场制造任意球。",
+          "en": "Carlos Puga (Malaga) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 25,
+          "minute": "25'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56385745",
+          "players": [
+            "Anthony Gordon",
+            "Carlos Puga"
+          ],
+          "cn": "Anthony Gordon（巴塞罗那）犯规。",
+          "en": "Foul by Anthony Gordon (Barcelona)."
+        },
+        {
+          "pos": 26,
+          "minute": "26'",
+          "period": 1,
+          "side": "away",
+          "kind": "shot_on",
+          "play_id": "56385911",
+          "players": [
+            "Anthony Gordon",
+            "Gerard Martín"
+          ],
+          "cn": "Anthony Gordon（巴塞罗那）在禁区外右脚射门，被 Alfonso Herrero 在右下角扑出，Gerard Martín助攻。",
+          "en": "Attempt saved. Anthony Gordon (Barcelona) right footed shot from outside the box is saved in the bottom right corner by Alfonso Herrero (Malaga). Assisted by Gerard Martín."
+        },
+        {
+          "pos": 26,
+          "minute": "26'",
+          "period": 1,
+          "side": "away",
+          "kind": "corner",
+          "play_id": "56385913",
+          "players": [],
+          "cn": "巴塞罗那获得角球，Alfonso Herrero 将球碰出底线。",
+          "en": "Corner, Barcelona. Conceded by Alfonso Herrero."
+        },
+        {
+          "pos": 29,
+          "minute": "29'",
+          "period": 1,
+          "side": "away",
+          "kind": "shot_on",
+          "play_id": "56386174",
+          "players": [
+            "Jules Koundé"
+          ],
+          "cn": "Jules Koundé（巴塞罗那）在禁区中路头球攻门，被 Alfonso Herrero 在左下角扑出。",
+          "en": "Attempt saved. Jules Koundé (Barcelona) header from the centre of the box is saved in the bottom left corner by Alfonso Herrero (Malaga)."
+        },
+        {
+          "pos": 29,
+          "minute": "29'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56386221",
+          "players": [
+            "Fermín López",
+            "Carlos Puga"
+          ],
+          "cn": "Carlos Puga（马拉加）在后场制造任意球。",
+          "en": "Carlos Puga (Malaga) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 29,
+          "minute": "29'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56386221",
+          "players": [
+            "Fermín López",
+            "Carlos Puga"
+          ],
+          "cn": "Fermín López（巴塞罗那）犯规。",
+          "en": "Foul by Fermín López (Barcelona)."
+        },
+        {
+          "pos": 31,
+          "minute": "31'",
+          "period": 1,
+          "side": "home",
+          "kind": "offside",
+          "play_id": "56386378",
+          "players": [
+            "Juan Cruz"
+          ],
+          "cn": "马拉加的 Adrián Niño 越位。",
+          "en": "Offside, Malaga. Adrián Niño is caught offside."
+        },
+        {
+          "pos": 32,
+          "minute": "32'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56386559",
+          "players": [
+            "Juan Cruz",
+            "Gerard Martín"
+          ],
+          "cn": "Juan Cruz（马拉加）犯规。",
+          "en": "Foul by Juan Cruz (Malaga)."
+        },
+        {
+          "pos": 32,
+          "minute": "32'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56386559",
+          "players": [
+            "Juan Cruz",
+            "Gerard Martín"
+          ],
+          "cn": "Gerard Martín（巴塞罗那）在后场制造任意球。",
+          "en": "Gerard Martín (Barcelona) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 33,
+          "minute": "33'",
+          "period": 1,
+          "side": "away",
+          "kind": "goal",
+          "play_id": "56386591",
+          "players": [
+            "Fermín López",
+            "Gerard Martín"
+          ],
+          "cn": "进球！Fermín López（巴塞罗那）在近距离头球攻门破门，皮球钻入球门左下角，Gerard Martín头球摆渡助攻。比分变为 马拉加 0-2 巴塞罗那。",
+          "en": "Goal! Malaga 0, Barcelona 2. Fermín López (Barcelona) header from very close range to the bottom left corner. Assisted by Gerard Martín with a headed pass."
+        },
+        {
+          "pos": 36,
+          "minute": "36'",
+          "period": 1,
+          "side": "home",
+          "kind": "corner",
+          "play_id": "56386851",
+          "players": [],
+          "cn": "马拉加获得角球，Pau Cubarsí 将球碰出底线。",
+          "en": "Corner, Malaga. Conceded by Pau Cubarsí."
+        },
+        {
+          "pos": 40,
+          "minute": "40'",
+          "period": 1,
+          "side": "home",
+          "kind": "offside",
+          "play_id": "56387332",
+          "players": [
+            "Daniel Lorenzo"
+          ],
+          "cn": "马拉加的 Adrián Niño 越位。",
+          "en": "Offside, Malaga. Adrián Niño is caught offside."
+        },
+        {
+          "pos": 41,
+          "minute": "41'",
+          "period": 1,
+          "side": "home",
+          "kind": "shot_on",
+          "play_id": "56387403",
+          "players": [
+            "Daniel Lorenzo",
+            "Adrián Niño"
+          ],
+          "cn": "Dani Lorenzo（马拉加）在禁区左侧右脚射门，被 Joan García 在球门中路扑出，Adrián Niño助攻。",
+          "en": "Attempt saved. Dani Lorenzo (Malaga) right footed shot from the left side of the box is saved in the centre of the goal by Joan García (Barcelona). Assisted by Adrián Niño."
+        },
+        {
+          "pos": 43,
+          "minute": "43'",
+          "period": 1,
+          "side": "away",
+          "kind": "shot_blocked",
+          "play_id": "56387747",
+          "players": [
+            "Dani Olmo",
+            "Gerard Martín"
+          ],
+          "cn": "Dani Olmo（巴塞罗那）在禁区外右脚射门，被防守球员封堵，Gerard Martín助攻。",
+          "en": "Attempt blocked. Dani Olmo (Barcelona) right footed shot from outside the box is blocked. Assisted by Gerard Martín."
+        },
+        {
+          "pos": 45,
+          "minute": "45'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56387853",
+          "players": [
+            "Rafa Rodríguez",
+            "Raphinha"
+          ],
+          "cn": "Rafa Rodríguez（马拉加）犯规。",
+          "en": "Foul by Rafa Rodríguez (Malaga)."
+        },
+        {
+          "pos": 45,
+          "minute": "45'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56387853",
+          "players": [
+            "Rafa Rodríguez",
+            "Raphinha"
+          ],
+          "cn": "Raphinha（巴塞罗那）在前场制造任意球。",
+          "en": "Raphinha (Barcelona) wins a free kick in the attacking half."
+        },
+        {
+          "pos": 45,
+          "minute": "45'",
+          "period": 1,
+          "side": "home",
+          "kind": "yellow",
+          "play_id": "56387854",
+          "players": [
+            "Rafa Rodríguez"
+          ],
+          "cn": "Rafa Rodríguez（马拉加）吃到黄牌（恶意犯规）。",
+          "en": "Rafa Rodríguez (Malaga) is shown the yellow card for a bad foul."
+        },
+        {
+          "pos": 45,
+          "minute": "45'",
+          "period": 1,
+          "side": "",
+          "kind": "info",
+          "play_id": "",
+          "players": [],
+          "cn": "第四官员示意补时 2 分钟。",
+          "en": "Fourth official has announced 2 minutes of added time."
+        },
+        {
+          "pos": 46,
+          "minute": "45'+1'",
+          "period": 1,
+          "side": "away",
+          "kind": "offside",
+          "play_id": "56387857",
+          "players": [
+            "Dani Olmo"
+          ],
+          "cn": "巴塞罗那的 Raphinha 越位。",
+          "en": "Offside, Barcelona. Raphinha is caught offside."
+        },
+        {
+          "pos": 47,
+          "minute": "45'+2'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56387980",
+          "players": [
+            "Alfonso Herrero",
+            "Karim Adeyemi"
+          ],
+          "cn": "Alfonso Herrero（马拉加）在禁区内犯规，送出点球。",
+          "en": "Penalty conceded by Alfonso Herrero (Malaga) after a foul in the penalty area."
+        },
+        {
+          "pos": 47,
+          "minute": "45'+2'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56387980",
+          "players": [
+            "Alfonso Herrero",
+            "Karim Adeyemi"
+          ],
+          "cn": "Karim Adeyemi 在禁区内被侵犯，巴塞罗那获得点球！",
+          "en": "Penalty Barcelona. Karim Adeyemi draws a foul in the penalty area."
+        },
+        {
+          "pos": 47,
+          "minute": "45'+2'",
+          "period": 1,
+          "side": "home",
+          "kind": "yellow",
+          "play_id": "56388120",
+          "players": [
+            "Alfonso Herrero"
+          ],
+          "cn": "Alfonso Herrero（马拉加）吃到黄牌（恶意犯规）。",
+          "en": "Alfonso Herrero (Malaga) is shown the yellow card for a bad foul."
+        },
+        {
+          "pos": 49,
+          "minute": "45'+4'",
+          "period": 1,
+          "side": "away",
+          "kind": "goal",
+          "play_id": "56388147",
+          "players": [
+            "Raphinha"
+          ],
+          "cn": "进球！Raphinha（巴塞罗那）射门破门，皮球钻入球门左下角。比分变为 马拉加 0-3 巴塞罗那。",
+          "en": "Goal! Malaga 0, Barcelona 3. Raphinha (Barcelona) converts the penalty with a left footed shot to the bottom left corner."
+        },
+        {
+          "pos": 50,
+          "minute": "45'+5'",
+          "period": 1,
+          "side": "",
+          "kind": "info",
+          "play_id": "",
+          "players": [],
+          "cn": "上半场结束，比分 马拉加 0-3 巴塞罗那。",
+          "en": "First Half ends, Malaga 0, Barcelona 3."
+        },
+        {
+          "pos": 50,
+          "minute": "45'",
+          "period": 2,
+          "side": "home",
+          "kind": "sub",
+          "play_id": "56388968",
+          "players": [
+            "Joaquín Muñoz",
+            "Daniel Lorenzo"
+          ],
+          "cn": "马拉加换人：Joaquín Muñoz 替换 Dani Lorenzo。",
+          "en": "Substitution, Malaga. Joaquín Muñoz replaces Dani Lorenzo."
+        },
+        {
+          "pos": 50,
+          "minute": "45'",
+          "period": 2,
+          "side": "away",
+          "kind": "sub",
+          "play_id": "56388936",
+          "players": [
+            "Marc Bernal",
+            "Rodri"
+          ],
+          "cn": "巴塞罗那换人：Marc Bernal 替换 Rodri。",
+          "en": "Substitution, Barcelona. Marc Bernal replaces Rodri."
+        },
+        {
+          "pos": 50,
+          "minute": "45'",
+          "period": 2,
+          "side": "",
+          "kind": "info",
+          "play_id": "",
+          "players": [],
+          "cn": "下半场比赛开始，当前比分 马拉加 0-3 巴塞罗那。",
+          "en": "Second Half begins Malaga 0, Barcelona 3."
+        },
+        {
+          "pos": 51,
+          "minute": "46'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56389097",
+          "players": [
+            "Raphinha",
+            "Ángel Recio"
+          ],
+          "cn": "Ángel Recio（马拉加）在前场制造任意球。",
+          "en": "Ángel Recio (Malaga) wins a free kick in the attacking half."
+        },
+        {
+          "pos": 51,
+          "minute": "46'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56389097",
+          "players": [
+            "Raphinha",
+            "Ángel Recio"
+          ],
+          "cn": "Raphinha（巴塞罗那）犯规。",
+          "en": "Foul by Raphinha (Barcelona)."
+        },
+        {
+          "pos": 52,
+          "minute": "47'",
+          "period": 2,
+          "side": "home",
+          "kind": "offside",
+          "play_id": "56389115",
+          "players": [
+            "Chupete"
+          ],
+          "cn": "马拉加的 Carlos Puga 越位。",
+          "en": "Offside, Malaga. Carlos Puga is caught offside."
+        },
+        {
+          "pos": 53,
+          "minute": "48'",
+          "period": 2,
+          "side": "away",
+          "kind": "corner",
+          "play_id": "56389219",
+          "players": [],
+          "cn": "巴塞罗那获得角球，Juan Cruz 将球碰出底线。",
+          "en": "Corner, Barcelona. Conceded by Juan Cruz."
+        },
+        {
+          "pos": 54,
+          "minute": "49'",
+          "period": 2,
+          "side": "home",
+          "kind": "offside",
+          "play_id": "56389277",
+          "players": [
+            "Rafa Rodríguez"
+          ],
+          "cn": "马拉加的 Chupe 越位。",
+          "en": "Offside, Malaga. Chupe is caught offside."
+        },
+        {
+          "pos": 56,
+          "minute": "51'",
+          "period": 2,
+          "side": "home",
+          "kind": "offside",
+          "play_id": "56389458",
+          "players": [
+            "Rafa Rodríguez"
+          ],
+          "cn": "马拉加的 Joaquín Muñoz 越位。",
+          "en": "Offside, Malaga. Joaquín Muñoz is caught offside."
+        },
+        {
+          "pos": 58,
+          "minute": "53'",
+          "period": 2,
+          "side": "away",
+          "kind": "shot_on",
+          "play_id": "56389552",
+          "players": [
+            "Fermín López",
+            "Marc Bernal"
+          ],
+          "cn": "Fermín López（巴塞罗那）在禁区外右脚射门，被 Alfonso Herrero 在左下角扑出，Marc Bernal助攻。",
+          "en": "Attempt saved. Fermín López (Barcelona) right footed shot from outside the box is saved in the bottom left corner by Alfonso Herrero (Malaga). Assisted by Marc Bernal."
+        },
+        {
+          "pos": 59,
+          "minute": "54'",
+          "period": 2,
+          "side": "away",
+          "kind": "shot_off",
+          "play_id": "56389720",
+          "players": [
+            "Fermín López",
+            "Gerard Martín"
+          ],
+          "cn": "Fermín López（巴塞罗那）在禁区中路左脚射门，稍稍偏右，Gerard Martín助攻。",
+          "en": "Attempt missed. Fermín López (Barcelona) left footed shot from the centre of the box is close, but misses to the right. Assisted by Gerard Martín."
+        },
+        {
+          "pos": 60,
+          "minute": "55'",
+          "period": 2,
+          "side": "home",
+          "kind": "sub",
+          "play_id": "56389723",
+          "players": [
+            "David Larrubia",
+            "Juan Cruz"
+          ],
+          "cn": "马拉加换人：David Larrubia 替换 Juan Cruz。",
+          "en": "Substitution, Malaga. David Larrubia replaces Juan Cruz."
+        },
+        {
+          "pos": 60,
+          "minute": "55'",
+          "period": 2,
+          "side": "home",
+          "kind": "sub",
+          "play_id": "56389849",
+          "players": [
+            "Jens Cajuste",
+            "Rafa Rodríguez"
+          ],
+          "cn": "马拉加换人：Jens Cajuste 替换 Rafa Rodríguez。",
+          "en": "Substitution, Malaga. Jens Cajuste replaces Rafa Rodríguez."
+        },
+        {
+          "pos": 62,
+          "minute": "57'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56389943",
+          "players": [
+            "Carlos Puga",
+            "Anthony Gordon"
+          ],
+          "cn": "Carlos Puga（马拉加）犯规。",
+          "en": "Foul by Carlos Puga (Malaga)."
+        },
+        {
+          "pos": 62,
+          "minute": "57'",
+          "period": 2,
+          "side": "away",
+          "kind": "info",
+          "play_id": "56389884",
+          "players": [
+            "Anthony Gordon"
+          ],
+          "cn": "Anthony Gordon（巴塞罗那）在后场制造任意球。",
+          "en": "Anthony Gordon (Barcelona) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 62,
+          "minute": "57'",
+          "period": 2,
+          "side": "home",
+          "kind": "yellow",
+          "play_id": "56389944",
+          "players": [
+            "Carlos Puga"
+          ],
+          "cn": "Carlos Puga（马拉加）吃到黄牌（恶意犯规）。",
+          "en": "Carlos Puga (Malaga) is shown the yellow card for a bad foul."
+        },
+        {
+          "pos": 63,
+          "minute": "58'",
+          "period": 2,
+          "side": "away",
+          "kind": "sub",
+          "play_id": "56389970",
+          "players": [
+            "João Cancelo",
+            "Fermín López"
+          ],
+          "cn": "巴塞罗那换人：João Cancelo 替换 Fermín López。",
+          "en": "Substitution, Barcelona. João Cancelo replaces Fermín López."
+        },
+        {
+          "pos": 63,
+          "minute": "58'",
+          "period": 2,
+          "side": "away",
+          "kind": "sub",
+          "play_id": "56389971",
+          "players": [
+            "Gabriel Jesus",
+            "Anthony Gordon"
+          ],
+          "cn": "巴塞罗那换人：Gabriel Jesus 替换 Anthony Gordon。",
+          "en": "Substitution, Barcelona. Gabriel Jesus replaces Anthony Gordon."
+        },
+        {
+          "pos": 63,
+          "minute": "58'",
+          "period": 2,
+          "side": "away",
+          "kind": "sub",
+          "play_id": "56390055",
+          "players": [
+            "Alejandro Balde",
+            "Eric García"
+          ],
+          "cn": "巴塞罗那换人：Alejandro Balde 替换 Eric García。",
+          "en": "Substitution, Barcelona. Alejandro Balde replaces Eric García."
+        },
+        {
+          "pos": 67,
+          "minute": "62'",
+          "period": 2,
+          "side": "away",
+          "kind": "corner",
+          "play_id": "56390325",
+          "players": [],
+          "cn": "巴塞罗那获得角球，Juan Berrocal 将球碰出底线。",
+          "en": "Corner, Barcelona. Conceded by Juan Berrocal."
+        },
+        {
+          "pos": 68,
+          "minute": "63'",
+          "period": 2,
+          "side": "home",
+          "kind": "woodwork",
+          "play_id": "56390339",
+          "players": [
+            "Adrián Niño",
+            "Chupete"
+          ],
+          "cn": "Adrián Niño（马拉加）在禁区中路右脚射门击中横梁，Chupe助攻（快速反击配合）。",
+          "en": "Adrián Niño (Malaga) hits the bar with a right footed shot from the centre of the box. Assisted by Chupe following a fast break."
+        },
+        {
+          "pos": 68,
+          "minute": "63'",
+          "period": 2,
+          "side": "home",
+          "kind": "corner",
+          "play_id": "56390342",
+          "players": [],
+          "cn": "马拉加获得角球，Alejandro Balde 将球碰出底线。",
+          "en": "Corner, Malaga. Conceded by Alejandro Balde."
+        },
+        {
+          "pos": 68,
+          "minute": "63'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56390418",
+          "players": [
+            "Adrián Niño",
+            "Alejandro Balde"
+          ],
+          "cn": "Adrián Niño（马拉加）犯规。",
+          "en": "Foul by Adrián Niño (Malaga)."
+        },
+        {
+          "pos": 68,
+          "minute": "63'",
+          "period": 2,
+          "side": "away",
+          "kind": "info",
+          "play_id": "56390345",
+          "players": [
+            "Alejandro Balde"
+          ],
+          "cn": "Alejandro Balde（巴塞罗那）在后场制造任意球。",
+          "en": "Alejandro Balde (Barcelona) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 72,
+          "minute": "67'",
+          "period": 2,
+          "side": "home",
+          "kind": "shot_on",
+          "play_id": "56390548",
+          "players": [
+            "David Larrubia",
+            "Pablo Martínez"
+          ],
+          "cn": "David Larrubia（马拉加）在禁区外左脚射门，被 Joan García 在右下角扑出，Pablo Martínez助攻。",
+          "en": "Attempt saved. David Larrubia (Malaga) left footed shot from outside the box is saved in the bottom right corner by Joan García (Barcelona). Assisted by Pablo Martínez."
+        },
+        {
+          "pos": 74,
+          "minute": "69'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56390754",
+          "players": [
+            "Ángel Recio",
+            "Gabriel Jesus"
+          ],
+          "cn": "Ángel Recio（马拉加）犯规。",
+          "en": "Foul by Ángel Recio (Malaga)."
+        },
+        {
+          "pos": 74,
+          "minute": "69'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56390754",
+          "players": [
+            "Ángel Recio",
+            "Gabriel Jesus"
+          ],
+          "cn": "Gabriel Jesus（巴塞罗那）在后场制造任意球。",
+          "en": "Gabriel Jesus (Barcelona) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 75,
+          "minute": "70'",
+          "period": 2,
+          "side": "away",
+          "kind": "corner",
+          "play_id": "56390774",
+          "players": [],
+          "cn": "巴塞罗那获得角球，Óscar González 将球碰出底线。",
+          "en": "Corner, Barcelona. Conceded by Óscar González."
+        },
+        {
+          "pos": 77,
+          "minute": "72'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56390886",
+          "players": [
+            "Marc Bernal",
+            "Adrián Niño"
+          ],
+          "cn": "Adrián Niño（马拉加）在后场制造任意球。",
+          "en": "Adrián Niño (Malaga) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 77,
+          "minute": "72'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56390886",
+          "players": [
+            "Marc Bernal",
+            "Adrián Niño"
+          ],
+          "cn": "Marc Bernal（巴塞罗那）犯规。",
+          "en": "Foul by Marc Bernal (Barcelona)."
+        },
+        {
+          "pos": 77,
+          "minute": "72'",
+          "period": 2,
+          "side": "home",
+          "kind": "sub",
+          "play_id": "56391006",
+          "players": [
+            "Eneko Jauregui",
+            "Adrián Niño"
+          ],
+          "cn": "马拉加换人：Eneko Jauregi 替换 Adrián Niño。",
+          "en": "Substitution, Malaga. Eneko Jauregi replaces Adrián Niño."
+        },
+        {
+          "pos": 78,
+          "minute": "73'",
+          "period": 2,
+          "side": "away",
+          "kind": "shot_off",
+          "play_id": "56390982",
+          "players": [
+            "Gabriel Jesus",
+            "João Cancelo"
+          ],
+          "cn": "Gabriel Jesus（巴塞罗那）在禁区中路右脚射门，稍稍偏左，João Cancelo助攻（快速反击配合）。",
+          "en": "Attempt missed. Gabriel Jesus (Barcelona) right footed shot from the centre of the box is close, but misses to the left. Assisted by João Cancelo following a fast break."
+        },
+        {
+          "pos": 79,
+          "minute": "74'",
+          "period": 2,
+          "side": "away",
+          "kind": "sub",
+          "play_id": "56391072",
+          "players": [
+            "Gavi",
+            "Raphinha"
+          ],
+          "cn": "巴塞罗那换人：Gavi 替换 Raphinha。",
+          "en": "Substitution, Barcelona. Gavi replaces Raphinha."
+        },
+        {
+          "pos": 79,
+          "minute": "74'",
+          "period": 2,
+          "side": "home",
+          "kind": "offside",
+          "play_id": "56391118",
+          "players": [
+            "Joaquín Muñoz"
+          ],
+          "cn": "马拉加的 Eneko Jauregi 越位。",
+          "en": "Offside, Malaga. Eneko Jauregi is caught offside."
+        },
+        {
+          "pos": 80,
+          "minute": "75'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56391144",
+          "players": [
+            "Marc Bernal",
+            "Chupete"
+          ],
+          "cn": "Chupe（马拉加）在后场制造任意球。",
+          "en": "Chupe (Malaga) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 80,
+          "minute": "75'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56391144",
+          "players": [
+            "Marc Bernal",
+            "Chupete"
+          ],
+          "cn": "Marc Bernal（巴塞罗那）犯规。",
+          "en": "Foul by Marc Bernal (Barcelona)."
+        },
+        {
+          "pos": 81,
+          "minute": "76'",
+          "period": 2,
+          "side": "away",
+          "kind": "goal",
+          "play_id": "56391217",
+          "players": [
+            "Gabriel Jesus",
+            "João Cancelo"
+          ],
+          "cn": "进球！Gabriel Jesus（巴塞罗那）在小禁区右侧右脚射门破门，皮球钻入球门上部中路，João Cancelo传中助攻。比分变为 马拉加 0-4 巴塞罗那。",
+          "en": "Goal! Malaga 0, Barcelona 4. Gabriel Jesus (Barcelona) right footed shot from the right side of the six yard box to the high centre of the goal. Assisted by João Cancelo with a cross."
+        },
+        {
+          "pos": 83,
+          "minute": "78'",
+          "period": 2,
+          "side": "home",
+          "kind": "shot_blocked",
+          "play_id": "56391343",
+          "players": [
+            "Joaquín Muñoz",
+            "Juan Berrocal"
+          ],
+          "cn": "Joaquín Muñoz（马拉加）在禁区外右脚射门，被防守球员封堵，Juan Berrocal助攻。",
+          "en": "Attempt blocked. Joaquín Muñoz (Malaga) right footed shot from outside the box is blocked. Assisted by Juan Berrocal."
+        },
+        {
+          "pos": 83,
+          "minute": "78'",
+          "period": 2,
+          "side": "home",
+          "kind": "shot_off",
+          "play_id": "56391345",
+          "players": [
+            "David Larrubia"
+          ],
+          "cn": "David Larrubia（马拉加）在禁区右侧左脚射门，偏出左侧门柱。",
+          "en": "Attempt missed. David Larrubia (Malaga) left footed shot from the right side of the box misses to the left."
+        },
+        {
+          "pos": 84,
+          "minute": "79'",
+          "period": 2,
+          "side": "home",
+          "kind": "sub",
+          "play_id": "56391350",
+          "players": [
+            "Izan Merino",
+            "Pablo Martínez"
+          ],
+          "cn": "马拉加换人：Izan Merino 替换 Pablo Martínez。",
+          "en": "Substitution, Malaga. Izan Merino replaces Pablo Martínez."
+        },
+        {
+          "pos": 85,
+          "minute": "80'",
+          "period": 2,
+          "side": "away",
+          "kind": "goal",
+          "play_id": "56391403",
+          "players": [
+            "Gabriel Jesus",
+            "Karim Adeyemi"
+          ],
+          "cn": "进球！Gabriel Jesus（巴塞罗那）在禁区中路右脚射门破门，皮球钻入球门左下角，Karim Adeyemi助攻。比分变为 马拉加 0-5 巴塞罗那。",
+          "en": "Goal! Malaga 0, Barcelona 5. Gabriel Jesus (Barcelona) right footed shot from the centre of the box to the bottom left corner. Assisted by Karim Adeyemi."
+        },
+        {
+          "pos": 87,
+          "minute": "82'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56391475",
+          "players": [
+            "Joaquín Muñoz",
+            "Karim Adeyemi"
+          ],
+          "cn": "Joaquín Muñoz（马拉加）犯规。",
+          "en": "Foul by Joaquín Muñoz (Malaga)."
+        },
+        {
+          "pos": 87,
+          "minute": "82'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56391475",
+          "players": [
+            "Joaquín Muñoz",
+            "Karim Adeyemi"
+          ],
+          "cn": "Karim Adeyemi（巴塞罗那）在右路制造任意球。",
+          "en": "Karim Adeyemi (Barcelona) wins a free kick on the right wing."
+        },
+        {
+          "pos": 87,
+          "minute": "82'",
+          "period": 2,
+          "side": "home",
+          "kind": "yellow",
+          "play_id": "56391476",
+          "players": [
+            "Joaquín Muñoz"
+          ],
+          "cn": "Joaquín Muñoz（马拉加）吃到黄牌（恶意犯规）。",
+          "en": "Joaquín Muñoz (Malaga) is shown the yellow card for a bad foul."
+        },
+        {
+          "pos": 88,
+          "minute": "83'",
+          "period": 2,
+          "side": "away",
+          "kind": "shot_blocked",
+          "play_id": "56391552",
+          "players": [
+            "Karim Adeyemi",
+            "Dani Olmo"
+          ],
+          "cn": "Karim Adeyemi（巴塞罗那）在禁区中路左脚射门，被防守球员封堵，Dani Olmo助攻。",
+          "en": "Attempt blocked. Karim Adeyemi (Barcelona) left footed shot from the centre of the box is blocked. Assisted by Dani Olmo."
+        },
+        {
+          "pos": 90,
+          "minute": "85'",
+          "period": 2,
+          "side": "away",
+          "kind": "goal",
+          "play_id": "56391690",
+          "players": [
+            "Karim Adeyemi",
+            "Alejandro Balde"
+          ],
+          "cn": "进球！Karim Adeyemi（巴塞罗那）在禁区左侧左脚射门破门，皮球钻入球门中路，Alejandro Balde助攻。比分变为 马拉加 0-6 巴塞罗那。",
+          "en": "Goal! Malaga 0, Barcelona 6. Karim Adeyemi (Barcelona) left footed shot from the left side of the box to the centre of the goal. Assisted by Alejandro Balde."
+        },
+        {
+          "pos": 92,
+          "minute": "87'",
+          "period": 2,
+          "side": "home",
+          "kind": "offside",
+          "play_id": "56391842",
+          "players": [
+            "Chupete"
+          ],
+          "cn": "马拉加的 Izan Merino 越位。",
+          "en": "Offside, Malaga. Izan Merino is caught offside."
+        },
+        {
+          "pos": 93,
+          "minute": "88'",
+          "period": 2,
+          "side": "away",
+          "kind": "shot_off",
+          "play_id": "56391897",
+          "players": [
+            "Gabriel Jesus",
+            "João Cancelo"
+          ],
+          "cn": "Gabriel Jesus（巴塞罗那）在禁区中路左脚射门，高出并偏左，João Cancelo助攻。",
+          "en": "Attempt missed. Gabriel Jesus (Barcelona) left footed shot from the centre of the box is high and wide to the left. Assisted by João Cancelo."
+        },
+        {
+          "pos": 93,
+          "minute": "88'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56391975",
+          "players": [
+            "Chupete",
+            "Gavi"
+          ],
+          "cn": "Chupe（马拉加）犯规。",
+          "en": "Foul by Chupe (Malaga)."
+        },
+        {
+          "pos": 93,
+          "minute": "88'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56391975",
+          "players": [
+            "Chupete",
+            "Gavi"
+          ],
+          "cn": "Gavi（巴塞罗那）在前场制造任意球。",
+          "en": "Gavi (Barcelona) wins a free kick in the attacking half."
+        },
+        {
+          "pos": 94,
+          "minute": "89'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56391988",
+          "players": [
+            "Juan Berrocal",
+            "Dani Olmo"
+          ],
+          "cn": "Juan Berrocal（马拉加）犯规。",
+          "en": "Foul by Juan Berrocal (Malaga)."
+        },
+        {
+          "pos": 94,
+          "minute": "89'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56391988",
+          "players": [
+            "Juan Berrocal",
+            "Dani Olmo"
+          ],
+          "cn": "Dani Olmo（巴塞罗那）在前场制造任意球。",
+          "en": "Dani Olmo (Barcelona) wins a free kick in the attacking half."
+        },
+        {
+          "pos": 96,
+          "minute": "90'+1'",
+          "period": 2,
+          "side": "",
+          "kind": "info",
+          "play_id": "",
+          "players": [],
+          "cn": "第四官员示意补时 2 分钟。",
+          "en": "Fourth official has announced 2 minutes of added time."
+        },
+        {
+          "pos": 96,
+          "minute": "90'+1'",
+          "period": 2,
+          "side": "away",
+          "kind": "shot_blocked",
+          "play_id": "56392114",
+          "players": [
+            "Dani Olmo",
+            "Karim Adeyemi"
+          ],
+          "cn": "Dani Olmo（巴塞罗那）在禁区外右脚射门，被防守球员封堵，Karim Adeyemi助攻。",
+          "en": "Attempt blocked. Dani Olmo (Barcelona) right footed shot from outside the box is blocked. Assisted by Karim Adeyemi."
+        },
+        {
+          "pos": 97,
+          "minute": "90'+2'",
+          "period": 2,
+          "side": "away",
+          "kind": "shot_on",
+          "play_id": "56392166",
+          "players": [
+            "Dani Olmo",
+            "Karim Adeyemi"
+          ],
+          "cn": "Dani Olmo（巴塞罗那）在禁区外左脚射门，被 Alfonso Herrero 在球门中路扑出，Karim Adeyemi助攻。",
+          "en": "Attempt saved. Dani Olmo (Barcelona) left footed shot from outside the box is saved in the centre of the goal by Alfonso Herrero (Malaga). Assisted by Karim Adeyemi."
+        },
+        {
+          "pos": 97,
+          "minute": "90'+2'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56392180",
+          "players": [
+            "Carlos Puga",
+            "João Cancelo"
+          ],
+          "cn": "Carlos Puga（马拉加）犯规。",
+          "en": "Foul by Carlos Puga (Malaga)."
+        },
+        {
+          "pos": 97,
+          "minute": "90'+2'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56392180",
+          "players": [
+            "Carlos Puga",
+            "João Cancelo"
+          ],
+          "cn": "João Cancelo（巴塞罗那）在后场制造任意球。",
+          "en": "João Cancelo (Barcelona) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 97,
+          "minute": "90'+2'",
+          "period": 2,
+          "side": "",
+          "kind": "info",
+          "play_id": "",
+          "players": [],
+          "cn": "下半场结束，比分 马拉加 0-6 巴塞罗那。",
+          "en": "Second Half ends, Malaga 0, Barcelona 6."
+        },
+        {
+          "pos": 97,
+          "minute": "",
+          "period": 2,
+          "side": "",
+          "kind": "info",
+          "play_id": "",
+          "players": [],
+          "cn": "全场比赛结束，最终比分 马拉加 0-6 巴塞罗那。",
+          "en": "Match ends, Malaga 0, Barcelona 6."
+        }
+      ],
+      "replay": {
+        "max_pos": 97,
+        "periods": [
+          {
+            "n": 1,
+            "start_pos": 0,
+            "start_base": 0,
+            "end_base": 45,
+            "added": 5
+          },
+          {
+            "n": 2,
+            "start_pos": 50,
+            "start_base": 45,
+            "end_base": 90,
+            "added": 2
+          }
+        ],
+        "momentum": [
+          0.0,
+          0.0,
+          2.0,
+          -0.33,
+          -0.33,
+          1.67,
+          2.33,
+          1.33,
+          0.92,
+          0.83,
+          0.42,
+          -2.0,
+          -1.75,
+          0.67,
+          0.67,
+          7.67,
+          6.5,
+          5.33,
+          2.83,
+          1.0,
+          1.08,
+          0.0,
+          1.08,
+          6.0,
+          6.08,
+          5.33,
+          8.92,
+          6.83,
+          4.75,
+          6.33,
+          4.67,
+          2.17,
+          0.42,
+          5.08,
+          3.92,
+          2.75,
+          0.17,
+          -0.08,
+          -0.5,
+          -1.0,
+          -1.67,
+          -4.17,
+          -3.17,
+          -0.5,
+          -0.17,
+          1.17,
+          2.33,
+          2.17,
+          1.5,
+          5.83,
+          4.67,
+          2.5,
+          0.67,
+          2.17,
+          0.33,
+          -0.33,
+          -1.17,
+          -0.83,
+          2.33,
+          3.83,
+          3.33,
+          2.67,
+          2.0,
+          1.17,
+          0.33,
+          0.0,
+          0.0,
+          2.0,
+          -3.33,
+          -2.83,
+          -2.33,
+          -1.83,
+          -4.33,
+          -3.33,
+          -2.5,
+          0.08,
+          0.33,
+          1.08,
+          3.25,
+          1.58,
+          1.58,
+          5.92,
+          4.75,
+          -0.42,
+          -0.83,
+          4.08,
+          3.0,
+          3.0,
+          4.67,
+          4.0,
+          7.67,
+          5.5,
+          3.17,
+          5.0,
+          4.5,
+          3.17,
+          3.83,
+          5.5
+        ],
+        "tempo": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          2,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          2,
+          2
+        ],
+        "delays": []
+      },
+      "stats_groups": [
+        {
+          "id": "attack",
+          "title": "进攻表现",
+          "rows": [
+            {
+              "key": "totalShots",
+              "label": "射门次数",
+              "home_display": "7",
+              "away_display": "21",
+              "home_num": 7.0,
+              "away_num": 21.0,
+              "home_pct": 25.0,
+              "away_pct": 75.0
+            },
+            {
+              "key": "shotsOnTarget",
+              "label": "射正次数",
+              "home_display": "2",
+              "away_display": "12",
+              "home_num": 2.0,
+              "away_num": 12.0,
+              "home_pct": 14.3,
+              "away_pct": 85.7
+            },
+            {
+              "key": "shotPct",
+              "label": "射正率",
+              "home_display": "29%",
+              "away_display": "57%",
+              "home_num": 28.6,
+              "away_num": 57.1,
+              "home_pct": 33.3,
+              "away_pct": 66.7
+            },
+            {
+              "key": "wonCorners",
+              "label": "角球",
+              "home_display": "2",
+              "away_display": "5",
+              "home_num": 2.0,
+              "away_num": 5.0,
+              "home_pct": 28.6,
+              "away_pct": 71.4
+            },
+            {
+              "key": "offsides",
+              "label": "越位",
+              "home_display": "7",
+              "away_display": "2",
+              "home_num": 7.0,
+              "away_num": 2.0,
+              "home_pct": 77.8,
+              "away_pct": 22.2
+            }
+          ]
+        },
+        {
+          "id": "passing",
+          "title": "传控组织",
+          "rows": [
+            {
+              "key": "possessionPct",
+              "label": "控球率",
+              "home_display": "19.8%",
+              "away_display": "80.2%",
+              "home_num": 19.8,
+              "away_num": 80.2,
+              "home_pct": 19.8,
+              "away_pct": 80.2
+            },
+            {
+              "key": "accuratePasses",
+              "label": "成功传球",
+              "home_display": "160",
+              "away_display": "846",
+              "home_num": 160.0,
+              "away_num": 846.0,
+              "home_pct": 15.9,
+              "away_pct": 84.1
+            },
+            {
+              "key": "totalPasses",
+              "label": "总传球数",
+              "home_display": "214",
+              "away_display": "897",
+              "home_num": 214.0,
+              "away_num": 897.0,
+              "home_pct": 19.3,
+              "away_pct": 80.7
+            },
+            {
+              "key": "passPct",
+              "label": "传球成功率",
+              "home_display": "70%",
+              "away_display": "90%",
+              "home_num": 70.0,
+              "away_num": 90.0,
+              "home_pct": 43.8,
+              "away_pct": 56.2
+            },
+            {
+              "key": "accurateCrosses",
+              "label": "成功传中",
+              "home_display": "2",
+              "away_display": "4",
+              "home_num": 2.0,
+              "away_num": 4.0,
+              "home_pct": 33.3,
+              "away_pct": 66.7
+            },
+            {
+              "key": "accurateLongBalls",
+              "label": "成功长传",
+              "home_display": "14",
+              "away_display": "15",
+              "home_num": 14.0,
+              "away_num": 15.0,
+              "home_pct": 48.3,
+              "away_pct": 51.7
+            }
+          ]
+        },
+        {
+          "id": "defense",
+          "title": "防守与纪律",
+          "rows": [
+            {
+              "key": "effectiveTackles",
+              "label": "成功抢断",
+              "home_display": "17",
+              "away_display": "9",
+              "home_num": 17.0,
+              "away_num": 9.0,
+              "home_pct": 65.4,
+              "away_pct": 34.6
+            },
+            {
+              "key": "interceptions",
+              "label": "拦截",
+              "home_display": "9",
+              "away_display": "9",
+              "home_num": 9.0,
+              "away_num": 9.0,
+              "home_pct": 50.0,
+              "away_pct": 50.0
+            },
+            {
+              "key": "effectiveClearance",
+              "label": "解围",
+              "home_display": "16",
+              "away_display": "13",
+              "home_num": 16.0,
+              "away_num": 13.0,
+              "home_pct": 55.2,
+              "away_pct": 44.8
+            },
+            {
+              "key": "saves",
+              "label": "门将扑救",
+              "home_display": "5",
+              "away_display": "2",
+              "home_num": 5.0,
+              "away_num": 2.0,
+              "home_pct": 71.4,
+              "away_pct": 28.6
+            },
+            {
+              "key": "foulsCommitted",
+              "label": "犯规",
+              "home_display": "15",
+              "away_display": "6",
+              "home_num": 15.0,
+              "away_num": 6.0,
+              "home_pct": 71.4,
+              "away_pct": 28.6
+            },
+            {
+              "key": "yellowCards",
+              "label": "黄牌",
+              "home_display": "4",
+              "away_display": "0",
+              "home_num": 4.0,
+              "away_num": 0.0,
+              "home_pct": 100.0,
+              "away_pct": 0.0
+            },
+            {
+              "key": "redCards",
+              "label": "红牌",
+              "home_display": "0",
+              "away_display": "0",
+              "home_num": 0.0,
+              "away_num": 0.0,
+              "home_pct": 50.0,
+              "away_pct": 50.0
+            }
+          ]
+        }
+      ],
+      "stats_flat": {
+        "totalShots": {
+          "key": "totalShots",
+          "label": "射门次数",
+          "home_display": "7",
+          "away_display": "21",
+          "home_num": 7.0,
+          "away_num": 21.0,
+          "home_pct": 25.0,
+          "away_pct": 75.0
+        },
+        "shotsOnTarget": {
+          "key": "shotsOnTarget",
+          "label": "射正次数",
+          "home_display": "2",
+          "away_display": "12",
+          "home_num": 2.0,
+          "away_num": 12.0,
+          "home_pct": 14.3,
+          "away_pct": 85.7
+        },
+        "shotPct": {
+          "key": "shotPct",
+          "label": "射正率",
+          "home_display": "29%",
+          "away_display": "57%",
+          "home_num": 28.6,
+          "away_num": 57.1,
+          "home_pct": 33.3,
+          "away_pct": 66.7
+        },
+        "wonCorners": {
+          "key": "wonCorners",
+          "label": "角球",
+          "home_display": "2",
+          "away_display": "5",
+          "home_num": 2.0,
+          "away_num": 5.0,
+          "home_pct": 28.6,
+          "away_pct": 71.4
+        },
+        "offsides": {
+          "key": "offsides",
+          "label": "越位",
+          "home_display": "7",
+          "away_display": "2",
+          "home_num": 7.0,
+          "away_num": 2.0,
+          "home_pct": 77.8,
+          "away_pct": 22.2
+        },
+        "possessionPct": {
+          "key": "possessionPct",
+          "label": "控球率",
+          "home_display": "19.8%",
+          "away_display": "80.2%",
+          "home_num": 19.8,
+          "away_num": 80.2,
+          "home_pct": 19.8,
+          "away_pct": 80.2
+        },
+        "accuratePasses": {
+          "key": "accuratePasses",
+          "label": "成功传球",
+          "home_display": "160",
+          "away_display": "846",
+          "home_num": 160.0,
+          "away_num": 846.0,
+          "home_pct": 15.9,
+          "away_pct": 84.1
+        },
+        "totalPasses": {
+          "key": "totalPasses",
+          "label": "总传球数",
+          "home_display": "214",
+          "away_display": "897",
+          "home_num": 214.0,
+          "away_num": 897.0,
+          "home_pct": 19.3,
+          "away_pct": 80.7
+        },
+        "passPct": {
+          "key": "passPct",
+          "label": "传球成功率",
+          "home_display": "70%",
+          "away_display": "90%",
+          "home_num": 70.0,
+          "away_num": 90.0,
+          "home_pct": 43.8,
+          "away_pct": 56.2
+        },
+        "accurateCrosses": {
+          "key": "accurateCrosses",
+          "label": "成功传中",
+          "home_display": "2",
+          "away_display": "4",
+          "home_num": 2.0,
+          "away_num": 4.0,
+          "home_pct": 33.3,
+          "away_pct": 66.7
+        },
+        "accurateLongBalls": {
+          "key": "accurateLongBalls",
+          "label": "成功长传",
+          "home_display": "14",
+          "away_display": "15",
+          "home_num": 14.0,
+          "away_num": 15.0,
+          "home_pct": 48.3,
+          "away_pct": 51.7
+        },
+        "effectiveTackles": {
+          "key": "effectiveTackles",
+          "label": "成功抢断",
+          "home_display": "17",
+          "away_display": "9",
+          "home_num": 17.0,
+          "away_num": 9.0,
+          "home_pct": 65.4,
+          "away_pct": 34.6
+        },
+        "interceptions": {
+          "key": "interceptions",
+          "label": "拦截",
+          "home_display": "9",
+          "away_display": "9",
+          "home_num": 9.0,
+          "away_num": 9.0,
+          "home_pct": 50.0,
+          "away_pct": 50.0
+        },
+        "effectiveClearance": {
+          "key": "effectiveClearance",
+          "label": "解围",
+          "home_display": "16",
+          "away_display": "13",
+          "home_num": 16.0,
+          "away_num": 13.0,
+          "home_pct": 55.2,
+          "away_pct": 44.8
+        },
+        "saves": {
+          "key": "saves",
+          "label": "门将扑救",
+          "home_display": "5",
+          "away_display": "2",
+          "home_num": 5.0,
+          "away_num": 2.0,
+          "home_pct": 71.4,
+          "away_pct": 28.6
+        },
+        "foulsCommitted": {
+          "key": "foulsCommitted",
+          "label": "犯规",
+          "home_display": "15",
+          "away_display": "6",
+          "home_num": 15.0,
+          "away_num": 6.0,
+          "home_pct": 71.4,
+          "away_pct": 28.6
+        },
+        "yellowCards": {
+          "key": "yellowCards",
+          "label": "黄牌",
+          "home_display": "4",
+          "away_display": "0",
+          "home_num": 4.0,
+          "away_num": 0.0,
+          "home_pct": 100.0,
+          "away_pct": 0.0
+        },
+        "redCards": {
+          "key": "redCards",
+          "label": "红牌",
+          "home_display": "0",
+          "away_display": "0",
+          "home_num": 0.0,
+          "away_num": 0.0,
+          "home_pct": 50.0,
+          "away_pct": 50.0
+        }
+      },
+      "rosters": {
+        "home": {
+          "formation": "4-4-2",
+          "starters": [
+            {
+              "id": "240624",
+              "name": "Alfonso Herrero",
+              "jersey": "1",
+              "pos": "G",
+              "pos_cn": "门将",
+              "formation_place": 1,
+              "club": "马拉加",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 5,
+              "yellow": 1,
+              "red": 0,
+              "rating": 6.9
+            },
+            {
+              "id": "331785",
+              "name": "Carlos Puga",
+              "jersey": "3",
+              "pos": "RB",
+              "pos_cn": "右后卫",
+              "formation_place": 2,
+              "club": "马拉加",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 1,
+              "red": 0,
+              "rating": 5.7
+            },
+            {
+              "id": "375796",
+              "name": "Óscar González",
+              "jersey": "26",
+              "pos": "LB",
+              "pos_cn": "左后卫",
+              "formation_place": 3,
+              "club": "马拉加",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.0
+            },
+            {
+              "id": "357858",
+              "name": "Rafa Rodríguez",
+              "jersey": "14",
+              "pos": "CM-R",
+              "pos_cn": "右中前卫",
+              "formation_place": 4,
+              "club": "马拉加",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 1,
+              "red": 0,
+              "rating": 6.0
+            },
+            {
+              "id": "319783",
+              "name": "Ángel Recio",
+              "jersey": "15",
+              "pos": "CD-R",
+              "pos_cn": "右中卫",
+              "formation_place": 5,
+              "club": "马拉加",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.0
+            },
+            {
+              "id": "262061",
+              "name": "Juan Berrocal",
+              "jersey": "25",
+              "pos": "CD-L",
+              "pos_cn": "左中卫",
+              "formation_place": 6,
+              "club": "马拉加",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.0
+            },
+            {
+              "id": "145565",
+              "name": "Juan Cruz",
+              "jersey": "19",
+              "pos": "RM",
+              "pos_cn": "右中场",
+              "formation_place": 7,
+              "club": "马拉加",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.2
+            },
+            {
+              "id": "271151",
+              "name": "Pablo Martínez",
+              "jersey": "18",
+              "pos": "CM-L",
+              "pos_cn": "左中前卫",
+              "formation_place": 8,
+              "club": "马拉加",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.2
+            },
+            {
+              "id": "373542",
+              "name": "Adrián Niño",
+              "jersey": "21",
+              "pos": "CF-L",
+              "pos_cn": "左中锋",
+              "formation_place": 9,
+              "club": "马拉加",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.3
+            },
+            {
+              "id": "388602",
+              "name": "Chupete",
+              "jersey": "9",
+              "pos": "CF-R",
+              "pos_cn": "右中锋",
+              "formation_place": 10,
+              "club": "马拉加",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.3
+            },
+            {
+              "id": "331533",
+              "name": "Daniel Lorenzo",
+              "jersey": "22",
+              "pos": "LM",
+              "pos_cn": "左中场",
+              "formation_place": 11,
+              "club": "马拉加",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "shots_on_target": 1,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.5
+            }
+          ],
+          "subs_used": [
+            {
+              "id": "270610",
+              "name": "Eneko Jauregui",
+              "jersey": "17",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "马拉加",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 5.9
+            },
+            {
+              "id": "180444",
+              "name": "Joaquín Muñoz",
+              "jersey": "11",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "马拉加",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 1,
+              "red": 0,
+              "rating": 5.7
+            },
+            {
+              "id": "297828",
+              "name": "David Larrubia",
+              "jersey": "10",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "马拉加",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 2,
+              "shots_on_target": 1,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.2
+            },
+            {
+              "id": "371564",
+              "name": "Izan Merino",
+              "jersey": "23",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "马拉加",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 5.9
+            },
+            {
+              "id": "274971",
+              "name": "Jens Cajuste",
+              "jersey": "2",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "马拉加",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 5.9
+            }
+          ],
+          "bench": [
+            {
+              "id": "3110513",
+              "name": "Juani",
+              "jersey": "32",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "马拉加",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "261199",
+              "name": "Fernando Calero",
+              "jersey": "20",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "马拉加",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "292225",
+              "name": "Ramón Enríquez",
+              "jersey": "6",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "马拉加",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "192430",
+              "name": "Einar Galilea",
+              "jersey": "4",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "马拉加",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "379032",
+              "name": "Adam Aznou",
+              "jersey": "39",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "马拉加",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "310869",
+              "name": "Álex Pastor",
+              "jersey": "5",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "马拉加",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "355503",
+              "name": "Carlos López",
+              "jersey": "13",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "马拉加",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            }
+          ]
+        },
+        "away": {
+          "formation": "4-3-3",
+          "starters": [
+            {
+              "id": "297362",
+              "name": "Joan García",
+              "jersey": "1",
+              "pos": "G",
+              "pos_cn": "门将",
+              "formation_place": 1,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 2,
+              "yellow": 0,
+              "red": 0,
+              "rating": 7.6
+            },
+            {
+              "id": "231692",
+              "name": "Jules Koundé",
+              "jersey": "23",
+              "pos": "RB",
+              "pos_cn": "右后卫",
+              "formation_place": 2,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "shots_on_target": 1,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 7.3
+            },
+            {
+              "id": "312015",
+              "name": "Gerard Martín",
+              "jersey": "18",
+              "pos": "LB",
+              "pos_cn": "左后卫",
+              "formation_place": 3,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 0,
+              "assists": 1,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 7.8
+            },
+            {
+              "id": "231828",
+              "name": "Rodri",
+              "jersey": "16",
+              "pos": "CM",
+              "pos_cn": "中前卫",
+              "formation_place": 4,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.8
+            },
+            {
+              "id": "368992",
+              "name": "Pau Cubarsí",
+              "jersey": "5",
+              "pos": "CD-R",
+              "pos_cn": "右中卫",
+              "formation_place": 5,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 7.1
+            },
+            {
+              "id": "128714",
+              "name": "Eric García",
+              "jersey": "24",
+              "pos": "CD-L",
+              "pos_cn": "左中卫",
+              "formation_place": 6,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 7.1
+            },
+            {
+              "id": "354334",
+              "name": "Fermín López",
+              "jersey": "7",
+              "pos": "RM",
+              "pos_cn": "右中场",
+              "formation_place": 7,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 2,
+              "assists": 0,
+              "shots": 5,
+              "shots_on_target": 3,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 9.7,
+              "is_mvp": true
+            },
+            {
+              "id": "227765",
+              "name": "Dani Olmo",
+              "jersey": "20",
+              "pos": "LM",
+              "pos_cn": "左中场",
+              "formation_place": 8,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 5,
+              "shots_on_target": 2,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 7.3
+            },
+            {
+              "id": "231050",
+              "name": "Raphinha",
+              "jersey": "11",
+              "pos": "F",
+              "pos_cn": "前锋",
+              "formation_place": 9,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 1,
+              "assists": 1,
+              "shots": 2,
+              "shots_on_target": 1,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 8.8
+            },
+            {
+              "id": "274913",
+              "name": "Karim Adeyemi",
+              "jersey": "14",
+              "pos": "RF",
+              "pos_cn": "右边锋",
+              "formation_place": 10,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 1,
+              "assists": 1,
+              "shots": 2,
+              "shots_on_target": 2,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 9.0
+            },
+            {
+              "id": "268782",
+              "name": "Anthony Gordon",
+              "jersey": "17",
+              "pos": "LF",
+              "pos_cn": "左边锋",
+              "formation_place": 11,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 2,
+              "shots_on_target": 1,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 7.0
+            }
+          ],
+          "subs_used": [
+            {
+              "id": "376423",
+              "name": "Marc Bernal",
+              "jersey": "22",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.3
+            },
+            {
+              "id": "323702",
+              "name": "Gavi",
+              "jersey": "6",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.3
+            },
+            {
+              "id": "217289",
+              "name": "Gabriel Jesus",
+              "jersey": "9",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 2,
+              "assists": 0,
+              "shots": 4,
+              "shots_on_target": 2,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 9.1
+            },
+            {
+              "id": "176399",
+              "name": "João Cancelo",
+              "jersey": "2",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 0,
+              "assists": 1,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 7.0
+            },
+            {
+              "id": "323703",
+              "name": "Alejandro Balde",
+              "jersey": "3",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 0,
+              "assists": 1,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 7.0
+            }
+          ],
+          "bench": [
+            {
+              "id": "131634",
+              "name": "Wojciech Szczesny",
+              "jersey": "13",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "187946",
+              "name": "Dominik Livakovic",
+              "jersey": "25",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "403575",
+              "name": "Brian Fariñas",
+              "jersey": "4",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "416496",
+              "name": "Orian Goren",
+              "jersey": "32",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "365318",
+              "name": "Jesse Bisiwu",
+              "jersey": "27",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "94947",
+              "name": "Álex Campos",
+              "jersey": "41",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            }
+          ]
+        }
+      },
+      "mvp": {
+        "id": "354334",
+        "name": "Fermín López",
+        "jersey": "7",
+        "pos_cn": "右中场",
+        "club": "巴塞罗那",
+        "rating": 9.7,
+        "goals": 2,
+        "assists": 0,
+        "shots": 5,
+        "shots_on_target": 3,
+        "saves": 0
+      },
+      "form": {
+        "home": [
+          {
+            "result": "L",
+            "score": "2-1",
+            "opponent_cn": "桑坦德竞技",
+            "date": "2026-11-07"
+          },
+          {
+            "result": "L",
+            "score": "1-0",
+            "opponent_cn": "奥萨苏纳",
+            "date": "2026-11-22"
+          },
+          {
+            "result": "L",
+            "score": "4-3",
+            "opponent_cn": "毕尔巴鄂竞技",
+            "date": "2026-11-28"
+          },
+          {
+            "result": "W",
+            "score": "2-0",
+            "opponent_cn": "Coria",
+            "date": "2026-12-03"
+          },
+          {
+            "result": "L",
+            "score": "6-1",
+            "opponent_cn": "塞维利亚",
+            "date": "2026-12-07"
+          }
+        ],
+        "away": [
+          {
+            "result": "W",
+            "score": "4-1",
+            "opponent_cn": "萨巴赫",
+            "date": "2026-11-25"
+          },
+          {
+            "result": "W",
+            "score": "5-1",
+            "opponent_cn": "拉科鲁尼亚",
+            "date": "2026-11-29"
+          },
+          {
+            "result": "W",
+            "score": "2-1",
+            "opponent_cn": "马德里竞技",
+            "date": "2026-12-02"
+          },
+          {
+            "result": "W",
+            "score": "4-1",
+            "opponent_cn": "塞尔塔",
+            "date": "2026-12-05"
+          },
+          {
+            "result": "W",
+            "score": "2-1",
+            "opponent_cn": "曼城",
+            "date": "2026-12-08"
+          }
+        ]
+      },
+      "standings": {
+        "title": "西班牙足球甲级联赛积分榜",
+        "is_ucl": false,
+        "rows": [
+          {
+            "rank": 1,
+            "id": "83",
+            "team_en": "Barcelona",
+            "team_cn": "巴塞罗那",
+            "gp": "17",
+            "w": "16",
+            "d": "0",
+            "l": "1",
+            "gd": "+50",
+            "pts": "48",
+            "zone": "ucl"
+          },
+          {
+            "rank": 2,
+            "id": "86",
+            "team_en": "Real Madrid",
+            "team_cn": "皇家马德里",
+            "gp": "16",
+            "w": "12",
+            "d": "1",
+            "l": "3",
+            "gd": "+25",
+            "pts": "37",
+            "zone": "ucl"
+          },
+          {
+            "rank": 3,
+            "id": "1068",
+            "team_en": "Atlético Madrid",
+            "team_cn": "马德里竞技",
+            "gp": "16",
+            "w": "11",
+            "d": "1",
+            "l": "4",
+            "gd": "+15",
+            "pts": "34",
+            "zone": "ucl"
+          },
+          {
+            "rank": 4,
+            "id": "244",
+            "team_en": "Real Betis",
+            "team_cn": "皇家贝蒂斯",
+            "gp": "16",
+            "w": "9",
+            "d": "4",
+            "l": "3",
+            "gd": "+5",
+            "pts": "31",
+            "zone": "ucl"
+          },
+          {
+            "rank": 5,
+            "id": "243",
+            "team_en": "Sevilla",
+            "team_cn": "塞维利亚",
+            "gp": "16",
+            "w": "7",
+            "d": "5",
+            "l": "4",
+            "gd": "+5",
+            "pts": "26",
+            "zone": "uel"
+          },
+          {
+            "rank": 6,
+            "id": "102",
+            "team_en": "Villarreal",
+            "team_cn": "比利亚雷亚尔",
+            "gp": "16",
+            "w": "7",
+            "d": "3",
+            "l": "6",
+            "gd": "+6",
+            "pts": "24",
+            "zone": "uel"
+          },
+          {
+            "rank": 7,
+            "id": "93",
+            "team_en": "Athletic Club",
+            "team_cn": "毕尔巴鄂竞技",
+            "gp": "15",
+            "w": "6",
+            "d": "5",
+            "l": "4",
+            "gd": "+9",
+            "pts": "23",
+            "zone": ""
+          },
+          {
+            "rank": 8,
+            "id": "89",
+            "team_en": "Real Sociedad",
+            "team_cn": "皇家社会",
+            "gp": "16",
+            "w": "7",
+            "d": "1",
+            "l": "8",
+            "gd": "-8",
+            "pts": "22",
+            "zone": ""
+          },
+          {
+            "rank": 9,
+            "id": "96",
+            "team_en": "Alavés",
+            "team_cn": "阿拉维斯",
+            "gp": "16",
+            "w": "5",
+            "d": "6",
+            "l": "5",
+            "gd": "+1",
+            "pts": "21",
+            "zone": ""
+          },
+          {
+            "rank": 10,
+            "id": "87",
+            "team_en": "Racing Santander",
+            "team_cn": "桑坦德竞技",
+            "gp": "16",
+            "w": "6",
+            "d": "3",
+            "l": "7",
+            "gd": "-11",
+            "pts": "21",
+            "zone": ""
+          },
+          {
+            "rank": 11,
+            "id": "97",
+            "team_en": "Osasuna",
+            "team_cn": "奥萨苏纳",
+            "gp": "15",
+            "w": "5",
+            "d": "4",
+            "l": "6",
+            "gd": "-8",
+            "pts": "19",
+            "zone": ""
+          },
+          {
+            "rank": 12,
+            "id": "90",
+            "team_en": "Deportivo",
+            "team_cn": "拉科鲁尼亚",
+            "gp": "15",
+            "w": "4",
+            "d": "6",
+            "l": "5",
+            "gd": "-4",
+            "pts": "18",
+            "zone": ""
+          },
+          {
+            "rank": 13,
+            "id": "101",
+            "team_en": "Rayo Vallecano",
+            "team_cn": "巴列卡诺",
+            "gp": "16",
+            "w": "5",
+            "d": "3",
+            "l": "8",
+            "gd": "-12",
+            "pts": "18",
+            "zone": ""
+          },
+          {
+            "rank": 14,
+            "id": "88",
+            "team_en": "Espanyol",
+            "team_cn": "西班牙人",
+            "gp": "15",
+            "w": "4",
+            "d": "5",
+            "l": "6",
+            "gd": "0",
+            "pts": "17",
+            "zone": ""
+          },
+          {
+            "rank": 15,
+            "id": "94",
+            "team_en": "Valencia",
+            "team_cn": "瓦伦西亚",
+            "gp": "15",
+            "w": "4",
+            "d": "4",
+            "l": "7",
+            "gd": "-8",
+            "pts": "16",
+            "zone": ""
+          },
+          {
+            "rank": 16,
+            "id": "85",
+            "team_en": "Celta Vigo",
+            "team_cn": "塞尔塔",
+            "gp": "15",
+            "w": "2",
+            "d": "7",
+            "l": "6",
+            "gd": "-5",
+            "pts": "13",
+            "zone": ""
+          },
+          {
+            "rank": 17,
+            "id": "1538",
+            "team_en": "Levante",
+            "team_cn": "莱万特",
+            "gp": "16",
+            "w": "2",
+            "d": "7",
+            "l": "7",
+            "gd": "-8",
+            "pts": "13",
+            "zone": ""
+          },
+          {
+            "rank": 18,
+            "id": "2922",
+            "team_en": "Getafe",
+            "team_cn": "赫塔菲",
+            "gp": "15",
+            "w": "3",
+            "d": "4",
+            "l": "8",
+            "gd": "-16",
+            "pts": "13",
+            "zone": "relegation"
+          },
+          {
+            "rank": 19,
+            "id": "3751",
+            "team_en": "Elche",
+            "team_cn": "埃尔切",
+            "gp": "16",
+            "w": "2",
+            "d": "6",
+            "l": "8",
+            "gd": "-9",
+            "pts": "12",
+            "zone": "relegation"
+          },
+          {
+            "rank": 20,
+            "id": "99",
+            "team_en": "Málaga",
+            "team_cn": "马拉加",
+            "gp": "16",
+            "w": "0",
+            "d": "5",
+            "l": "11",
+            "gd": "-27",
+            "pts": "5",
+            "zone": "relegation"
+          }
+        ]
+      },
+      "briefing": {
+        "headline": "Fermín López 梅开二度，巴塞罗那客场 6-0 大胜马拉加",
+        "halftime_score": "0-3",
+        "lead_paragraphs": [
+          "北京时间 2026-12-13 01:30，西班牙足球甲级联赛迎来焦点交锋，巴塞罗那客场坐镇 La Rosaleda · Malaga 迎战马拉加。巴萨在攻防两端展现出极强统治力，以零封方式拿下胜利，双方半场战成 0-3，全场比赛结束后比分定格在 马拉加 0-6 巴塞罗那。",
+          "本场进球分布方面，巴塞罗那方面由 Fermín López（2球）、Gabriel Jesus（2球）、Raphinha、Karim Adeyemi 建功。"
+        ],
+        "prematch_paragraphs": [
+          "积分形势上，巴塞罗那在西班牙足球甲级联赛积 48 分位列第 1 名，马拉加 积 5 分排在第 20 名。现场共有 29,554 名观众入场观战。",
+          "赛前状态方面，巴萨近 5 场取得 5 胜 0 平 0 负，马拉加近 5 场取得 1 胜 0 平 4 负。排兵布阵上，巴萨以 4-3-3 首发应战，马拉加 则摆出 4-4-2 迎敌。"
+        ],
+        "first_half_paragraphs": [
+          "开场后双方很快进入比赛节奏。第 15' 分钟，场上僵局被打破：Fermín López 破门得分（Raphinha 助攻）。随后上半场攻势此起彼伏，双方又相继改写比分：33' Fermín López 头球破门（Gerard Martín 助攻）；45'+4' Raphinha 点球破门。",
+          "据逐分钟进攻统计，前 45 分钟巴萨制造了 11 次攻门尝试，马拉加 则有 3 次射门回应；门将表现同样抢眼，例如第 23' 分钟的扑救（Dani Olmo（巴塞罗那）在禁区外右脚射门，被 Alfonso Herrero 在左下角扑出，Karim Adeyemi助攻）；身体对抗方面，上半场出现牌面判罚：45' Rafa Rodríguez 领到黄牌、45'+2' Alfonso Herrero 领到黄牌。半场哨响时，场上比分为 马拉加 0-3 巴塞罗那。"
+        ],
+        "second_half_paragraphs": [
+          "易边再战，比赛悬念与节奏在下半场进一步升级：76' Gabriel Jesus 破门得分（João Cancelo 助攻）；80' Gabriel Jesus 破门得分（Karim Adeyemi 助攻）；85' Karim Adeyemi 破门得分（Alejandro Balde 助攻）。",
+          "巴萨教练组先后完成 5 次换人调整，具体为：45' Marc Bernal 替补登场，换下 Rodri；58' João Cancelo 替补登场，换下 Fermín López；58' Gabriel Jesus 替补登场，换下 Anthony Gordon；58' Alejandro Balde 替补登场，换下 Eric García；74' Gavi 替补登场，换下 Raphinha；对手马拉加也派出 5 名替补寻找变招（包括 45' Joaquín Muñoz 替补登场，换下 Daniel Lorenzo；55' David Larrubia 替补登场，换下 Juan Cruz；55' Jens Cajuste 替补登场，换下 Rafa Rodríguez）；下半场第 63' 分钟皮球击中门框（Adrián Niño（马拉加）在禁区中路右脚射门击中横梁，Chupe助攻（快速反击配合））；下半场共产生 2 次牌面判罚。"
+        ],
+        "tactical_points": [
+          "全场焦点球员：Fermín López（巴塞罗那，评分 9.7）获评本场最佳，贡献 2 粒进球、3 次射正。",
+          "传控主导：巴萨控球率 80.2%（对手 19.8%），全场完成 846/897 次传球，传球成功率保持在 90%。",
+          "射门与威胁：巴萨全场 21 脚射门（12 次射正），对手 马拉加 则有 7 脚射门（2 次射正）；角球数方面，巴萨以 5 比 2 占据定位球主动。",
+          "防守强度：巴萨防线全场累计成功抢断 9 次、拦截 9 次、解围 13 次。",
+          "关键细节：Gerard Martín 贡献 1 次助攻、Raphinha 贡献 1 次助攻、Karim Adeyemi 贡献 1 次助攻；巴萨门将 Joan García 完成 2 次扑救；对手门将 Alfonso Herrero 做出 5 次扑救。",
+          "纪律尺度：主裁判全场共出示 4 张黄牌，中场对抗强度不低。"
+        ],
+        "momentum_paragraphs": [
+          "从全场的攻势推进波形来看，巴塞罗那最具压迫感的进攻波峰出现在第 22 至 28 分钟区间（攻势指数峰值 +8.9），期间连续打出威胁攻势（23' Dani Olmo（巴塞罗那）在禁区外右脚射门，被 Alfonso Herrero 在左下角扑出，Karim Adeyemi助攻；23' 巴塞罗那获得角球，Alfonso Herrero 将球碰出底线；26' Anthony Gordon（巴塞罗那）在禁区外右脚射门，被 Alfonso Herrero 在右下角扑出，Gerard Martín助攻），这一阶段的持续前场压迫直接左右了比赛节奏。",
+          "对手的反扑高峰则集中在第 68 至 74 分钟（反扑峰值 -4.3），先后制造了 63' Adrián Niño（马拉加）在禁区中路右脚射门击中横梁，Chupe助攻（快速反击配合）；63' 马拉加获得角球，Alejandro Balde 将球碰出底线，考验了巴萨中后场的回防站位与禁区保护能力。",
+          "在进攻方式与球权分配维度，巴萨完成 4 次成功传中（对手 2 次），成功长传转移 15 次（对手 14 次），双方犯规比 15 比 6，越位次数 7 比 2，体现出两队在边路推进与防线前提上的不同策略。"
+        ],
+        "player_deep_paragraphs": [
+          "巴塞罗那前场重点球员表现方面：Fermín López（评分 9.7）全场贡献 5 脚射门、3 次射正、攻入 2 球；Gabriel Jesus（评分 9.1）全场贡献 4 脚射门、2 次射正、攻入 2 球；Karim Adeyemi（评分 9.0）全场贡献 2 脚射门、2 次射正、攻入 1 球、送出 1 次助攻；Raphinha（评分 8.8）全场贡献 2 脚射门、1 次射正、攻入 1 球、送出 1 次助攻；Dani Olmo（评分 7.3）全场贡献 5 脚射门、2 次射正。",
+          "轮换阵容方面，巴萨共启用 5 名替补：Marc Bernal（替补，6.3分）、Gavi（替补，6.3分）、Gabriel Jesus（替补，9.1分）、João Cancelo（替补，7.0分）、Alejandro Balde（替补，7.0分）。其中 Gabriel Jesus（2球）、João Cancelo（1助）、Alejandro Balde（1助） 直接参与了进球。",
+          "对手马拉加阵中最具存在感的球员包括：Alfonso Herrero（门将，做出 5 次扑救）。"
+        ],
+        "postmatch": "全取三分后，巴塞罗那在西班牙足球甲级联赛积 48 分（净胜球 +50），继续稳居第 1 位，延续了良好的抢分势头。",
+        "lead": "北京时间 2026-12-13 01:30，西班牙足球甲级联赛迎来焦点交锋，巴塞罗那客场坐镇 La Rosaleda · Malaga 迎战马拉加。巴萨在攻防两端展现出极强统治力，以零封方式拿下胜利，双方半场战成 0-3，全场比赛结束后比分定格在 马拉加 0-6 巴塞罗那。 本场进球分布方面，巴塞罗那方面由 Fermín López（2球）、Gabriel Jesus（2球）、Raphinha、Karim Adeyemi 建功。",
+        "first_half": "开场后双方很快进入比赛节奏。第 15' 分钟，场上僵局被打破：Fermín López 破门得分（Raphinha 助攻）。随后上半场攻势此起彼伏，双方又相继改写比分：33' Fermín López 头球破门（Gerard Martín 助攻）；45'+4' Raphinha 点球破门。 据逐分钟进攻统计，前 45 分钟巴萨制造了 11 次攻门尝试，马拉加 则有 3 次射门回应；门将表现同样抢眼，例如第 23' 分钟的扑救（Dani Olmo（巴塞罗那）在禁区外右脚射门，被 Alfonso Herrero 在左下角扑出，Karim Adeyemi助攻）；身体对抗方面，上半场出现牌面判罚：45' Rafa Rodríguez 领到黄牌、45'+2' Alfonso Herrero 领到黄牌。半场哨响时，场上比分为 马拉加 0-3 巴塞罗那。",
+        "second_half": "易边再战，比赛悬念与节奏在下半场进一步升级：76' Gabriel Jesus 破门得分（João Cancelo 助攻）；80' Gabriel Jesus 破门得分（Karim Adeyemi 助攻）；85' Karim Adeyemi 破门得分（Alejandro Balde 助攻）。 巴萨教练组先后完成 5 次换人调整，具体为：45' Marc Bernal 替补登场，换下 Rodri；58' João Cancelo 替补登场，换下 Fermín López；58' Gabriel Jesus 替补登场，换下 Anthony Gordon；58' Alejandro Balde 替补登场，换下 Eric García；74' Gavi 替补登场，换下 Raphinha；对手马拉加也派出 5 名替补寻找变招（包括 45' Joaquín Muñoz 替补登场，换下 Daniel Lorenzo；55' David Larrubia 替补登场，换下 Juan Cruz；55' Jens Cajuste 替补登场，换下 Rafa Rodríguez）；下半场第 63' 分钟皮球击中门框（Adrián Niño（马拉加）在禁区中路右脚射门击中横梁，Chupe助攻（快速反击配合））；下半场共产生 2 次牌面判罚。"
+      }
+    },
     {
       "id": "401915285",
       "schema_version": 4,
