@@ -905,7 +905,7 @@
     "position_cn": "后卫",
     "espn_url": "https://www.espn.com/soccer/player/_/id/94947/alex-campos",
     "fetched_at": "2026-11-30T15:03:36.560685+00:00",
-    "photo_checked_at": "2026-11-30T15:03:38.683105+00:00"
+    "photo_checked_at": "2026-12-14T22:05:07.213164+00:00"
   },
   "376423": {
     "id": "376423",
@@ -1545,7 +1545,12 @@
     "position_cn": "中场",
     "espn_url": "https://www.espn.com/soccer/player/_/id/290802/johnny-cardoso",
     "fetched_at": "2026-11-30T15:08:23.729198+00:00",
-    "photo_checked_at": "2026-11-30T15:09:00.974697+00:00"
+    "photo_checked_at": "2026-12-14T22:05:05.444558+00:00",
+    "photo_small": "https://r2.thesportsdb.com/images/media/player/cutout/d79fh71794946966.png/small",
+    "photo_large": "https://r2.thesportsdb.com/images/media/player/cutout/d79fh71794946966.png/medium",
+    "photo_source": "TheSportsDB",
+    "tsdb_dob": "2001-09-20",
+    "tsdb_nationality": "United States"
   },
   "274911": {
     "id": "274911",
@@ -1851,7 +1856,7 @@
     "position_cn": "前锋",
     "espn_url": "https://www.espn.com/soccer/player/_/id/382839/alysson",
     "fetched_at": "2026-11-30T15:14:10.426742+00:00",
-    "photo_checked_at": "2026-11-30T15:14:15.219382+00:00"
+    "photo_checked_at": "2026-12-14T22:05:09.168371+00:00"
   },
   "174550": {
     "id": "174550",
