@@ -1,7 +1,3647 @@
 {
-  "updated_at": "2026-12-16 00:30",
+  "updated_at": "2026-12-16 15:54",
   "upcoming": [],
   "matches": [
+    {
+      "id": "401938080",
+      "schema_version": 4,
+      "date_utc": "2026-12-15T20:00Z",
+      "date_beijing": "2026-12-16 04:00",
+      "competition": "Spanish Copa del Rey",
+      "competition_cn": "Spanish Copa del Rey",
+      "venue": "Ibercaja Estadio · Zaragoza",
+      "attendance": null,
+      "status": "终场",
+      "home": {
+        "id": "91",
+        "name": "Real Zaragoza",
+        "cn_name": "Real Zaragoza",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/91.png",
+        "score": 0,
+        "shootout_score": null,
+        "is_barca": false
+      },
+      "away": {
+        "id": "83",
+        "name": "Barcelona",
+        "cn_name": "巴塞罗那",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+        "score": 3,
+        "shootout_score": null,
+        "is_barca": true
+      },
+      "barca_result": "win",
+      "key_events": [
+        {
+          "minute": "7'",
+          "base_min": 7,
+          "added_min": 0,
+          "pos": 7,
+          "half": 1,
+          "kind": "goal",
+          "label": "头球破门",
+          "team": "巴塞罗那",
+          "is_home": false,
+          "is_away": true,
+          "is_barca": true,
+          "players": [
+            "Gabriel Jesus",
+            "João Cancelo"
+          ],
+          "desc": "Gabriel Jesus 头球破门（João Cancelo 助攻）",
+          "video_id": "50791459"
+        },
+        {
+          "minute": "10'",
+          "base_min": 10,
+          "added_min": 0,
+          "pos": 10,
+          "half": 1,
+          "kind": "yellow",
+          "label": "黄牌",
+          "team": "Real Zaragoza",
+          "is_home": true,
+          "is_away": false,
+          "is_barca": false,
+          "players": [
+            "Yussif Saidu"
+          ],
+          "desc": "Yussif Saidu 领到黄牌",
+          "video_id": ""
+        },
+        {
+          "minute": "12'",
+          "base_min": 12,
+          "added_min": 0,
+          "pos": 12,
+          "half": 1,
+          "kind": "goal",
+          "label": "头球破门",
+          "team": "巴塞罗那",
+          "is_home": false,
+          "is_away": true,
+          "is_barca": true,
+          "players": [
+            "Karim Adeyemi",
+            "João Cancelo"
+          ],
+          "desc": "Karim Adeyemi 头球破门（João Cancelo 助攻）",
+          "video_id": "50791479"
+        },
+        {
+          "minute": "42'",
+          "base_min": 42,
+          "added_min": 0,
+          "pos": 42,
+          "half": 1,
+          "kind": "goal",
+          "label": "头球破门",
+          "team": "巴塞罗那",
+          "is_home": false,
+          "is_away": true,
+          "is_barca": true,
+          "players": [
+            "Gabriel Jesus",
+            "João Cancelo"
+          ],
+          "desc": "Gabriel Jesus 头球破门（João Cancelo 助攻）",
+          "video_id": "50791859"
+        },
+        {
+          "minute": "43'",
+          "base_min": 43,
+          "added_min": 0,
+          "pos": 43,
+          "half": 1,
+          "kind": "yellow",
+          "label": "黄牌",
+          "team": "Real Zaragoza",
+          "is_home": true,
+          "is_away": false,
+          "is_barca": false,
+          "players": [
+            "Diego González"
+          ],
+          "desc": "Diego González 领到黄牌",
+          "video_id": ""
+        },
+        {
+          "minute": "45'",
+          "base_min": 45,
+          "added_min": 0,
+          "pos": 48,
+          "half": 2,
+          "kind": "sub",
+          "label": "换人",
+          "team": "Real Zaragoza",
+          "is_home": true,
+          "is_away": false,
+          "is_barca": false,
+          "players": [
+            "Iker Vadillo",
+            "Pau Sans"
+          ],
+          "desc": "Iker Vadillo 替补登场，换下 Pau Sans",
+          "video_id": ""
+        },
+        {
+          "minute": "45'",
+          "base_min": 45,
+          "added_min": 0,
+          "pos": 48,
+          "half": 2,
+          "kind": "sub",
+          "label": "换人",
+          "team": "Real Zaragoza",
+          "is_home": true,
+          "is_away": false,
+          "is_barca": false,
+          "players": [
+            "Diego Monzón",
+            "Peter Ademo"
+          ],
+          "desc": "Diego Monzón 替补登场，换下 Peter Ademo",
+          "video_id": ""
+        },
+        {
+          "minute": "45'",
+          "base_min": 45,
+          "added_min": 0,
+          "pos": 48,
+          "half": 2,
+          "kind": "sub",
+          "label": "换人",
+          "team": "巴塞罗那",
+          "is_home": false,
+          "is_away": true,
+          "is_barca": true,
+          "players": [
+            "Anthony Gordon",
+            "Karim Adeyemi"
+          ],
+          "desc": "Anthony Gordon 替补登场，换下 Karim Adeyemi",
+          "video_id": ""
+        },
+        {
+          "minute": "45'",
+          "base_min": 45,
+          "added_min": 0,
+          "pos": 48,
+          "half": 2,
+          "kind": "sub",
+          "label": "换人",
+          "team": "巴塞罗那",
+          "is_home": false,
+          "is_away": true,
+          "is_barca": true,
+          "players": [
+            "Orian Goren",
+            "Dani Olmo"
+          ],
+          "desc": "Orian Goren 替补登场，换下 Dani Olmo",
+          "video_id": ""
+        },
+        {
+          "minute": "48'",
+          "base_min": 48,
+          "added_min": 0,
+          "pos": 51,
+          "half": 2,
+          "kind": "yellow",
+          "label": "黄牌",
+          "team": "Real Zaragoza",
+          "is_home": true,
+          "is_away": false,
+          "is_barca": false,
+          "players": [
+            "Jaime Tobajas"
+          ],
+          "desc": "Jaime Tobajas 领到黄牌",
+          "video_id": ""
+        },
+        {
+          "minute": "60'",
+          "base_min": 60,
+          "added_min": 0,
+          "pos": 63,
+          "half": 2,
+          "kind": "sub",
+          "label": "换人",
+          "team": "Real Zaragoza",
+          "is_home": true,
+          "is_away": false,
+          "is_barca": false,
+          "players": [
+            "Edu Espiau",
+            "Hugo Pinilla"
+          ],
+          "desc": "Edu Espiau 替补登场，换下 Hugo Pinilla",
+          "video_id": ""
+        },
+        {
+          "minute": "60'",
+          "base_min": 60,
+          "added_min": 0,
+          "pos": 63,
+          "half": 2,
+          "kind": "sub",
+          "label": "换人",
+          "team": "Real Zaragoza",
+          "is_home": true,
+          "is_away": false,
+          "is_barca": false,
+          "players": [
+            "Rubén Díez Adán",
+            "Jaime Tobajas"
+          ],
+          "desc": "Rubén Díez Adán 替补登场，换下 Jaime Tobajas",
+          "video_id": ""
+        },
+        {
+          "minute": "63'",
+          "base_min": 63,
+          "added_min": 0,
+          "pos": 66,
+          "half": 2,
+          "kind": "yellow",
+          "label": "黄牌",
+          "team": "巴塞罗那",
+          "is_home": false,
+          "is_away": true,
+          "is_barca": true,
+          "players": [
+            "Alejandro Balde"
+          ],
+          "desc": "Alejandro Balde 领到黄牌",
+          "video_id": ""
+        },
+        {
+          "minute": "66'",
+          "base_min": 66,
+          "added_min": 0,
+          "pos": 69,
+          "half": 2,
+          "kind": "red",
+          "label": "红牌",
+          "team": "巴塞罗那",
+          "is_home": false,
+          "is_away": true,
+          "is_barca": true,
+          "players": [
+            "João Cancelo"
+          ],
+          "desc": "João Cancelo 被红牌罚下",
+          "video_id": ""
+        },
+        {
+          "minute": "69'",
+          "base_min": 69,
+          "added_min": 0,
+          "pos": 72,
+          "half": 2,
+          "kind": "yellow",
+          "label": "黄牌",
+          "team": "Real Zaragoza",
+          "is_home": true,
+          "is_away": false,
+          "is_barca": false,
+          "players": [
+            "Iker Vadillo"
+          ],
+          "desc": "Iker Vadillo 领到黄牌",
+          "video_id": ""
+        },
+        {
+          "minute": "74'",
+          "base_min": 74,
+          "added_min": 0,
+          "pos": 77,
+          "half": 2,
+          "kind": "sub",
+          "label": "换人",
+          "team": "巴塞罗那",
+          "is_home": false,
+          "is_away": true,
+          "is_barca": true,
+          "players": [
+            "Gerard Martín",
+            "Gavi"
+          ],
+          "desc": "Gerard Martín 替补登场，换下 Gavi",
+          "video_id": ""
+        },
+        {
+          "minute": "76'",
+          "base_min": 76,
+          "added_min": 0,
+          "pos": 79,
+          "half": 2,
+          "kind": "sub",
+          "label": "换人",
+          "team": "Real Zaragoza",
+          "is_home": true,
+          "is_away": false,
+          "is_barca": false,
+          "players": [
+            "Jaume Jardi",
+            "Marcos Cuenca"
+          ],
+          "desc": "Jaume Jardi 替补登场，换下 Marcos Cuenca",
+          "video_id": ""
+        },
+        {
+          "minute": "82'",
+          "base_min": 82,
+          "added_min": 0,
+          "pos": 85,
+          "half": 2,
+          "kind": "sub",
+          "label": "换人",
+          "team": "巴塞罗那",
+          "is_home": false,
+          "is_away": true,
+          "is_barca": true,
+          "players": [
+            "Álex Campos",
+            "Brian Fariñas"
+          ],
+          "desc": "Álex Campos 替补登场，换下 Brian Fariñas",
+          "video_id": ""
+        },
+        {
+          "minute": "83'",
+          "base_min": 83,
+          "added_min": 0,
+          "pos": 86,
+          "half": 2,
+          "kind": "sub",
+          "label": "换人",
+          "team": "巴塞罗那",
+          "is_home": false,
+          "is_away": true,
+          "is_barca": true,
+          "players": [
+            "Fermín López",
+            "Alejandro Balde"
+          ],
+          "desc": "Fermín López 替补登场，换下 Alejandro Balde",
+          "video_id": ""
+        }
+      ],
+      "videos": [
+        {
+          "id": "50792454",
+          "title": "Real Zaragoza vs. Barcelona - Game Highlights",
+          "duration": 71,
+          "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/a23226a8-8537-4d38-834d-c07c9cac89c0/a23226a8-8537-4d38-834d-c07c9cac89c0.jpg",
+          "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/a23226a8-8537-4d38-834d-c07c9cac89c0/a23226a8-8537-4d38-834d-c07c9cac89c0.mp4",
+          "web": "https://www.espn.com/video/clip/_/id/50792454/real-zaragoza-vs-barcelona-game-highlights",
+          "kind": "highlights",
+          "pos": null,
+          "minute": "",
+          "label": "全场集锦"
+        },
+        {
+          "id": "50791459",
+          "title": "Gabriel Jesus slots in the goal for Barcelona",
+          "duration": 50,
+          "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/cb19ffc0-8942-424d-800a-a2f7dbff4d58/cb19ffc0-8942-424d-800a-a2f7dbff4d58.jpg",
+          "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/cb19ffc0-8942-424d-800a-a2f7dbff4d58/cb19ffc0-8942-424d-800a-a2f7dbff4d58.mp4",
+          "web": "https://www.espn.com/video/clip/_/id/50791459/gabriel-jesus-slots-goal-barcelona",
+          "kind": "goal",
+          "pos": 7,
+          "minute": "7'",
+          "label": "7' Gabriel Jesus 进球"
+        },
+        {
+          "id": "50791479",
+          "title": "Karim Adeyemi slots in the goal for Barcelona",
+          "duration": 45,
+          "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/5584791c-3e4e-40ab-8e75-9228d5f12a23/5584791c-3e4e-40ab-8e75-9228d5f12a23.jpg",
+          "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/5584791c-3e4e-40ab-8e75-9228d5f12a23/5584791c-3e4e-40ab-8e75-9228d5f12a23.mp4",
+          "web": "https://www.espn.com/video/clip/_/id/50791479/karim-adeyemi-slots-goal-barcelona",
+          "kind": "goal",
+          "pos": 12,
+          "minute": "12'",
+          "label": "12' Karim Adeyemi 进球"
+        },
+        {
+          "id": "50791859",
+          "title": "Gabriel Jesus gets on the scoresheet for Barcelona",
+          "duration": 36,
+          "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/8be5ce08-9b47-4f3a-85d7-3ae4fa87528a/8be5ce08-9b47-4f3a-85d7-3ae4fa87528a.jpg",
+          "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/8be5ce08-9b47-4f3a-85d7-3ae4fa87528a/8be5ce08-9b47-4f3a-85d7-3ae4fa87528a.mp4",
+          "web": "https://www.espn.com/video/clip/_/id/50791859/gabriel-jesus-gets-scoresheet-barcelona",
+          "kind": "goal",
+          "pos": 42,
+          "minute": "42'",
+          "label": "42' Gabriel Jesus 进球"
+        },
+        {
+          "id": "50791811",
+          "title": "Joan Garcia makes a nice stop",
+          "duration": 14,
+          "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/22e140b7-6d86-4a21-8ca4-2feeeca5cba3/22e140b7-6d86-4a21-8ca4-2feeeca5cba3.jpg",
+          "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/22e140b7-6d86-4a21-8ca4-2feeeca5cba3/22e140b7-6d86-4a21-8ca4-2feeeca5cba3.mp4",
+          "web": "https://www.espn.com/video/clip/_/id/50791811/joan-garcia-makes-nice-stop",
+          "kind": "other",
+          "pos": null,
+          "minute": "",
+          "label": "赛后视频"
+        },
+        {
+          "id": "50791855",
+          "title": "Anartz Peña denies Barcelona with save",
+          "duration": 13,
+          "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/835dbfce-432e-423d-b33c-84fdb8972ee1/835dbfce-432e-423d-b33c-84fdb8972ee1.jpg",
+          "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/835dbfce-432e-423d-b33c-84fdb8972ee1/835dbfce-432e-423d-b33c-84fdb8972ee1.mp4",
+          "web": "https://www.espn.com/video/clip/_/id/50791855/anartz-pena-denies-barcelona-save",
+          "kind": "other",
+          "pos": null,
+          "minute": "",
+          "label": "赛后视频"
+        },
+        {
+          "id": "50792132",
+          "title": "Joan Garcia denies Real Zaragoza with save",
+          "duration": 5,
+          "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/7d069378-004b-4c86-8978-3796ceaf403a/7d069378-004b-4c86-8978-3796ceaf403a.jpg",
+          "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/7d069378-004b-4c86-8978-3796ceaf403a/7d069378-004b-4c86-8978-3796ceaf403a.mp4",
+          "web": "https://www.espn.com/video/clip/_/id/50792132/joan-garcia-denies-real-zaragoza-save",
+          "kind": "other",
+          "pos": null,
+          "minute": "",
+          "label": "赛后视频"
+        },
+        {
+          "id": "50792167",
+          "title": "João Cancelo sees red against Real Zaragoza",
+          "duration": 9,
+          "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/e55f286c-27cf-4b74-a642-6871c9eaa3de/e55f286c-27cf-4b74-a642-6871c9eaa3de.jpg",
+          "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/e55f286c-27cf-4b74-a642-6871c9eaa3de/e55f286c-27cf-4b74-a642-6871c9eaa3de.mp4",
+          "web": "https://www.espn.com/video/clip/_/id/50792167/joao-cancelo-sees-red-real-zaragoza",
+          "kind": "other",
+          "pos": null,
+          "minute": "",
+          "label": "赛后视频"
+        }
+      ],
+      "commentary": [
+        {
+          "pos": 0,
+          "minute": "",
+          "period": 1,
+          "side": "",
+          "kind": "info",
+          "play_id": "",
+          "players": [],
+          "cn": "双方首发名单公布，球员正在热身。",
+          "en": "Lineups are announced and players are warming up."
+        },
+        {
+          "pos": 0,
+          "minute": "",
+          "period": 1,
+          "side": "",
+          "kind": "info",
+          "play_id": "",
+          "players": [],
+          "cn": "上半场比赛开始。",
+          "en": "First Half begins."
+        },
+        {
+          "pos": 4,
+          "minute": "4'",
+          "period": 1,
+          "side": "away",
+          "kind": "offside",
+          "play_id": "56480062",
+          "players": [
+            "Marc Bernal"
+          ],
+          "cn": "巴塞罗那的 João Cancelo 越位。",
+          "en": "Offside, Barcelona. João Cancelo is caught offside."
+        },
+        {
+          "pos": 4,
+          "minute": "4'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56480159",
+          "players": [
+            "Jaime Tobajas",
+            "Dani Olmo"
+          ],
+          "cn": "Jaime Tobajas（Real Zaragoza）犯规。",
+          "en": "Foul by Jaime Tobajas (Real Zaragoza)."
+        },
+        {
+          "pos": 4,
+          "minute": "4'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56480159",
+          "players": [
+            "Jaime Tobajas",
+            "Dani Olmo"
+          ],
+          "cn": "Dani Olmo（巴塞罗那）在后场制造任意球。",
+          "en": "Dani Olmo (Barcelona) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 5,
+          "minute": "5'",
+          "period": 1,
+          "side": "away",
+          "kind": "corner",
+          "play_id": "56480135",
+          "players": [],
+          "cn": "巴塞罗那获得角球，Raúl Pereira 将球碰出底线。",
+          "en": "Corner, Barcelona. Conceded by Raúl Pereira."
+        },
+        {
+          "pos": 7,
+          "minute": "7'",
+          "period": 1,
+          "side": "away",
+          "kind": "goal",
+          "play_id": "56480329",
+          "players": [
+            "Gabriel Jesus",
+            "João Cancelo"
+          ],
+          "cn": "进球！Gabriel Jesus（巴塞罗那）在小禁区右侧头球攻门破门，皮球钻入球门右下角，João Cancelo传中助攻。比分变为 Real Zaragoza 0-1 巴塞罗那。",
+          "en": "Goal! Real Zaragoza 0, Barcelona 1. Gabriel Jesus (Barcelona) header from the right side of the six yard box to the bottom right corner. Assisted by João Cancelo with a cross."
+        },
+        {
+          "pos": 8,
+          "minute": "8'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56480445",
+          "players": [
+            "Marc Bernal",
+            "Yussif Saidu"
+          ],
+          "cn": "Yussif Saidu（Real Zaragoza）在右路制造任意球。",
+          "en": "Yussif Saidu (Real Zaragoza) wins a free kick on the right wing."
+        },
+        {
+          "pos": 8,
+          "minute": "8'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56480445",
+          "players": [
+            "Marc Bernal",
+            "Yussif Saidu"
+          ],
+          "cn": "Marc Bernal（巴塞罗那）犯规。",
+          "en": "Foul by Marc Bernal (Barcelona)."
+        },
+        {
+          "pos": 9,
+          "minute": "9'",
+          "period": 1,
+          "side": "home",
+          "kind": "corner",
+          "play_id": "56480453",
+          "players": [],
+          "cn": "Real Zaragoza获得角球，Eric García 将球碰出底线。",
+          "en": "Corner, Real Zaragoza. Conceded by Eric García."
+        },
+        {
+          "pos": 10,
+          "minute": "10'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56480521",
+          "players": [
+            "Yussif Saidu",
+            "Gabriel Jesus"
+          ],
+          "cn": "Yussif Saidu（Real Zaragoza）犯规。",
+          "en": "Foul by Yussif Saidu (Real Zaragoza)."
+        },
+        {
+          "pos": 10,
+          "minute": "10'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56480521",
+          "players": [
+            "Yussif Saidu",
+            "Gabriel Jesus"
+          ],
+          "cn": "Gabriel Jesus（巴塞罗那）在后场制造任意球。",
+          "en": "Gabriel Jesus (Barcelona) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 10,
+          "minute": "10'",
+          "period": 1,
+          "side": "home",
+          "kind": "yellow",
+          "play_id": "56480522",
+          "players": [
+            "Yussif Saidu"
+          ],
+          "cn": "Yussif Saidu（Real Zaragoza）吃到黄牌（恶意犯规）。",
+          "en": "Yussif Saidu (Real Zaragoza) is shown the yellow card for a bad foul."
+        },
+        {
+          "pos": 12,
+          "minute": "12'",
+          "period": 1,
+          "side": "away",
+          "kind": "goal",
+          "play_id": "56480721",
+          "players": [
+            "Karim Adeyemi",
+            "João Cancelo"
+          ],
+          "cn": "进球！Karim Adeyemi（巴塞罗那）在禁区中路头球攻门破门，皮球钻入球门右下角，João Cancelo传中助攻。比分变为 Real Zaragoza 0-2 巴塞罗那。",
+          "en": "Goal! Real Zaragoza 0, Barcelona 2. Karim Adeyemi (Barcelona) header from the centre of the box to the bottom right corner. Assisted by João Cancelo with a cross."
+        },
+        {
+          "pos": 13,
+          "minute": "13'",
+          "period": 1,
+          "side": "home",
+          "kind": "corner",
+          "play_id": "56480835",
+          "players": [],
+          "cn": "Real Zaragoza获得角球，Jules Koundé 将球碰出底线。",
+          "en": "Corner, Real Zaragoza. Conceded by Jules Koundé."
+        },
+        {
+          "pos": 16,
+          "minute": "16'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56480982",
+          "players": [
+            "Rubén Iranzo",
+            "Dani Olmo"
+          ],
+          "cn": "Rubo（Real Zaragoza）犯规。",
+          "en": "Foul by Rubo (Real Zaragoza)."
+        },
+        {
+          "pos": 16,
+          "minute": "16'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56480982",
+          "players": [
+            "Rubén Iranzo",
+            "Dani Olmo"
+          ],
+          "cn": "Dani Olmo（巴塞罗那）在前场制造任意球。",
+          "en": "Dani Olmo (Barcelona) wins a free kick in the attacking half."
+        },
+        {
+          "pos": 17,
+          "minute": "17'",
+          "period": 1,
+          "side": "home",
+          "kind": "corner",
+          "play_id": "56481110",
+          "players": [],
+          "cn": "Real Zaragoza获得角球，Jules Koundé 将球碰出底线。",
+          "en": "Corner, Real Zaragoza. Conceded by Jules Koundé."
+        },
+        {
+          "pos": 18,
+          "minute": "18'",
+          "period": 1,
+          "side": "home",
+          "kind": "shot_off",
+          "play_id": "56481180",
+          "players": [
+            "Rubén Iranzo",
+            "Raúl Pereira"
+          ],
+          "cn": "Rubo（Real Zaragoza）在禁区中路头球攻门，偏出左侧门柱，Raúl Pereira传中助攻（角球配合）。",
+          "en": "Attempt missed. Rubo (Real Zaragoza) header from the centre of the box misses to the left. Assisted by Raúl Pereira with a cross following a corner."
+        },
+        {
+          "pos": 19,
+          "minute": "19'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56481191",
+          "players": [
+            "Hugo Pinilla",
+            "Dani Olmo"
+          ],
+          "cn": "Hugo Pinilla（Real Zaragoza）犯规。",
+          "en": "Foul by Hugo Pinilla (Real Zaragoza)."
+        },
+        {
+          "pos": 19,
+          "minute": "19'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56481191",
+          "players": [
+            "Hugo Pinilla",
+            "Dani Olmo"
+          ],
+          "cn": "Dani Olmo（巴塞罗那）在后场制造任意球。",
+          "en": "Dani Olmo (Barcelona) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 21,
+          "minute": "21'",
+          "period": 1,
+          "side": "away",
+          "kind": "shot_on",
+          "play_id": "56481365",
+          "players": [
+            "Dani Olmo",
+            "Gabriel Jesus"
+          ],
+          "cn": "Dani Olmo（巴塞罗那）在禁区中路右脚射门，被 Anartz Peña 在左下角扑出，Gabriel Jesus助攻。",
+          "en": "Attempt saved. Dani Olmo (Barcelona) right footed shot from the centre of the box is saved in the bottom left corner by Anartz Peña (Real Zaragoza). Assisted by Gabriel Jesus."
+        },
+        {
+          "pos": 21,
+          "minute": "21'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56481427",
+          "players": [
+            "Gabriel Jesus",
+            "Jaime Tobajas"
+          ],
+          "cn": "Jaime Tobajas（Real Zaragoza）在后场制造任意球。",
+          "en": "Jaime Tobajas (Real Zaragoza) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 21,
+          "minute": "21'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56481427",
+          "players": [
+            "Gabriel Jesus",
+            "Jaime Tobajas"
+          ],
+          "cn": "Gabriel Jesus（巴塞罗那）犯规。",
+          "en": "Foul by Gabriel Jesus (Barcelona)."
+        },
+        {
+          "pos": 25,
+          "minute": "25'",
+          "period": 1,
+          "side": "away",
+          "kind": "offside",
+          "play_id": "56481670",
+          "players": [
+            "Dani Olmo"
+          ],
+          "cn": "巴塞罗那的 Brian Fariñas 越位。",
+          "en": "Offside, Barcelona. Brian Fariñas is caught offside."
+        },
+        {
+          "pos": 25,
+          "minute": "25'",
+          "period": 1,
+          "side": "away",
+          "kind": "corner",
+          "play_id": "56481823",
+          "players": [],
+          "cn": "巴塞罗那获得角球，Raúl Pereira 将球碰出底线。",
+          "en": "Corner, Barcelona. Conceded by Raúl Pereira."
+        },
+        {
+          "pos": 28,
+          "minute": "28'",
+          "period": 1,
+          "side": "home",
+          "kind": "shot_blocked",
+          "play_id": "56481956",
+          "players": [
+            "Raúl Pereira",
+            "Jaime Tobajas"
+          ],
+          "cn": "Raúl Pereira（Real Zaragoza）在禁区左侧左脚射门，被防守球员封堵，Jaime Tobajas助攻。",
+          "en": "Attempt blocked. Raúl Pereira (Real Zaragoza) left footed shot from the left side of the box is blocked. Assisted by Jaime Tobajas."
+        },
+        {
+          "pos": 28,
+          "minute": "28'",
+          "period": 1,
+          "side": "home",
+          "kind": "corner",
+          "play_id": "56481958",
+          "players": [],
+          "cn": "Real Zaragoza获得角球，Jules Koundé 将球碰出底线。",
+          "en": "Corner, Real Zaragoza. Conceded by Jules Koundé."
+        },
+        {
+          "pos": 28,
+          "minute": "28'",
+          "period": 1,
+          "side": "home",
+          "kind": "shot_off",
+          "play_id": "56482086",
+          "players": [
+            "Hugo Pinilla"
+          ],
+          "cn": "Hugo Pinilla（Real Zaragoza）在禁区外右脚射门，偏出左侧门柱（角球机会）。",
+          "en": "Attempt missed. Hugo Pinilla (Real Zaragoza) right footed shot from outside the box misses to the left following a corner."
+        },
+        {
+          "pos": 28,
+          "minute": "28'",
+          "period": 1,
+          "side": "home",
+          "kind": "offside",
+          "play_id": "56482020",
+          "players": [
+            "Pau Sans"
+          ],
+          "cn": "Real Zaragoza的 Diego González 越位。",
+          "en": "Offside, Real Zaragoza. Diego González is caught offside."
+        },
+        {
+          "pos": 31,
+          "minute": "31'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56482245",
+          "players": [
+            "Gabriel Jesus",
+            "Rubén Iranzo"
+          ],
+          "cn": "Rubo（Real Zaragoza）在前场制造任意球。",
+          "en": "Rubo (Real Zaragoza) wins a free kick in the attacking half."
+        },
+        {
+          "pos": 31,
+          "minute": "31'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56482245",
+          "players": [
+            "Gabriel Jesus",
+            "Rubén Iranzo"
+          ],
+          "cn": "Gabriel Jesus（巴塞罗那）危险动作。",
+          "en": "Dangerous play by Gabriel Jesus (Barcelona)."
+        },
+        {
+          "pos": 32,
+          "minute": "32'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56482273",
+          "players": [
+            "Jokin Gabilondo",
+            "João Cancelo"
+          ],
+          "cn": "Jokin Gabilondo（Real Zaragoza）犯规。",
+          "en": "Foul by Jokin Gabilondo (Real Zaragoza)."
+        },
+        {
+          "pos": 32,
+          "minute": "32'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56482273",
+          "players": [
+            "Jokin Gabilondo",
+            "João Cancelo"
+          ],
+          "cn": "João Cancelo（巴塞罗那）在后场制造任意球。",
+          "en": "João Cancelo (Barcelona) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 33,
+          "minute": "33'",
+          "period": 1,
+          "side": "home",
+          "kind": "shot_on",
+          "play_id": "56482307",
+          "players": [
+            "Peter Ademo",
+            "Pau Sans"
+          ],
+          "cn": "Peter Ademo（Real Zaragoza）在禁区外左脚射门，被 Joan García 在右下角扑出，Pau Sans助攻。",
+          "en": "Attempt saved. Peter Ademo (Real Zaragoza) left footed shot from outside the box is saved in the bottom right corner by Joan García (Barcelona). Assisted by Pau Sans."
+        },
+        {
+          "pos": 36,
+          "minute": "36'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56482584",
+          "players": [
+            "Jules Koundé",
+            "Jaime Tobajas"
+          ],
+          "cn": "Jaime Tobajas（Real Zaragoza）在后场制造任意球。",
+          "en": "Jaime Tobajas (Real Zaragoza) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 36,
+          "minute": "36'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56482584",
+          "players": [
+            "Jules Koundé",
+            "Jaime Tobajas"
+          ],
+          "cn": "Jules Koundé（巴塞罗那）犯规。",
+          "en": "Foul by Jules Koundé (Barcelona)."
+        },
+        {
+          "pos": 36,
+          "minute": "36'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56482625",
+          "players": [
+            "Marc Bernal",
+            "Yussif Saidu"
+          ],
+          "cn": "Yussif Saidu（Real Zaragoza）在后场制造任意球。",
+          "en": "Yussif Saidu (Real Zaragoza) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 36,
+          "minute": "36'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56482625",
+          "players": [
+            "Marc Bernal",
+            "Yussif Saidu"
+          ],
+          "cn": "Marc Bernal（巴塞罗那）犯规。",
+          "en": "Foul by Marc Bernal (Barcelona)."
+        },
+        {
+          "pos": 38,
+          "minute": "38'",
+          "period": 1,
+          "side": "away",
+          "kind": "corner",
+          "play_id": "56482643",
+          "players": [],
+          "cn": "巴塞罗那获得角球，Marcos Cuenca 将球碰出底线。",
+          "en": "Corner, Barcelona. Conceded by Marcos Cuenca."
+        },
+        {
+          "pos": 38,
+          "minute": "38'",
+          "period": 1,
+          "side": "away",
+          "kind": "shot_off",
+          "play_id": "56482785",
+          "players": [
+            "Eric García",
+            "João Cancelo"
+          ],
+          "cn": "Eric García（巴塞罗那）在右侧小角度头球攻门，高出横梁，João Cancelo传中助攻。",
+          "en": "Attempt missed. Eric García (Barcelona) header from a difficult angle on the right is too high. Assisted by João Cancelo with a cross."
+        },
+        {
+          "pos": 40,
+          "minute": "40'",
+          "period": 1,
+          "side": "away",
+          "kind": "shot_on",
+          "play_id": "56482928",
+          "players": [
+            "Gabriel Jesus",
+            "Karim Adeyemi"
+          ],
+          "cn": "Gabriel Jesus（巴塞罗那）在右侧小角度右脚射门，被 Anartz Peña 在右上角扑出，Karim Adeyemi助攻。",
+          "en": "Attempt saved. Gabriel Jesus (Barcelona) right footed shot from a difficult angle on the right is saved in the top right corner by Anartz Peña (Real Zaragoza). Assisted by Karim Adeyemi."
+        },
+        {
+          "pos": 40,
+          "minute": "40'",
+          "period": 1,
+          "side": "away",
+          "kind": "corner",
+          "play_id": "56482930",
+          "players": [],
+          "cn": "巴塞罗那获得角球，Anartz Peña 将球碰出底线。",
+          "en": "Corner, Barcelona. Conceded by Anartz Peña."
+        },
+        {
+          "pos": 41,
+          "minute": "41'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56482958",
+          "players": [
+            "Jules Koundé",
+            "Jokin Gabilondo"
+          ],
+          "cn": "Jokin Gabilondo（Real Zaragoza）在后场制造任意球。",
+          "en": "Jokin Gabilondo (Real Zaragoza) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 41,
+          "minute": "41'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56482958",
+          "players": [
+            "Jules Koundé",
+            "Jokin Gabilondo"
+          ],
+          "cn": "Jules Koundé（巴塞罗那）犯规。",
+          "en": "Foul by Jules Koundé (Barcelona)."
+        },
+        {
+          "pos": 41,
+          "minute": "41'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56483051",
+          "players": [
+            "Diego González",
+            "Dani Olmo"
+          ],
+          "cn": "Diego González（Real Zaragoza）犯规。",
+          "en": "Foul by Diego González (Real Zaragoza)."
+        },
+        {
+          "pos": 41,
+          "minute": "41'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56483051",
+          "players": [
+            "Diego González",
+            "Dani Olmo"
+          ],
+          "cn": "Dani Olmo（巴塞罗那）在右路制造任意球。",
+          "en": "Dani Olmo (Barcelona) wins a free kick on the right wing."
+        },
+        {
+          "pos": 42,
+          "minute": "42'",
+          "period": 1,
+          "side": "away",
+          "kind": "goal",
+          "play_id": "56483053",
+          "players": [
+            "Gabriel Jesus",
+            "João Cancelo"
+          ],
+          "cn": "进球！Gabriel Jesus（巴塞罗那）在禁区中路头球攻门破门，皮球钻入球门左下角，João Cancelo传中助攻（定位球配合）。比分变为 Real Zaragoza 0-3 巴塞罗那。",
+          "en": "Goal! Real Zaragoza 0, Barcelona 3. Gabriel Jesus (Barcelona) header from the centre of the box to the bottom left corner. Assisted by João Cancelo with a cross following a set piece situation."
+        },
+        {
+          "pos": 43,
+          "minute": "43'",
+          "period": 1,
+          "side": "home",
+          "kind": "yellow",
+          "play_id": "56483073",
+          "players": [
+            "Diego González"
+          ],
+          "cn": "Diego González（Real Zaragoza）吃到黄牌。",
+          "en": "Diego González (Real Zaragoza) is shown the yellow card."
+        },
+        {
+          "pos": 44,
+          "minute": "44'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56483121",
+          "players": [
+            "Jaime Tobajas",
+            "Brian Fariñas"
+          ],
+          "cn": "Jaime Tobajas（Real Zaragoza）犯规。",
+          "en": "Foul by Jaime Tobajas (Real Zaragoza)."
+        },
+        {
+          "pos": 44,
+          "minute": "44'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56483121",
+          "players": [
+            "Jaime Tobajas",
+            "Brian Fariñas"
+          ],
+          "cn": "Brian Fariñas（巴塞罗那）在右路制造任意球。",
+          "en": "Brian Fariñas (Barcelona) wins a free kick on the right wing."
+        },
+        {
+          "pos": 45,
+          "minute": "45'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56483130",
+          "players": [
+            "Gabriel Jesus",
+            "Jokin Gabilondo"
+          ],
+          "cn": "Jokin Gabilondo（Real Zaragoza）在后场制造任意球。",
+          "en": "Jokin Gabilondo (Real Zaragoza) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 45,
+          "minute": "45'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56483130",
+          "players": [
+            "Gabriel Jesus",
+            "Jokin Gabilondo"
+          ],
+          "cn": "Gabriel Jesus（巴塞罗那）犯规。",
+          "en": "Foul by Gabriel Jesus (Barcelona)."
+        },
+        {
+          "pos": 46,
+          "minute": "45'+1'",
+          "period": 1,
+          "side": "",
+          "kind": "info",
+          "play_id": "",
+          "players": [],
+          "cn": "第四官员示意补时 3 分钟。",
+          "en": "Fourth official has announced 3 minutes of added time."
+        },
+        {
+          "pos": 46,
+          "minute": "45'+1'",
+          "period": 1,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56483303",
+          "players": [
+            "Yussif Saidu",
+            "Eric García"
+          ],
+          "cn": "Yussif Saidu（Real Zaragoza）犯规。",
+          "en": "Foul by Yussif Saidu (Real Zaragoza)."
+        },
+        {
+          "pos": 46,
+          "minute": "45'+1'",
+          "period": 1,
+          "side": "away",
+          "kind": "info",
+          "play_id": "56483296",
+          "players": [
+            "Eric García"
+          ],
+          "cn": "Eric García（巴塞罗那）在后场制造任意球。",
+          "en": "Eric García (Barcelona) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 48,
+          "minute": "45'+3'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56483351",
+          "players": [
+            "Marc Bernal",
+            "Pau Sans"
+          ],
+          "cn": "Pau Sans（Real Zaragoza）在后场制造任意球。",
+          "en": "Pau Sans (Real Zaragoza) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 48,
+          "minute": "45'+3'",
+          "period": 1,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56483351",
+          "players": [
+            "Marc Bernal",
+            "Pau Sans"
+          ],
+          "cn": "Marc Bernal（巴塞罗那）犯规。",
+          "en": "Foul by Marc Bernal (Barcelona)."
+        },
+        {
+          "pos": 48,
+          "minute": "45'+3'",
+          "period": 1,
+          "side": "",
+          "kind": "info",
+          "play_id": "56483352",
+          "players": [],
+          "cn": "上半场结束，比分 Real Zaragoza 0-3 巴塞罗那。",
+          "en": "First Half ends, Real Zaragoza 0, Barcelona 3."
+        },
+        {
+          "pos": 48,
+          "minute": "45'",
+          "period": 2,
+          "side": "home",
+          "kind": "sub",
+          "play_id": "56483588",
+          "players": [
+            "Iker Vadillo",
+            "Pau Sans"
+          ],
+          "cn": "Real Zaragoza换人：Iker Vadillo 替换 Pau Sans。",
+          "en": "Substitution, Real Zaragoza. Iker Vadillo replaces Pau Sans."
+        },
+        {
+          "pos": 48,
+          "minute": "45'",
+          "period": 2,
+          "side": "home",
+          "kind": "sub",
+          "play_id": "56483589",
+          "players": [
+            "Diego Monzón",
+            "Peter Ademo"
+          ],
+          "cn": "Real Zaragoza换人：Diego Monzón 替换 Peter Ademo。",
+          "en": "Substitution, Real Zaragoza. Diego Monzón replaces Peter Ademo."
+        },
+        {
+          "pos": 48,
+          "minute": "45'",
+          "period": 2,
+          "side": "",
+          "kind": "info",
+          "play_id": "",
+          "players": [],
+          "cn": "下半场比赛开始，当前比分 Real Zaragoza 0-3 巴塞罗那。",
+          "en": "Second Half begins Real Zaragoza 0, Barcelona 3."
+        },
+        {
+          "pos": 48,
+          "minute": "45'",
+          "period": 2,
+          "side": "away",
+          "kind": "sub",
+          "play_id": "56483590",
+          "players": [
+            "Anthony Gordon",
+            "Karim Adeyemi"
+          ],
+          "cn": "巴塞罗那换人：Anthony Gordon 替换 Karim Adeyemi。",
+          "en": "Substitution, Barcelona. Anthony Gordon replaces Karim Adeyemi."
+        },
+        {
+          "pos": 48,
+          "minute": "45'",
+          "period": 2,
+          "side": "away",
+          "kind": "sub",
+          "play_id": "56483591",
+          "players": [
+            "Orian Goren",
+            "Dani Olmo"
+          ],
+          "cn": "巴塞罗那换人：Orian Goren 替换 Dani Olmo。",
+          "en": "Substitution, Barcelona. Orian Goren replaces Dani Olmo."
+        },
+        {
+          "pos": 50,
+          "minute": "47'",
+          "period": 2,
+          "side": "away",
+          "kind": "corner",
+          "play_id": "56483565",
+          "players": [],
+          "cn": "巴塞罗那获得角球，Raúl Pereira 将球碰出底线。",
+          "en": "Corner, Barcelona. Conceded by Raúl Pereira."
+        },
+        {
+          "pos": 50,
+          "minute": "47'",
+          "period": 2,
+          "side": "away",
+          "kind": "offside",
+          "play_id": "56483611",
+          "players": [
+            "Gavi"
+          ],
+          "cn": "巴塞罗那的 João Cancelo 越位。",
+          "en": "Offside, Barcelona. João Cancelo is caught offside."
+        },
+        {
+          "pos": 51,
+          "minute": "48'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56483635",
+          "players": [
+            "Raúl Pereira",
+            "Marc Bernal"
+          ],
+          "cn": "Diego Monzón（Real Zaragoza）犯规。",
+          "en": "Foul by Diego Monzón (Real Zaragoza)."
+        },
+        {
+          "pos": 51,
+          "minute": "48'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56483635",
+          "players": [
+            "Raúl Pereira",
+            "Marc Bernal"
+          ],
+          "cn": "Marc Bernal（巴塞罗那）在右路制造任意球。",
+          "en": "Marc Bernal (Barcelona) wins a free kick on the right wing."
+        },
+        {
+          "pos": 51,
+          "minute": "48'",
+          "period": 2,
+          "side": "home",
+          "kind": "yellow",
+          "play_id": "56483698",
+          "players": [
+            "Jaime Tobajas"
+          ],
+          "cn": "Jaime Tobajas（Real Zaragoza）吃到黄牌。",
+          "en": "Jaime Tobajas (Real Zaragoza) is shown the yellow card."
+        },
+        {
+          "pos": 54,
+          "minute": "51'",
+          "period": 2,
+          "side": "home",
+          "kind": "shot_off",
+          "play_id": "56483826",
+          "players": [
+            "Yussif Saidu",
+            "Iker Vadillo"
+          ],
+          "cn": "Yussif Saidu（Real Zaragoza）在禁区中路右脚射门，偏出右侧门柱，Iker Vadillo传中助攻。",
+          "en": "Attempt missed. Yussif Saidu (Real Zaragoza) right footed shot from the centre of the box misses to the right. Assisted by Iker Vadillo with a cross."
+        },
+        {
+          "pos": 55,
+          "minute": "52'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56483909",
+          "players": [
+            "João Cancelo",
+            "Marcos Cuenca"
+          ],
+          "cn": "Marcos Cuenca（Real Zaragoza）在后场制造任意球。",
+          "en": "Marcos Cuenca (Real Zaragoza) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 55,
+          "minute": "52'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56483909",
+          "players": [
+            "João Cancelo",
+            "Marcos Cuenca"
+          ],
+          "cn": "João Cancelo（巴塞罗那）犯规。",
+          "en": "Foul by João Cancelo (Barcelona)."
+        },
+        {
+          "pos": 57,
+          "minute": "54'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56484052",
+          "players": [
+            "João Cancelo",
+            "Yussif Saidu"
+          ],
+          "cn": "Yussif Saidu（Real Zaragoza）在后场制造任意球。",
+          "en": "Yussif Saidu (Real Zaragoza) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 57,
+          "minute": "54'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56484052",
+          "players": [
+            "João Cancelo",
+            "Yussif Saidu"
+          ],
+          "cn": "João Cancelo（巴塞罗那）犯规。",
+          "en": "Foul by João Cancelo (Barcelona)."
+        },
+        {
+          "pos": 59,
+          "minute": "56'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56484234",
+          "players": [
+            "Diego Monzón",
+            "Gabriel Jesus"
+          ],
+          "cn": "Diego Monzón（Real Zaragoza）犯规。",
+          "en": "Foul by Diego Monzón (Real Zaragoza)."
+        },
+        {
+          "pos": 59,
+          "minute": "56'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56484234",
+          "players": [
+            "Diego Monzón",
+            "Gabriel Jesus"
+          ],
+          "cn": "Gabriel Jesus（巴塞罗那）在前场制造任意球。",
+          "en": "Gabriel Jesus (Barcelona) wins a free kick in the attacking half."
+        },
+        {
+          "pos": 60,
+          "minute": "57'",
+          "period": 2,
+          "side": "away",
+          "kind": "shot_blocked",
+          "play_id": "56484241",
+          "players": [
+            "Anthony Gordon",
+            "Gavi"
+          ],
+          "cn": "Anthony Gordon（巴塞罗那）在禁区中路右脚射门，被防守球员封堵，Gavi助攻。",
+          "en": "Attempt blocked. Anthony Gordon (Barcelona) right footed shot from the centre of the box is blocked. Assisted by Gavi."
+        },
+        {
+          "pos": 61,
+          "minute": "58'",
+          "period": 2,
+          "side": "away",
+          "kind": "offside",
+          "play_id": "56484359",
+          "players": [
+            "Gavi"
+          ],
+          "cn": "巴塞罗那的 João Cancelo 越位。",
+          "en": "Offside, Barcelona. João Cancelo is caught offside."
+        },
+        {
+          "pos": 62,
+          "minute": "59'",
+          "period": 2,
+          "side": "away",
+          "kind": "offside",
+          "play_id": "56484452",
+          "players": [
+            "Alejandro Balde"
+          ],
+          "cn": "巴塞罗那的 João Cancelo 越位。",
+          "en": "Offside, Barcelona. João Cancelo is caught offside."
+        },
+        {
+          "pos": 63,
+          "minute": "60'",
+          "period": 2,
+          "side": "home",
+          "kind": "sub",
+          "play_id": "56484537",
+          "players": [
+            "Edu Espiau",
+            "Hugo Pinilla"
+          ],
+          "cn": "Real Zaragoza换人：Edu Espiau 替换 Hugo Pinilla。",
+          "en": "Substitution, Real Zaragoza. Edu Espiau replaces Hugo Pinilla."
+        },
+        {
+          "pos": 63,
+          "minute": "60'",
+          "period": 2,
+          "side": "home",
+          "kind": "sub",
+          "play_id": "56484538",
+          "players": [
+            "Rubén Díez Adán",
+            "Jaime Tobajas"
+          ],
+          "cn": "Real Zaragoza换人：Jamelli 替换 Jaime Tobajas。",
+          "en": "Substitution, Real Zaragoza. Jamelli replaces Jaime Tobajas."
+        },
+        {
+          "pos": 64,
+          "minute": "61'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56484614",
+          "players": [
+            "Eric García",
+            "Edu Espiau"
+          ],
+          "cn": "Edu Espiau（Real Zaragoza）在后场制造任意球。",
+          "en": "Edu Espiau (Real Zaragoza) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 64,
+          "minute": "61'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56484614",
+          "players": [
+            "Eric García",
+            "Edu Espiau"
+          ],
+          "cn": "Eric García（巴塞罗那）犯规。",
+          "en": "Foul by Eric García (Barcelona)."
+        },
+        {
+          "pos": 65,
+          "minute": "62'",
+          "period": 2,
+          "side": "away",
+          "kind": "offside",
+          "play_id": "56484632",
+          "players": [
+            "João Cancelo"
+          ],
+          "cn": "巴塞罗那的 Gabriel Jesus 越位。",
+          "en": "Offside, Barcelona. Gabriel Jesus is caught offside."
+        },
+        {
+          "pos": 66,
+          "minute": "63'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56484735",
+          "players": [
+            "Alejandro Balde",
+            "Marcos Cuenca"
+          ],
+          "cn": "Marcos Cuenca（Real Zaragoza）在右路制造任意球。",
+          "en": "Marcos Cuenca (Real Zaragoza) wins a free kick on the right wing."
+        },
+        {
+          "pos": 66,
+          "minute": "63'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56484735",
+          "players": [
+            "Alejandro Balde",
+            "Marcos Cuenca"
+          ],
+          "cn": "Alejandro Balde（巴塞罗那）犯规。",
+          "en": "Foul by Alejandro Balde (Barcelona)."
+        },
+        {
+          "pos": 66,
+          "minute": "63'",
+          "period": 2,
+          "side": "away",
+          "kind": "yellow",
+          "play_id": "56484736",
+          "players": [
+            "Alejandro Balde"
+          ],
+          "cn": "Alejandro Balde（巴塞罗那）吃到黄牌（恶意犯规）。",
+          "en": "Alejandro Balde (Barcelona) is shown the yellow card for a bad foul."
+        },
+        {
+          "pos": 67,
+          "minute": "64'",
+          "period": 2,
+          "side": "home",
+          "kind": "shot_on",
+          "play_id": "56484747",
+          "players": [
+            "Yussif Saidu",
+            "Rubén Díez Adán"
+          ],
+          "cn": "Yussif Saidu（Real Zaragoza）在禁区中路头球攻门，被 Joan García 在球门中路扑出，Jamelli传中助攻。",
+          "en": "Attempt saved. Yussif Saidu (Real Zaragoza) header from the centre of the box is saved in the centre of the goal by Joan García (Barcelona). Assisted by Jamelli with a cross."
+        },
+        {
+          "pos": 67,
+          "minute": "64'",
+          "period": 2,
+          "side": "home",
+          "kind": "corner",
+          "play_id": "56484749",
+          "players": [],
+          "cn": "Real Zaragoza获得角球，Eric García 将球碰出底线。",
+          "en": "Corner, Real Zaragoza. Conceded by Eric García."
+        },
+        {
+          "pos": 69,
+          "minute": "66'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56484889",
+          "players": [
+            "Gavi",
+            "Yussif Saidu"
+          ],
+          "cn": "Yussif Saidu（Real Zaragoza）在后场制造任意球。",
+          "en": "Yussif Saidu (Real Zaragoza) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 69,
+          "minute": "66'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56484889",
+          "players": [
+            "Gavi",
+            "Yussif Saidu"
+          ],
+          "cn": "Gavi（巴塞罗那）犯规。",
+          "en": "Foul by Gavi (Barcelona)."
+        },
+        {
+          "pos": 69,
+          "minute": "66'",
+          "period": 2,
+          "side": "away",
+          "kind": "red",
+          "play_id": "56484986",
+          "players": [
+            "João Cancelo"
+          ],
+          "cn": "João Cancelo（巴塞罗那）被直接红牌罚下。",
+          "en": "João Cancelo (Barcelona) is shown the red card."
+        },
+        {
+          "pos": 70,
+          "minute": "67'",
+          "period": 2,
+          "side": "home",
+          "kind": "shot_blocked",
+          "play_id": "56484995",
+          "players": [
+            "Edu Espiau",
+            "Marcos Cuenca"
+          ],
+          "cn": "Edu Espiau（Real Zaragoza）在禁区外右脚射门，被防守球员封堵，Marcos Cuenca助攻。",
+          "en": "Attempt blocked. Edu Espiau (Real Zaragoza) right footed shot from outside the box is blocked. Assisted by Marcos Cuenca."
+        },
+        {
+          "pos": 71,
+          "minute": "68'",
+          "period": 2,
+          "side": "home",
+          "kind": "shot_off",
+          "play_id": "56485100",
+          "players": [
+            "Diego Monzón"
+          ],
+          "cn": "Diego Monzón（Real Zaragoza）在禁区外左脚射门，高出并偏左。",
+          "en": "Attempt missed. Diego Monzón (Real Zaragoza) left footed shot from outside the box is high and wide to the left."
+        },
+        {
+          "pos": 72,
+          "minute": "69'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56485190",
+          "players": [
+            "Iker Vadillo",
+            "Brian Fariñas"
+          ],
+          "cn": "Iker Vadillo（Real Zaragoza）犯规。",
+          "en": "Foul by Iker Vadillo (Real Zaragoza)."
+        },
+        {
+          "pos": 72,
+          "minute": "69'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56485190",
+          "players": [
+            "Iker Vadillo",
+            "Brian Fariñas"
+          ],
+          "cn": "Brian Fariñas（巴塞罗那）在右路制造任意球。",
+          "en": "Brian Fariñas (Barcelona) wins a free kick on the right wing."
+        },
+        {
+          "pos": 72,
+          "minute": "69'",
+          "period": 2,
+          "side": "home",
+          "kind": "yellow",
+          "play_id": "56485263",
+          "players": [
+            "Iker Vadillo"
+          ],
+          "cn": "Iker Vadillo（Real Zaragoza）吃到黄牌（恶意犯规）。",
+          "en": "Iker Vadillo (Real Zaragoza) is shown the yellow card for a bad foul."
+        },
+        {
+          "pos": 77,
+          "minute": "74'",
+          "period": 2,
+          "side": "home",
+          "kind": "corner",
+          "play_id": "56485523",
+          "players": [],
+          "cn": "Real Zaragoza获得角球，Anthony Gordon 将球碰出底线。",
+          "en": "Corner, Real Zaragoza. Conceded by Anthony Gordon."
+        },
+        {
+          "pos": 77,
+          "minute": "74'",
+          "period": 2,
+          "side": "away",
+          "kind": "sub",
+          "play_id": "56485621",
+          "players": [
+            "Gerard Martín",
+            "Gavi"
+          ],
+          "cn": "巴塞罗那换人：Gerard Martín 替换 Gavi。",
+          "en": "Substitution, Barcelona. Gerard Martín replaces Gavi."
+        },
+        {
+          "pos": 79,
+          "minute": "76'",
+          "period": 2,
+          "side": "home",
+          "kind": "shot_off",
+          "play_id": "56485685",
+          "players": [
+            "Diego González",
+            "Marcos Cuenca"
+          ],
+          "cn": "Diego González（Real Zaragoza）在禁区外左脚射门，高出横梁，Marcos Cuenca助攻。",
+          "en": "Attempt missed. Diego González (Real Zaragoza) left footed shot from outside the box is too high. Assisted by Marcos Cuenca."
+        },
+        {
+          "pos": 79,
+          "minute": "76'",
+          "period": 2,
+          "side": "home",
+          "kind": "sub",
+          "play_id": "56485818",
+          "players": [
+            "Jaume Jardi",
+            "Marcos Cuenca"
+          ],
+          "cn": "Real Zaragoza换人：Jaume Jardí 替换 Marcos Cuenca。",
+          "en": "Substitution, Real Zaragoza. Jaume Jardí replaces Marcos Cuenca."
+        },
+        {
+          "pos": 80,
+          "minute": "77'",
+          "period": 2,
+          "side": "away",
+          "kind": "offside",
+          "play_id": "56485803",
+          "players": [
+            "Eric García"
+          ],
+          "cn": "巴塞罗那的 Anthony Gordon 越位。",
+          "en": "Offside, Barcelona. Anthony Gordon is caught offside."
+        },
+        {
+          "pos": 81,
+          "minute": "78'",
+          "period": 2,
+          "side": "home",
+          "kind": "shot_off",
+          "play_id": "56485816",
+          "players": [
+            "Yussif Saidu"
+          ],
+          "cn": "Yussif Saidu（Real Zaragoza）在禁区中路右脚射门，偏出左侧门柱。",
+          "en": "Attempt missed. Yussif Saidu (Real Zaragoza) right footed shot from the centre of the box misses to the left."
+        },
+        {
+          "pos": 81,
+          "minute": "78'",
+          "period": 2,
+          "side": "away",
+          "kind": "offside",
+          "play_id": "56485921",
+          "players": [
+            "Gerard Martín"
+          ],
+          "cn": "巴塞罗那的 Gabriel Jesus 越位。",
+          "en": "Offside, Barcelona. Gabriel Jesus is caught offside."
+        },
+        {
+          "pos": 85,
+          "minute": "82'",
+          "period": 2,
+          "side": "away",
+          "kind": "sub",
+          "play_id": "56486090",
+          "players": [
+            "Álex Campos",
+            "Brian Fariñas"
+          ],
+          "cn": "巴塞罗那换人：Álex Campos 替换 Brian Fariñas。",
+          "en": "Substitution, Barcelona. Álex Campos replaces Brian Fariñas."
+        },
+        {
+          "pos": 86,
+          "minute": "83'",
+          "period": 2,
+          "side": "away",
+          "kind": "sub",
+          "play_id": "56486332",
+          "players": [
+            "Fermín López",
+            "Alejandro Balde"
+          ],
+          "cn": "巴塞罗那换人：Fermín López 替换 Alejandro Balde。",
+          "en": "Substitution, Barcelona. Fermín López replaces Alejandro Balde."
+        },
+        {
+          "pos": 86,
+          "minute": "83'",
+          "period": 2,
+          "side": "home",
+          "kind": "shot_off",
+          "play_id": "56486247",
+          "players": [
+            "Diego Monzón"
+          ],
+          "cn": "Diego Monzón（Real Zaragoza）在禁区外左脚射门，偏出右侧门柱。",
+          "en": "Attempt missed. Diego Monzón (Real Zaragoza) left footed shot from outside the box misses to the right."
+        },
+        {
+          "pos": 87,
+          "minute": "84'",
+          "period": 2,
+          "side": "home",
+          "kind": "shot_on",
+          "play_id": "56486316",
+          "players": [
+            "Yussif Saidu",
+            "Jaume Jardi"
+          ],
+          "cn": "Yussif Saidu（Real Zaragoza）在禁区中路头球攻门，被 Joan García 在球门上沿扑出，Jaume Jardí传中助攻。",
+          "en": "Attempt saved. Yussif Saidu (Real Zaragoza) header from the centre of the box is saved in the top centre of the goal by Joan García (Barcelona). Assisted by Jaume Jardí with a cross."
+        },
+        {
+          "pos": 89,
+          "minute": "86'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56486459",
+          "players": [
+            "Diego González",
+            "Gabriel Jesus"
+          ],
+          "cn": "Diego González（Real Zaragoza）犯规。",
+          "en": "Foul by Diego González (Real Zaragoza)."
+        },
+        {
+          "pos": 89,
+          "minute": "86'",
+          "period": 2,
+          "side": "home",
+          "kind": "foul",
+          "play_id": "56486459",
+          "players": [
+            "Diego González",
+            "Gabriel Jesus"
+          ],
+          "cn": "Gabriel Jesus（巴塞罗那）在后场制造任意球。",
+          "en": "Gabriel Jesus (Barcelona) wins a free kick in the defensive half."
+        },
+        {
+          "pos": 90,
+          "minute": "87'",
+          "period": 2,
+          "side": "away",
+          "kind": "shot_on",
+          "play_id": "56486521",
+          "players": [
+            "Anthony Gordon",
+            "Fermín López"
+          ],
+          "cn": "Anthony Gordon（巴塞罗那）在禁区外右脚射门，被 Anartz Peña 在球门中路扑出，Fermín López直塞助攻。",
+          "en": "Attempt saved. Anthony Gordon (Barcelona) right footed shot from outside the box is saved in the centre of the goal by Anartz Peña (Real Zaragoza). Assisted by Fermín López with a through ball."
+        },
+        {
+          "pos": 93,
+          "minute": "90'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56486733",
+          "players": [
+            "Gerard Martín",
+            "Diego Monzón"
+          ],
+          "cn": "Diego Monzón（Real Zaragoza）在前场制造任意球。",
+          "en": "Diego Monzón (Real Zaragoza) wins a free kick in the attacking half."
+        },
+        {
+          "pos": 93,
+          "minute": "90'",
+          "period": 2,
+          "side": "away",
+          "kind": "foul",
+          "play_id": "56486733",
+          "players": [
+            "Gerard Martín",
+            "Diego Monzón"
+          ],
+          "cn": "Gerard Martín（巴塞罗那）犯规。",
+          "en": "Foul by Gerard Martín (Barcelona)."
+        },
+        {
+          "pos": 93,
+          "minute": "90'",
+          "period": 2,
+          "side": "home",
+          "kind": "corner",
+          "play_id": "56486765",
+          "players": [],
+          "cn": "Real Zaragoza获得角球，Álex Campos 将球碰出底线。",
+          "en": "Corner, Real Zaragoza. Conceded by Álex Campos."
+        },
+        {
+          "pos": 94,
+          "minute": "90'+1'",
+          "period": 2,
+          "side": "home",
+          "kind": "shot_off",
+          "play_id": "56486770",
+          "players": [
+            "Jaume Jardi"
+          ],
+          "cn": "Jaume Jardí（Real Zaragoza）在禁区外左脚射门，偏出右侧门柱（角球机会）。",
+          "en": "Attempt missed. Jaume Jardí (Real Zaragoza) left footed shot from outside the box misses to the right following a corner."
+        },
+        {
+          "pos": 94,
+          "minute": "90'+1'",
+          "period": 2,
+          "side": "",
+          "kind": "info",
+          "play_id": "",
+          "players": [],
+          "cn": "第四官员示意补时 3 分钟。",
+          "en": "Fourth official has announced 3 minutes of added time."
+        },
+        {
+          "pos": 95,
+          "minute": "90'+2'",
+          "period": 2,
+          "side": "away",
+          "kind": "shot_off",
+          "play_id": "56486928",
+          "players": [
+            "Anthony Gordon",
+            "Marc Bernal"
+          ],
+          "cn": "Anthony Gordon（巴塞罗那）在禁区外右脚射门，高出并偏右，Marc Bernal助攻。",
+          "en": "Attempt missed. Anthony Gordon (Barcelona) right footed shot from outside the box is high and wide to the right. Assisted by Marc Bernal."
+        },
+        {
+          "pos": 96,
+          "minute": "90'+3'",
+          "period": 2,
+          "side": "home",
+          "kind": "shot_off",
+          "play_id": "56487004",
+          "players": [
+            "Iker Vadillo",
+            "Edu Espiau"
+          ],
+          "cn": "Iker Vadillo（Real Zaragoza）在禁区外右脚射门，稍稍偏左，Edu Espiau助攻。",
+          "en": "Attempt missed. Iker Vadillo (Real Zaragoza) right footed shot from outside the box is close, but misses to the left. Assisted by Edu Espiau."
+        },
+        {
+          "pos": 97,
+          "minute": "90'+4'",
+          "period": 2,
+          "side": "",
+          "kind": "info",
+          "play_id": "56487011",
+          "players": [],
+          "cn": "下半场结束，比分 Real Zaragoza 0-3 巴塞罗那。",
+          "en": "Second Half ends, Real Zaragoza 0, Barcelona 3."
+        },
+        {
+          "pos": 97,
+          "minute": "",
+          "period": 2,
+          "side": "",
+          "kind": "info",
+          "play_id": "",
+          "players": [],
+          "cn": "全场比赛结束，最终比分 Real Zaragoza 0-3 巴塞罗那。",
+          "en": "Match ends, Real Zaragoza 0, Barcelona 3."
+        }
+      ],
+      "replay": {
+        "max_pos": 97,
+        "periods": [
+          {
+            "n": 1,
+            "start_pos": 0,
+            "start_base": 0,
+            "end_base": 45,
+            "added": 3
+          },
+          {
+            "n": 2,
+            "start_pos": 48,
+            "start_base": 45,
+            "end_base": 90,
+            "added": 4
+          }
+        ],
+        "momentum": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          2.42,
+          2.0,
+          6.58,
+          4.33,
+          1.25,
+          -0.0,
+          -0.58,
+          4.17,
+          1.08,
+          1.17,
+          1.08,
+          1.67,
+          -1.0,
+          -3.33,
+          -3.0,
+          -2.42,
+          1.67,
+          1.67,
+          1.83,
+          1.67,
+          4.17,
+          3.08,
+          2.0,
+          -5.5,
+          -4.83,
+          -4.17,
+          -4.5,
+          -3.67,
+          -5.25,
+          -3.33,
+          -2.58,
+          -0.83,
+          -0.25,
+          4.17,
+          3.83,
+          8.0,
+          7.83,
+          10.92,
+          8.33,
+          6.75,
+          5.17,
+          3.0,
+          1.67,
+          1.08,
+          0.75,
+          3.42,
+          3.75,
+          3.0,
+          2.25,
+          -0.5,
+          -0.33,
+          -0.75,
+          -0.17,
+          -0.0,
+          1.17,
+          3.17,
+          3.5,
+          3.75,
+          2.83,
+          2.5,
+          2.58,
+          0.67,
+          -4.75,
+          -4.17,
+          -2.92,
+          -4.25,
+          -5.17,
+          -2.58,
+          -1.33,
+          -0.92,
+          -0.5,
+          0.0,
+          -1.83,
+          -1.67,
+          -3.33,
+          -1.67,
+          -2.17,
+          -1.5,
+          -0.83,
+          -0.5,
+          -0.17,
+          -2.17,
+          -4.67,
+          -3.83,
+          -3.5,
+          0.42,
+          0.83,
+          1.25,
+          -1.67,
+          -3.58,
+          -1.17,
+          -3.17,
+          -2.33
+        ],
+        "tempo": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          2,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2,
+          2,
+          1,
+          2,
+          2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "delays": []
+      },
+      "stats_groups": [
+        {
+          "id": "attack",
+          "title": "进攻表现",
+          "rows": [
+            {
+              "key": "totalShots",
+              "label": "射门次数",
+              "home_display": "14",
+              "away_display": "9",
+              "home_num": 14.0,
+              "away_num": 9.0,
+              "home_pct": 60.9,
+              "away_pct": 39.1
+            },
+            {
+              "key": "shotsOnTarget",
+              "label": "射正次数",
+              "home_display": "3",
+              "away_display": "6",
+              "home_num": 3.0,
+              "away_num": 6.0,
+              "home_pct": 33.3,
+              "away_pct": 66.7
+            },
+            {
+              "key": "shotPct",
+              "label": "射正率",
+              "home_display": "21%",
+              "away_display": "67%",
+              "home_num": 21.4,
+              "away_num": 66.7,
+              "home_pct": 24.3,
+              "away_pct": 75.7
+            },
+            {
+              "key": "wonCorners",
+              "label": "角球",
+              "home_display": "7",
+              "away_display": "5",
+              "home_num": 7.0,
+              "away_num": 5.0,
+              "home_pct": 58.3,
+              "away_pct": 41.7
+            },
+            {
+              "key": "offsides",
+              "label": "越位",
+              "home_display": "1",
+              "away_display": "8",
+              "home_num": 1.0,
+              "away_num": 8.0,
+              "home_pct": 11.1,
+              "away_pct": 88.9
+            }
+          ]
+        },
+        {
+          "id": "passing",
+          "title": "传控组织",
+          "rows": [
+            {
+              "key": "possessionPct",
+              "label": "控球率",
+              "home_display": "34.3%",
+              "away_display": "65.7%",
+              "home_num": 34.3,
+              "away_num": 65.7,
+              "home_pct": 34.3,
+              "away_pct": 65.7
+            },
+            {
+              "key": "accuratePasses",
+              "label": "成功传球",
+              "home_display": "272",
+              "away_display": "622",
+              "home_num": 272.0,
+              "away_num": 622.0,
+              "home_pct": 30.4,
+              "away_pct": 69.6
+            },
+            {
+              "key": "totalPasses",
+              "label": "总传球数",
+              "home_display": "333",
+              "away_display": "667",
+              "home_num": 333.0,
+              "away_num": 667.0,
+              "home_pct": 33.3,
+              "away_pct": 66.7
+            },
+            {
+              "key": "passPct",
+              "label": "传球成功率",
+              "home_display": "80%",
+              "away_display": "90%",
+              "home_num": 80.0,
+              "away_num": 90.0,
+              "home_pct": 47.1,
+              "away_pct": 52.9
+            },
+            {
+              "key": "accurateCrosses",
+              "label": "成功传中",
+              "home_display": "5",
+              "away_display": "5",
+              "home_num": 5.0,
+              "away_num": 5.0,
+              "home_pct": 50.0,
+              "away_pct": 50.0
+            },
+            {
+              "key": "accurateLongBalls",
+              "label": "成功长传",
+              "home_display": "27",
+              "away_display": "37",
+              "home_num": 27.0,
+              "away_num": 37.0,
+              "home_pct": 42.2,
+              "away_pct": 57.8
+            }
+          ]
+        },
+        {
+          "id": "defense",
+          "title": "防守与纪律",
+          "rows": [
+            {
+              "key": "effectiveTackles",
+              "label": "成功抢断",
+              "home_display": "5",
+              "away_display": "8",
+              "home_num": 5.0,
+              "away_num": 8.0,
+              "home_pct": 38.5,
+              "away_pct": 61.5
+            },
+            {
+              "key": "interceptions",
+              "label": "拦截",
+              "home_display": "10",
+              "away_display": "3",
+              "home_num": 10.0,
+              "away_num": 3.0,
+              "home_pct": 76.9,
+              "away_pct": 23.1
+            },
+            {
+              "key": "effectiveClearance",
+              "label": "解围",
+              "home_display": "21",
+              "away_display": "27",
+              "home_num": 21.0,
+              "away_num": 27.0,
+              "home_pct": 43.8,
+              "away_pct": 56.2
+            },
+            {
+              "key": "saves",
+              "label": "门将扑救",
+              "home_display": "3",
+              "away_display": "3",
+              "home_num": 3.0,
+              "away_num": 3.0,
+              "home_pct": 50.0,
+              "away_pct": 50.0
+            },
+            {
+              "key": "foulsCommitted",
+              "label": "犯规",
+              "home_display": "12",
+              "away_display": "14",
+              "home_num": 12.0,
+              "away_num": 14.0,
+              "home_pct": 46.2,
+              "away_pct": 53.8
+            },
+            {
+              "key": "yellowCards",
+              "label": "黄牌",
+              "home_display": "4",
+              "away_display": "1",
+              "home_num": 4.0,
+              "away_num": 1.0,
+              "home_pct": 80.0,
+              "away_pct": 20.0
+            },
+            {
+              "key": "redCards",
+              "label": "红牌",
+              "home_display": "0",
+              "away_display": "1",
+              "home_num": 0.0,
+              "away_num": 1.0,
+              "home_pct": 0.0,
+              "away_pct": 100.0
+            }
+          ]
+        }
+      ],
+      "stats_flat": {
+        "totalShots": {
+          "key": "totalShots",
+          "label": "射门次数",
+          "home_display": "14",
+          "away_display": "9",
+          "home_num": 14.0,
+          "away_num": 9.0,
+          "home_pct": 60.9,
+          "away_pct": 39.1
+        },
+        "shotsOnTarget": {
+          "key": "shotsOnTarget",
+          "label": "射正次数",
+          "home_display": "3",
+          "away_display": "6",
+          "home_num": 3.0,
+          "away_num": 6.0,
+          "home_pct": 33.3,
+          "away_pct": 66.7
+        },
+        "shotPct": {
+          "key": "shotPct",
+          "label": "射正率",
+          "home_display": "21%",
+          "away_display": "67%",
+          "home_num": 21.4,
+          "away_num": 66.7,
+          "home_pct": 24.3,
+          "away_pct": 75.7
+        },
+        "wonCorners": {
+          "key": "wonCorners",
+          "label": "角球",
+          "home_display": "7",
+          "away_display": "5",
+          "home_num": 7.0,
+          "away_num": 5.0,
+          "home_pct": 58.3,
+          "away_pct": 41.7
+        },
+        "offsides": {
+          "key": "offsides",
+          "label": "越位",
+          "home_display": "1",
+          "away_display": "8",
+          "home_num": 1.0,
+          "away_num": 8.0,
+          "home_pct": 11.1,
+          "away_pct": 88.9
+        },
+        "possessionPct": {
+          "key": "possessionPct",
+          "label": "控球率",
+          "home_display": "34.3%",
+          "away_display": "65.7%",
+          "home_num": 34.3,
+          "away_num": 65.7,
+          "home_pct": 34.3,
+          "away_pct": 65.7
+        },
+        "accuratePasses": {
+          "key": "accuratePasses",
+          "label": "成功传球",
+          "home_display": "272",
+          "away_display": "622",
+          "home_num": 272.0,
+          "away_num": 622.0,
+          "home_pct": 30.4,
+          "away_pct": 69.6
+        },
+        "totalPasses": {
+          "key": "totalPasses",
+          "label": "总传球数",
+          "home_display": "333",
+          "away_display": "667",
+          "home_num": 333.0,
+          "away_num": 667.0,
+          "home_pct": 33.3,
+          "away_pct": 66.7
+        },
+        "passPct": {
+          "key": "passPct",
+          "label": "传球成功率",
+          "home_display": "80%",
+          "away_display": "90%",
+          "home_num": 80.0,
+          "away_num": 90.0,
+          "home_pct": 47.1,
+          "away_pct": 52.9
+        },
+        "accurateCrosses": {
+          "key": "accurateCrosses",
+          "label": "成功传中",
+          "home_display": "5",
+          "away_display": "5",
+          "home_num": 5.0,
+          "away_num": 5.0,
+          "home_pct": 50.0,
+          "away_pct": 50.0
+        },
+        "accurateLongBalls": {
+          "key": "accurateLongBalls",
+          "label": "成功长传",
+          "home_display": "27",
+          "away_display": "37",
+          "home_num": 27.0,
+          "away_num": 37.0,
+          "home_pct": 42.2,
+          "away_pct": 57.8
+        },
+        "effectiveTackles": {
+          "key": "effectiveTackles",
+          "label": "成功抢断",
+          "home_display": "5",
+          "away_display": "8",
+          "home_num": 5.0,
+          "away_num": 8.0,
+          "home_pct": 38.5,
+          "away_pct": 61.5
+        },
+        "interceptions": {
+          "key": "interceptions",
+          "label": "拦截",
+          "home_display": "10",
+          "away_display": "3",
+          "home_num": 10.0,
+          "away_num": 3.0,
+          "home_pct": 76.9,
+          "away_pct": 23.1
+        },
+        "effectiveClearance": {
+          "key": "effectiveClearance",
+          "label": "解围",
+          "home_display": "21",
+          "away_display": "27",
+          "home_num": 21.0,
+          "away_num": 27.0,
+          "home_pct": 43.8,
+          "away_pct": 56.2
+        },
+        "saves": {
+          "key": "saves",
+          "label": "门将扑救",
+          "home_display": "3",
+          "away_display": "3",
+          "home_num": 3.0,
+          "away_num": 3.0,
+          "home_pct": 50.0,
+          "away_pct": 50.0
+        },
+        "foulsCommitted": {
+          "key": "foulsCommitted",
+          "label": "犯规",
+          "home_display": "12",
+          "away_display": "14",
+          "home_num": 12.0,
+          "away_num": 14.0,
+          "home_pct": 46.2,
+          "away_pct": 53.8
+        },
+        "yellowCards": {
+          "key": "yellowCards",
+          "label": "黄牌",
+          "home_display": "4",
+          "away_display": "1",
+          "home_num": 4.0,
+          "away_num": 1.0,
+          "home_pct": 80.0,
+          "away_pct": 20.0
+        },
+        "redCards": {
+          "key": "redCards",
+          "label": "红牌",
+          "home_display": "0",
+          "away_display": "1",
+          "home_num": 0.0,
+          "away_num": 1.0,
+          "home_pct": 0.0,
+          "away_pct": 100.0
+        }
+      },
+      "rosters": {
+        "home": {
+          "formation": "4-4-2",
+          "starters": [
+            {
+              "id": "411985",
+              "name": "Anartz Peña",
+              "jersey": "13",
+              "pos": "G",
+              "pos_cn": "门将",
+              "formation_place": 1,
+              "club": "Real Zaragoza",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 3,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.7
+            },
+            {
+              "id": "328286",
+              "name": "Jokin Gabilondo",
+              "jersey": "2",
+              "pos": "RB",
+              "pos_cn": "右后卫",
+              "formation_place": 2,
+              "club": "Real Zaragoza",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.0
+            },
+            {
+              "id": "375781",
+              "name": "Raúl Pereira",
+              "jersey": "3",
+              "pos": "LB",
+              "pos_cn": "左后卫",
+              "formation_place": 3,
+              "club": "Real Zaragoza",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.0
+            },
+            {
+              "id": "401044",
+              "name": "Yussif Saidu",
+              "jersey": "15",
+              "pos": "CM-R",
+              "pos_cn": "右中前卫",
+              "formation_place": 4,
+              "club": "Real Zaragoza",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 4,
+              "shots_on_target": 2,
+              "saves": 0,
+              "yellow": 1,
+              "red": 0,
+              "rating": 6.5
+            },
+            {
+              "id": "332342",
+              "name": "Rubén Iranzo",
+              "jersey": "14",
+              "pos": "CD-R",
+              "pos_cn": "右中卫",
+              "formation_place": 5,
+              "club": "Real Zaragoza",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.0
+            },
+            {
+              "id": "300308",
+              "name": "Diego González",
+              "jersey": "21",
+              "pos": "CD-L",
+              "pos_cn": "左中卫",
+              "formation_place": 6,
+              "club": "Real Zaragoza",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 1,
+              "red": 0,
+              "rating": 5.7
+            },
+            {
+              "id": "331737",
+              "name": "Marcos Cuenca",
+              "jersey": "7",
+              "pos": "RM",
+              "pos_cn": "右中场",
+              "formation_place": 7,
+              "club": "Real Zaragoza",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.2
+            },
+            {
+              "id": "365101",
+              "name": "Peter Ademo",
+              "jersey": "6",
+              "pos": "CM-L",
+              "pos_cn": "左中前卫",
+              "formation_place": 8,
+              "club": "Real Zaragoza",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "shots_on_target": 1,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.5
+            },
+            {
+              "id": "359149",
+              "name": "Pau Sans",
+              "jersey": "9",
+              "pos": "CF-L",
+              "pos_cn": "左中锋",
+              "formation_place": 9,
+              "club": "Real Zaragoza",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.2
+            },
+            {
+              "id": "404653",
+              "name": "Hugo Pinilla",
+              "jersey": "10",
+              "pos": "CF-R",
+              "pos_cn": "右中锋",
+              "formation_place": 10,
+              "club": "Real Zaragoza",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.3
+            },
+            {
+              "id": "422177",
+              "name": "Jaime Tobajas",
+              "jersey": "31",
+              "pos": "LM",
+              "pos_cn": "左中场",
+              "formation_place": 11,
+              "club": "Real Zaragoza",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 1,
+              "red": 0,
+              "rating": 6.0
+            }
+          ],
+          "subs_used": [
+            {
+              "id": "353775",
+              "name": "Jaume Jardi",
+              "jersey": "11",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "Real Zaragoza",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.0
+            },
+            {
+              "id": "3132073",
+              "name": "Diego Monzón",
+              "jersey": "26",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "Real Zaragoza",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 2,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.0
+            },
+            {
+              "id": "413649",
+              "name": "Iker Vadillo",
+              "jersey": "17",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "Real Zaragoza",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 1,
+              "red": 0,
+              "rating": 5.7
+            },
+            {
+              "id": "277723",
+              "name": "Edu Espiau",
+              "jersey": "22",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "Real Zaragoza",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.0
+            },
+            {
+              "id": "279725",
+              "name": "Rubén Díez Adán",
+              "jersey": "19",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "Real Zaragoza",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 5.9
+            }
+          ],
+          "bench": [
+            {
+              "id": "192529",
+              "name": "Marco Sangalli",
+              "jersey": "25",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "Real Zaragoza",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "324000",
+              "name": "Oscar Ureña",
+              "jersey": "23",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "Real Zaragoza",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "333264",
+              "name": "Joaquin Delgado",
+              "jersey": "20",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "Real Zaragoza",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "3135024",
+              "name": "Marcos Marian Manolache",
+              "jersey": "40",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "Real Zaragoza",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "380840",
+              "name": "Lucas Terrer",
+              "jersey": "16",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "Real Zaragoza",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "135914",
+              "name": "Sergio Escudero",
+              "jersey": "18",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "Real Zaragoza",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "5326693",
+              "name": "Ignacio Vazquez Indiano",
+              "jersey": "32",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "Real Zaragoza",
+              "side": "home",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            }
+          ]
+        },
+        "away": {
+          "formation": "4-3-3",
+          "starters": [
+            {
+              "id": "297362",
+              "name": "Joan García",
+              "jersey": "1",
+              "pos": "G",
+              "pos_cn": "门将",
+              "formation_place": 1,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 3,
+              "yellow": 0,
+              "red": 0,
+              "rating": 7.8
+            },
+            {
+              "id": "403575",
+              "name": "Brian Fariñas",
+              "jersey": "4",
+              "pos": "RB",
+              "pos_cn": "右后卫",
+              "formation_place": 2,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 7.1
+            },
+            {
+              "id": "323703",
+              "name": "Alejandro Balde",
+              "jersey": "3",
+              "pos": "LB",
+              "pos_cn": "左后卫",
+              "formation_place": 3,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 1,
+              "red": 0,
+              "rating": 6.8
+            },
+            {
+              "id": "376423",
+              "name": "Marc Bernal",
+              "jersey": "22",
+              "pos": "CM",
+              "pos_cn": "中前卫",
+              "formation_place": 4,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.8
+            },
+            {
+              "id": "231692",
+              "name": "Jules Koundé",
+              "jersey": "23",
+              "pos": "CD-R",
+              "pos_cn": "右中卫",
+              "formation_place": 5,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 7.1
+            },
+            {
+              "id": "128714",
+              "name": "Eric García",
+              "jersey": "24",
+              "pos": "CD-L",
+              "pos_cn": "左中卫",
+              "formation_place": 6,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 7.1
+            },
+            {
+              "id": "227765",
+              "name": "Dani Olmo",
+              "jersey": "20",
+              "pos": "RM",
+              "pos_cn": "右中场",
+              "formation_place": 7,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "shots_on_target": 1,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 7.0
+            },
+            {
+              "id": "323702",
+              "name": "Gavi",
+              "jersey": "6",
+              "pos": "LM",
+              "pos_cn": "左中场",
+              "formation_place": 8,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.8
+            },
+            {
+              "id": "217289",
+              "name": "Gabriel Jesus",
+              "jersey": "9",
+              "pos": "F",
+              "pos_cn": "前锋",
+              "formation_place": 9,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 2,
+              "assists": 0,
+              "shots": 3,
+              "shots_on_target": 3,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 9.6,
+              "is_mvp": true
+            },
+            {
+              "id": "274913",
+              "name": "Karim Adeyemi",
+              "jersey": "14",
+              "pos": "RF",
+              "pos_cn": "右边锋",
+              "formation_place": 10,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 1,
+              "assists": 0,
+              "shots": 1,
+              "shots_on_target": 1,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 8.1
+            },
+            {
+              "id": "176399",
+              "name": "João Cancelo",
+              "jersey": "2",
+              "pos": "LF",
+              "pos_cn": "左边锋",
+              "formation_place": 11,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 0,
+              "assists": 3,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 1,
+              "rating": 7.4
+            }
+          ],
+          "subs_used": [
+            {
+              "id": "268782",
+              "name": "Anthony Gordon",
+              "jersey": "17",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 3,
+              "shots_on_target": 1,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.6
+            },
+            {
+              "id": "94947",
+              "name": "Álex Campos",
+              "jersey": "41",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.3
+            },
+            {
+              "id": "312015",
+              "name": "Gerard Martín",
+              "jersey": "18",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.3
+            },
+            {
+              "id": "354334",
+              "name": "Fermín López",
+              "jersey": "7",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.3
+            },
+            {
+              "id": "416496",
+              "name": "Orian Goren",
+              "jersey": "32",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": 6.3
+            }
+          ],
+          "bench": [
+            {
+              "id": "131634",
+              "name": "Wojciech Szczesny",
+              "jersey": "13",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "231828",
+              "name": "Rodri",
+              "jersey": "16",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "187946",
+              "name": "Dominik Livakovic",
+              "jersey": "25",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "231050",
+              "name": "Raphinha",
+              "jersey": "11",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "365318",
+              "name": "Jesse Bisiwu",
+              "jersey": "27",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            },
+            {
+              "id": "368992",
+              "name": "Pau Cubarsí",
+              "jersey": "5",
+              "pos": "SUB",
+              "pos_cn": "替补",
+              "formation_place": 0,
+              "club": "巴塞罗那",
+              "side": "away",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "shots_on_target": 0,
+              "saves": 0,
+              "yellow": 0,
+              "red": 0,
+              "rating": null
+            }
+          ]
+        }
+      },
+      "mvp": {
+        "id": "217289",
+        "name": "Gabriel Jesus",
+        "jersey": "9",
+        "pos_cn": "前锋",
+        "club": "巴塞罗那",
+        "rating": 9.6,
+        "goals": 2,
+        "assists": 0,
+        "shots": 3,
+        "shots_on_target": 3,
+        "saves": 0
+      },
+      "form": {
+        "home": [
+          {
+            "result": "D",
+            "score": "1-1",
+            "opponent_cn": "拉斯帕尔马斯",
+            "date": "2026-05-24"
+          },
+          {
+            "result": "L",
+            "score": "2-0",
+            "opponent_cn": "马拉加",
+            "date": "2026-05-31"
+          },
+          {
+            "result": "L",
+            "score": "1-0",
+            "opponent_cn": "FC Andorra",
+            "date": "2026-08-06"
+          },
+          {
+            "result": "W",
+            "score": "4-0",
+            "opponent_cn": "CD Tudelano",
+            "date": "2026-10-27"
+          },
+          {
+            "result": "W",
+            "score": "5-0",
+            "opponent_cn": "Burgos",
+            "date": "2026-12-03"
+          }
+        ],
+        "away": [
+          {
+            "result": "W",
+            "score": "5-1",
+            "opponent_cn": "拉科鲁尼亚",
+            "date": "2026-11-29"
+          },
+          {
+            "result": "W",
+            "score": "2-1",
+            "opponent_cn": "马德里竞技",
+            "date": "2026-12-02"
+          },
+          {
+            "result": "W",
+            "score": "4-1",
+            "opponent_cn": "塞尔塔",
+            "date": "2026-12-05"
+          },
+          {
+            "result": "W",
+            "score": "2-1",
+            "opponent_cn": "曼城",
+            "date": "2026-12-08"
+          },
+          {
+            "result": "W",
+            "score": "6-0",
+            "opponent_cn": "马拉加",
+            "date": "2026-12-12"
+          }
+        ]
+      },
+      "standings": null,
+      "briefing": {
+        "headline": "Gabriel Jesus 梅开二度，巴塞罗那客场 3-0 大胜Real Zaragoza",
+        "halftime_score": "0-3",
+        "lead_paragraphs": [
+          "北京时间 2026-12-16 04:00，Spanish Copa del Rey迎来焦点交锋，巴塞罗那客场坐镇 Ibercaja Estadio · Zaragoza 迎战Real Zaragoza。巴萨在攻防两端展现出极强统治力，以零封方式拿下胜利，双方半场战成 0-3，全场比赛结束后比分定格在 Real Zaragoza 0-3 巴塞罗那。",
+          "本场进球分布方面，巴塞罗那方面由 Gabriel Jesus（2球）、Karim Adeyemi 建功。"
+        ],
+        "prematch_paragraphs": [
+          "赛前状态方面，巴萨近 5 场取得 5 胜 0 平 0 负，Real Zaragoza近 5 场取得 2 胜 1 平 2 负。排兵布阵上，巴萨以 4-3-3 首发应战，Real Zaragoza 则摆出 4-4-2 迎敌。"
+        ],
+        "first_half_paragraphs": [
+          "开场后双方很快进入比赛节奏。第 7' 分钟，场上僵局被打破：Gabriel Jesus 头球破门（João Cancelo 助攻）。随后上半场攻势此起彼伏，双方又相继改写比分：12' Karim Adeyemi 头球破门（João Cancelo 助攻）；42' Gabriel Jesus 头球破门（João Cancelo 助攻）。",
+          "据逐分钟进攻统计，前 45 分钟巴萨制造了 6 次攻门尝试，Real Zaragoza 则有 4 次射门回应；门将表现同样抢眼，例如第 21' 分钟的扑救（Dani Olmo（巴塞罗那）在禁区中路右脚射门，被 Anartz Peña 在左下角扑出，Gabriel Jesus助攻）；身体对抗方面，上半场出现牌面判罚：10' Yussif Saidu 领到黄牌、43' Diego González 领到黄牌。半场哨响时，场上比分为 Real Zaragoza 0-3 巴塞罗那。"
+        ],
+        "second_half_paragraphs": [
+          "下半场双方在攻防两端继续高压拉锯，防线与门将都顶住了对手的轮番冲击，未能再度改写比分。",
+          "巴萨教练组先后完成 5 次换人调整，具体为：45' Anthony Gordon 替补登场，换下 Karim Adeyemi；45' Orian Goren 替补登场，换下 Dani Olmo；74' Gerard Martín 替补登场，换下 Gavi；82' Álex Campos 替补登场，换下 Brian Fariñas；83' Fermín López 替补登场，换下 Alejandro Balde；对手Real Zaragoza也派出 5 名替补寻找变招（包括 45' Iker Vadillo 替补登场，换下 Pau Sans；45' Diego Monzón 替补登场，换下 Peter Ademo；60' Edu Espiau 替补登场，换下 Hugo Pinilla）；末段门前仍有惊险扑救（87' Anthony Gordon（巴塞罗那）在禁区外右脚射门，被 Anartz Peña 在球门中路扑出，Fermín López直塞助攻）；下半场共产生 4 次牌面判罚。"
+        ],
+        "tactical_points": [
+          "全场焦点球员：Gabriel Jesus（巴塞罗那，评分 9.6）获评本场最佳，贡献 2 粒进球、3 次射正。",
+          "传控主导：巴萨控球率 65.7%（对手 34.3%），全场完成 622/667 次传球，传球成功率保持在 90%。",
+          "射门与威胁：巴萨全场 9 脚射门（6 次射正），对手 Real Zaragoza 则有 14 脚射门（3 次射正）；角球数方面，巴萨 5 比 7 略少于对手。",
+          "防守强度：巴萨防线全场累计成功抢断 8 次、拦截 3 次、解围 27 次。",
+          "关键细节：João Cancelo 贡献 3 次助攻；巴萨门将 Joan García 完成 3 次扑救；对手门将 Anartz Peña 做出 3 次扑救。",
+          "纪律尺度：全场共出示 6 张牌，包含 1 张红牌，对阵型平衡造成直接影响。"
+        ],
+        "momentum_paragraphs": [
+          "从全场的攻势推进波形来看，巴塞罗那最具压迫感的进攻波峰出现在第 38 至 44 分钟区间（攻势指数峰值 +10.9），期间连续打出威胁攻势（38' 巴塞罗那获得角球，Marcos Cuenca 将球碰出底线；40' Gabriel Jesus（巴塞罗那）在右侧小角度右脚射门，被 Anartz Peña 在右上角扑出，Karim Adeyemi助攻；40' 巴塞罗那获得角球，Anartz Peña 将球碰出底线），这一阶段的持续前场压迫直接左右了比赛节奏。",
+          "对手的反扑高峰则集中在第 24 至 30 分钟（反扑峰值 -5.5），先后制造了 28' Real Zaragoza获得角球，Jules Koundé 将球碰出底线，考验了巴萨中后场的回防站位与禁区保护能力。",
+          "在进攻方式与球权分配维度，巴萨完成 5 次成功传中（对手 5 次），成功长传转移 37 次（对手 27 次），双方犯规比 12 比 14，越位次数 1 比 8，体现出两队在边路推进与防线前提上的不同策略。"
+        ],
+        "player_deep_paragraphs": [
+          "巴塞罗那前场重点球员表现方面：Gabriel Jesus（评分 9.6）全场贡献 3 脚射门、3 次射正、攻入 2 球；João Cancelo（评分 7.4）全场贡献 送出 3 次助攻；Karim Adeyemi（评分 8.1）全场贡献 1 脚射门、1 次射正、攻入 1 球；Anthony Gordon（评分 6.6）全场贡献 3 脚射门、1 次射正。",
+          "轮换阵容方面，巴萨共启用 5 名替补：Anthony Gordon（替补，6.6分）、Álex Campos（替补，6.3分）、Gerard Martín（替补，6.3分）、Fermín López（替补，6.3分）、Orian Goren（替补，6.3分）。替补席在下半场较好地维持了球队体能与控球强度。",
+          "对手Real Zaragoza阵中最具存在感的球员包括：Anartz Peña（门将，做出 3 次扑救）、Yussif Saidu（右中前卫，2 次射正）。"
+        ],
+        "postmatch": "",
+        "lead": "北京时间 2026-12-16 04:00，Spanish Copa del Rey迎来焦点交锋，巴塞罗那客场坐镇 Ibercaja Estadio · Zaragoza 迎战Real Zaragoza。巴萨在攻防两端展现出极强统治力，以零封方式拿下胜利，双方半场战成 0-3，全场比赛结束后比分定格在 Real Zaragoza 0-3 巴塞罗那。 本场进球分布方面，巴塞罗那方面由 Gabriel Jesus（2球）、Karim Adeyemi 建功。",
+        "first_half": "开场后双方很快进入比赛节奏。第 7' 分钟，场上僵局被打破：Gabriel Jesus 头球破门（João Cancelo 助攻）。随后上半场攻势此起彼伏，双方又相继改写比分：12' Karim Adeyemi 头球破门（João Cancelo 助攻）；42' Gabriel Jesus 头球破门（João Cancelo 助攻）。 据逐分钟进攻统计，前 45 分钟巴萨制造了 6 次攻门尝试，Real Zaragoza 则有 4 次射门回应；门将表现同样抢眼，例如第 21' 分钟的扑救（Dani Olmo（巴塞罗那）在禁区中路右脚射门，被 Anartz Peña 在左下角扑出，Gabriel Jesus助攻）；身体对抗方面，上半场出现牌面判罚：10' Yussif Saidu 领到黄牌、43' Diego González 领到黄牌。半场哨响时，场上比分为 Real Zaragoza 0-3 巴塞罗那。",
+        "second_half": "下半场双方在攻防两端继续高压拉锯，防线与门将都顶住了对手的轮番冲击，未能再度改写比分。 巴萨教练组先后完成 5 次换人调整，具体为：45' Anthony Gordon 替补登场，换下 Karim Adeyemi；45' Orian Goren 替补登场，换下 Dani Olmo；74' Gerard Martín 替补登场，换下 Gavi；82' Álex Campos 替补登场，换下 Brian Fariñas；83' Fermín López 替补登场，换下 Alejandro Balde；对手Real Zaragoza也派出 5 名替补寻找变招（包括 45' Iker Vadillo 替补登场，换下 Pau Sans；45' Diego Monzón 替补登场，换下 Peter Ademo；60' Edu Espiau 替补登场，换下 Hugo Pinilla）；末段门前仍有惊险扑救（87' Anthony Gordon（巴塞罗那）在禁区外右脚射门，被 Anartz Peña 在球门中路扑出，Fermín López直塞助攻）；下半场共产生 4 次牌面判罚。"
+      }
+    },
     {
       "id": "401882770",
       "schema_version": 4,
