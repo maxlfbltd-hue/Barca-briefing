@@ -2171,7 +2171,7 @@
     "position_cn": "后卫",
     "espn_url": "https://www.espn.com/soccer/player/_/id/368593/daniel-martinez",
     "fetched_at": "2026-12-05T12:47:40.016606+00:00",
-    "photo_checked_at": "2026-12-05T12:47:47.645673+00:00"
+    "photo_checked_at": "2026-12-19T16:43:04.222045+00:00"
   },
   "74630": {
     "id": "74630",
@@ -2523,7 +2523,7 @@
     "position_cn": "前锋",
     "espn_url": "https://www.espn.com/soccer/player/_/id/380286/carlos-espi",
     "fetched_at": "2026-12-05T12:49:21.840307+00:00",
-    "photo_checked_at": "2026-12-05T12:49:27.365893+00:00"
+    "photo_checked_at": "2026-12-19T16:43:05.258750+00:00"
   },
   "285150": {
     "id": "285150",
@@ -3785,7 +3785,7 @@
     "position_cn": "前锋",
     "espn_url": "https://www.espn.com/soccer/player/_/id/322993/robbie-ure",
     "fetched_at": "2026-12-05T12:56:40.325063+00:00",
-    "photo_checked_at": "2026-12-05T12:56:43.578409+00:00"
+    "photo_checked_at": "2026-12-19T16:43:06.871703+00:00"
   },
   "277307": {
     "id": "277307",
@@ -3822,7 +3822,12 @@
     "position_cn": "前锋",
     "espn_url": "https://www.espn.com/soccer/player/_/id/288900/felix-correia",
     "fetched_at": "2026-12-05T12:56:54.007448+00:00",
-    "photo_checked_at": "2026-12-05T12:57:30.501441+00:00"
+    "photo_checked_at": "2026-12-19T16:43:08.429208+00:00",
+    "photo_small": "https://r2.thesportsdb.com/images/media/player/cutout/d2qw521793984604.png/small",
+    "photo_large": "https://r2.thesportsdb.com/images/media/player/cutout/d2qw521793984604.png/medium",
+    "photo_source": "TheSportsDB",
+    "tsdb_dob": "2001-01-22",
+    "tsdb_nationality": "Portugal"
   },
   "254320": {
     "id": "254320",
@@ -3918,7 +3923,7 @@
     "position_cn": "前锋",
     "espn_url": "https://www.espn.com/soccer/player/_/id/271635/alfonso-gonzalez",
     "fetched_at": "2026-12-05T12:59:38.931320+00:00",
-    "photo_checked_at": "2026-12-05T12:59:47.689507+00:00"
+    "photo_checked_at": "2026-12-19T16:43:10.734363+00:00"
   },
   "187946": {
     "id": "187946",
